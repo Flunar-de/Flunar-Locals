@@ -290,11 +290,11 @@ profiles:
       - plugin: Flunar-BonkAndBoom
         language: de
         path: fallback/Flunar-BonkAndBoom/locale_de.yml
-        sha256: b9c081a81154085b4bcb1fbb64905dfe436919468c88c9c7b8b9f8fd63246959
+        sha256: fc411ec622b23626f0acf6ac211169205eb71bfd671ac1d8cb4ad152755dfea5
       - plugin: Flunar-BonkAndBoom
         language: en
         path: fallback/Flunar-BonkAndBoom/locale_en.yml
-        sha256: 093a2d09053a0eb7c91d4b80374060816f6263114fe901b276ac5375fa7df2e5
+        sha256: 9e869ab1bc2a537e7ff1046f483c2d938887be710abad0d63c7bf17b97ced970
       - plugin: Flunar-PillarChaos
         language: de
         path: fallback/Flunar-PillarChaos/locale_de.yml
