@@ -262,7 +262,7 @@ betting.lost: "<gray>Your bet on <white>%player%</white> did not pay off."
 afk.warning: "<yellow>⚠ You are inactive! Move, or you will be eliminated in <white>%seconds%</white> seconds."
 afk.warning-title: "<yellow><bold>AFK?"
 afk.warning-subtitle: "<gray>Move!"
-afk.eliminated: "<red>You were inactive for too long and have been eliminated. You receive no coins this round."
+afk.eliminated: "<red>You were inactive for too long and have been eliminated. You receive no coins this round. You will be sent to the lobby."
 
 daily.first-round: "<gold>☀ First round today: <white>x%multiplier%</white> coins and XP!"
 events.active: "<gold>★ Active event: %event%"

@@ -262,7 +262,7 @@ betting.lost: "<gray>Deine Wette auf <white>%player%</white> ging leider nicht a
 afk.warning: "<yellow>⚠ Du bist inaktiv! Beweg dich, sonst scheidest du in <white>%seconds%</white> Sekunden aus."
 afk.warning-title: "<yellow><bold>AFK?"
 afk.warning-subtitle: "<gray>Beweg dich!"
-afk.eliminated: "<red>Du warst zu lange inaktiv und bist ausgeschieden. Für diese Runde gibt es keine Coins."
+afk.eliminated: "<red>Du warst zu lange inaktiv und bist ausgeschieden. Für diese Runde gibt es keine Coins. Du wirst zur Lobby gebracht."
 
 daily.first-round: "<gold>☀ Erste Runde heute: <white>x%multiplier%</white> Coins und XP!"
 events.active: "<gold>★ Aktives Event: %event%"
