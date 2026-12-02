@@ -298,11 +298,11 @@ profiles:
       - plugin: Flunar-PillarChaos
         language: de
         path: fallback/Flunar-PillarChaos/locale_de.yml
-        sha256: 284c96bb3e8e9c98e393f7add14ea0fb5121cb24ae94cf1b3f3bae2daf52fd26
+        sha256: b6bb7d3f61418ef4b31357ad247d0fa38b7f6f793d830dfe4a73fa787bb683cc
       - plugin: Flunar-PillarChaos
         language: en
         path: fallback/Flunar-PillarChaos/locale_en.yml
-        sha256: 97bf96197353637784e8c7251bb34dc6954a35f19ba5837929e5895456b2cfe1
+        sha256: 54de1d57cd7aa434b1da869b6c29b8f9929dfd5028968486f47a1674eb9608dd
   smp:
     extends: fallback
     files: []
