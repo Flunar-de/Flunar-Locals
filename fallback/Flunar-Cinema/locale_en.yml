@@ -127,6 +127,8 @@ cinema:
     next: "<yellow>Next Video</yellow>"
     show: "<aqua>Enter Video Link</aqua>"
     show-prompt: "<aqua><bold>[Enter video link]</bold></aqua> <gray>Click here and paste the link in chat.</gray>"
+    add: "<aqua>Add Video to Queue</aqua>"
+    add-prompt: "<aqua><bold>[Add video to queue]</bold></aqua> <gray>Click here and paste the link in chat.</gray>"
     queue: "<gold>Show Queue</gold>"
     quieter: "<yellow>Volume Down</yellow>"
     louder: "<green>Volume Up</green>"

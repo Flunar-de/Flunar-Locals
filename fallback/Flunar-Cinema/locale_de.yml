@@ -127,6 +127,8 @@ cinema:
     next: "<yellow>Nächstes Video</yellow>"
     show: "<aqua>Video-Link eingeben</aqua>"
     show-prompt: "<aqua><bold>[Video-Link eingeben]</bold></aqua> <gray>Klicke hier und füge den Link im Chat ein.</gray>"
+    add: "<aqua>Video zur Warteschlange hinzufügen</aqua>"
+    add-prompt: "<aqua><bold>[Video zur Warteschlange hinzufügen]</bold></aqua> <gray>Klicke hier und füge den Link im Chat ein.</gray>"
     queue: "<gold>Warteschlange anzeigen</gold>"
     quieter: "<yellow>Leiser</yellow>"
     louder: "<green>Lauter</green>"
