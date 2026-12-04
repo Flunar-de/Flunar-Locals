@@ -7,13 +7,13 @@ cinema:
   player-not-found: "<red>This player is unknown to Cinema. You can use their UUID instead.</red>"
   cooldown: "<yellow>Please wait another %seconds% second(s) before using this action again.</yellow>"
   labymod-required: "<yellow>Flunar Cinema is only available with the Laby Client and Watch Party enabled.</yellow>"
-  labymod-checking: "<yellow>Your Laby Client status is still being checked. Please click the entrance sign again in a moment.</yellow>"
+  labymod-checking: "<yellow>Your Laby Client status is still being checked. Please try again in a moment.</yellow>"
 
   help:
     title: "<gradient:#38bdf8:#8b5cf6><b>Flunar Cinema</b></gradient>"
     player-1: "<gray>/cinema rules</gray> <dark_gray>–</dark_gray> <white>Show the cinema rules</white>"
     player-2: "<gray>/cinema stats</gray> <dark_gray>–</dark_gray> <white>Show your statistics</white>"
-    player-3: "<gray>/cinema join</gray> <dark_gray>–</dark_gray> <white>Request to join</white>"
+    player-3: "<gray>/cinema join</gray> <dark_gray>–</dark_gray> <white>Start a party at the cinema or request to join</white>"
     player-4: "<gray>/cinema leave</gray> <dark_gray>–</dark_gray> <white>Leave the watch party</white>"
     player-5: "<gray>/cinema show \\<URL></gray> <dark_gray>–</dark_gray> <white>Play media immediately</white>"
     player-6: "<gray>/cinema add \\<URL></gray> <dark_gray>–</dark_gray> <white>Add media to the queue</white>"
@@ -80,6 +80,9 @@ cinema:
     use-join: "<yellow>A watch party is already active. Use /cinema join to request access.</yellow>"
     use-join-sign: "<yellow>Start a watch party using the entrance sign for the desired room.</yellow>"
     left: "<green>You left the watch party.</green>"
+    outside-range: "<yellow>Move closer to a cinema screen to take part in the watch party.</yellow>"
+    left-range: "<yellow>You left the cinema and the watch party.</yellow>"
+    new-host: "<green><white>%player%</white> is now hosting the watch party.</green>"
     admin-joined: "<green>You joined the watch party administratively.</green>"
     admin-left: "<green>You left the watch party administratively.</green>"
     admin-host-cannot-leave: "<red>The original host can only end the entire party with /cinema leave.</red>"
@@ -95,6 +98,7 @@ cinema:
     time-warning: "<yellow>The watch party ends in %minutes% minute(s).</yellow>"
     afk-warning: "<yellow>You are inactive. Your watch party ends in %minutes% minute(s) unless you become active.</yellow>"
     ended-host-left: "<yellow>The watch party ended because the host left.</yellow>"
+    ended-host-range: "<yellow>The watch party ended because the last host left the cinema.</yellow>"
     ended-host-disconnected: "<yellow>The watch party ended because the host did not return in time.</yellow>"
     ended-time-limit: "<yellow>The watch party ended after reaching its maximum duration.</yellow>"
     ended-host-afk: "<yellow>The watch party ended because the host was inactive for too long.</yellow>"
@@ -115,6 +119,18 @@ cinema:
     declined-player: "<yellow>The host declined your join request.</yellow>"
     not-host: "<red>Only the host can respond to join requests.</red>"
     invalid: "<red>This join request is invalid or expired.</red>"
+    player-unavailable: "<yellow>%player% cannot join right now. You both need to be at the cinema and the player's Laby Client must be ready.</yellow>"
+
+  hotbar:
+    play-pause: "<green>Play/Pause <gray>· Host</gray></green>"
+    next: "<yellow>Next Video</yellow>"
+    show: "<aqua>Enter Video Link</aqua>"
+    show-prompt: "<aqua>[Click here to enter a video link]</aqua>"
+    queue: "<gold>Show Queue</gold>"
+    quieter: "<yellow>Volume Down</yellow>"
+    louder: "<green>Volume Up</green>"
+    leave: "<red>Leave Watch Party</red>"
+    volume: "<aqua>Your cinema volume: <white>%volume% dB</white></aqua>"
 
   media:
     invalid-url: "<red>This media URL is invalid or not allowed.</red>"

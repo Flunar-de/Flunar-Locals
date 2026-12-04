@@ -82,11 +82,11 @@ profiles:
       - plugin: Flunar-Cinema
         language: de
         path: fallback/Flunar-Cinema/locale_de.yml
-        sha256: 36f62a73d167da8bfc807ca8d5d7e18be3c831e222d66ee4b3aead0b87a61ab2
+        sha256: c8f8a4984e051ec75392c724f9dda879275c669c563f19127c7f90b0297bc0e7
       - plugin: Flunar-Cinema
         language: en
         path: fallback/Flunar-Cinema/locale_en.yml
-        sha256: 5c81dd6a15b985c261f6615f94c840202a6782f632716c90b5a30b1aa17e72f8
+        sha256: d66aabf98c111643bfd86192b0809b040dd2e4afbbaa7f30c99399496e2005d5
       - plugin: Flunar-AGB
         language: cs
         path: fallback/Flunar-AGB/locale_cs.yml
