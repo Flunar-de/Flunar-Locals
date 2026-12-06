@@ -66,11 +66,11 @@ profiles:
       - plugin: Flunar-Moderation
         language: de
         path: fallback/Flunar-Moderation/locale_de.yml
-        sha256: 7840de9c8b5f821bd34d9b73782eddf3b1ad7a1f077491abc43446a14c891b42
+        sha256: 8ef50f69b9a66249743dd12f9d5ebd2dbe45ef8c46e18d5a8d413d8e320d5c35
       - plugin: Flunar-Moderation
         language: en
         path: fallback/Flunar-Moderation/locale_en.yml
-        sha256: 267efa0f89d458fb78b7d2f321fc27a2ced3cf852b3ed5f4a10638cedaa220a8
+        sha256: bbf1b43e9d09b36b6a54dac708979b27f839dfb82cc42a13564dfb7a476b3d9c
       - plugin: Flunar-Piano
         language: de
         path: fallback/Flunar-Piano/locale_de.yml

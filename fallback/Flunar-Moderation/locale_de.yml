@@ -8,6 +8,7 @@ common:
   target-protected-warn: "<red>Dieser Spieler kann nicht verwarnt werden."
   target-protected-ban: "<red>Dieser Spieler kann nicht gebannt werden."
   target-protected-voicemute: "<red>Dieser Spieler kann nicht im Voice Chat stummgeschaltet werden."
+  target-protected-kick: "<red>Dieser Spieler kann nicht gekickt werden."
   voicechat-unavailable: "<red>Simple Voice Chat ist auf diesem Server nicht installiert."
 
 vanish:
@@ -128,6 +129,15 @@ unban:
   success: "<green>Du hast <yellow>%player% <green>entbannt."
   not-banned: "<yellow>%player% <red>ist nicht gebannt."
   notify-target: "<green>Dein Bann wurde aufgehoben. <gray>Grund: <white>%reason%"
+
+kick:
+  usage: "<red>Verwendung: <gray>/kick <Spieler> <Grund>"
+  success: "<green>Du hast <yellow>%player% <green>gekickt. <gray>Grund: <white>%reason%"
+  not-online: "<yellow>%player% <red>ist nicht online."
+  screen:
+    header: "Du wurdest vom Netzwerk gekickt"
+    reason: "<gray>Grund: <white>%reason%"
+    moderator: "<gray>Von: <yellow>%moderator%"
 
 modnote:
   usage: "<red>Verwendung: <gray>/modnote <Spieler> [Notiz]"

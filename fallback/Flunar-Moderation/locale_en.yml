@@ -8,6 +8,7 @@ common:
   target-protected-warn: "<red>This player cannot be warned."
   target-protected-ban: "<red>This player cannot be banned."
   target-protected-voicemute: "<red>This player cannot be muted in voice chat."
+  target-protected-kick: "<red>This player cannot be kicked."
   voicechat-unavailable: "<red>Simple Voice Chat is not installed on this server."
 
 vanish:
@@ -128,6 +129,15 @@ unban:
   success: "<green>You unbanned <yellow>%player%<green>."
   not-banned: "<yellow>%player% <red>is not banned."
   notify-target: "<green>Your ban was revoked. <gray>Reason: <white>%reason%"
+
+kick:
+  usage: "<red>Usage: <gray>/kick <player> <reason>"
+  success: "<green>You kicked <yellow>%player%<green>. <gray>Reason: <white>%reason%"
+  not-online: "<yellow>%player% <red>is not online."
+  screen:
+    header: "You were kicked from the network"
+    reason: "<gray>Reason: <white>%reason%"
+    moderator: "<gray>By: <yellow>%moderator%"
 
 modnote:
   usage: "<red>Usage: <gray>/modnote <player> [note]"
