@@ -170,10 +170,12 @@ pets:
   gadget-lore: "<gray>A companion that follows you."
   put-away: "<gray>Your companion was put away."
   no-pet: "<red>You don't have a companion right now."
+  not-yours: "<red>This is the companion of %owner%."
   nametag: "%pet% <dark_gray>• <gray>%owner%'s companion"
   menu:
     individual-name: "<dark_gray>» <gray>Name: <yellow>%name%"
     unnamed: "<dark_gray>Not named yet"
+    hint: "<dark_gray>» <gray>Right-click your companion: actions"
   action:
     title: "<gradient:#FFD166:#B8FFC7><bold>Companion</bold></gradient>"
     rename:
@@ -447,6 +449,13 @@ gadgets:
   unknown-disc: "<red>This music disc could not be played."
   music-deactivated: "<#8AEAFF>The music has been stopped."
   music-none-active: "<gray>No music disc is currently playing."
+  mining-blocked: "<gray>Gadgets are disabled inside the mining cave."
+  category-none-active: "<gray>Nothing is active in this category."
+  category-deactivated: "<gray>All gadgets in this category were deactivated."
+  menu:
+    page-info: "<gray>Page <yellow>%page%<dark_gray>/<yellow>%pages%"
+    page-previous: "<yellow>Previous page"
+    page-next: "<yellow>Next page"
   actionbar:
     activated: "<gradient:#8AEAFF:#D88CFF>%gadget%</gradient> <dark_gray>• <#B8FFC7>Activated"
     deactivated: "<gradient:#8AEAFF:#D88CFF>%gadget%</gradient> <dark_gray>• <#FFB4A8>Deactivated"
@@ -501,6 +510,7 @@ gadgets:
     locked: "<dark_gray>» <red>Not purchased yet"
     buy-hint: "<dark_gray>» <yellow>Click to buy"
     unavailable: "<red>CoinsAPI is currently unavailable."
+    permission-unavailable: "<red>This gadget is only available with a special permission."
     pending: "<yellow>Your purchase is already being processed."
     already-owned: "<green>You already own %gadget%<green>."
     owned-open-menu: "<green>You already own %gadget%<green>. Activate it in the Gadget Menu."
@@ -567,6 +577,10 @@ gadgets:
       description: "Pick a companion that follows you"
       lore-1: "<gray>Pick a companion that"
       lore-2: "<gray>follows you through the lobby."
+    category-deactivate:
+      name: "<gradient:#FFA8A8:#FF5E5E>Deactivate category</gradient>"
+      lore-1: "<gray>Deactivates all active gadgets"
+      lore-2: "<gray>in this category."
     music-deactivate:
       name: "<gradient:#8AEAFF:#D88CFF>Stop Music</gradient>"
       lore-1: "<gray>Stops the currently playing"

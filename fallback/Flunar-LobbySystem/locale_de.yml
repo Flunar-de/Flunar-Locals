@@ -170,10 +170,12 @@ pets:
   gadget-lore: "<gray>Ein Begleiter, der dir folgt."
   put-away: "<gray>Dein Begleiter wurde eingepackt."
   no-pet: "<red>Du hast aktuell keinen Begleiter."
+  not-yours: "<red>Das ist der Begleiter von %owner%."
   nametag: "%pet% <dark_gray>• <gray>Begleiter von %owner%"
   menu:
     individual-name: "<dark_gray>» <gray>Name: <yellow>%name%"
     unnamed: "<dark_gray>Noch nicht benannt"
+    hint: "<dark_gray>» <gray>Rechtsklick auf deinen Begleiter: Aktionen"
   action:
     title: "<gradient:#FFD166:#B8FFC7><bold>Begleiter</bold></gradient>"
     rename:
@@ -444,6 +446,13 @@ gadgets:
   unknown-disc: "<red>Diese Schallplatte konnte nicht abgespielt werden."
   music-deactivated: "<#8AEAFF>Die Musik wurde gestoppt."
   music-none-active: "<gray>Aktuell läuft keine Musik-Disc."
+  mining-blocked: "<gray>Während der Mining-Höhle sind Gadgets gesperrt."
+  category-none-active: "<gray>In dieser Kategorie ist nichts aktiv."
+  category-deactivated: "<gray>Alle Gadgets dieser Kategorie wurden deaktiviert."
+  menu:
+    page-info: "<gray>Seite <yellow>%page%<dark_gray>/<yellow>%pages%"
+    page-previous: "<yellow>Vorherige Seite"
+    page-next: "<yellow>Nächste Seite"
   actionbar:
     activated: "<gradient:#8AEAFF:#D88CFF>%gadget%</gradient> <dark_gray>• <#B8FFC7>Aktiviert"
     deactivated: "<gradient:#8AEAFF:#D88CFF>%gadget%</gradient> <dark_gray>• <#FFB4A8>Deaktiviert"
@@ -498,6 +507,7 @@ gadgets:
     locked: "<dark_gray>» <red>Noch nicht gekauft"
     buy-hint: "<dark_gray>» <yellow>Klicken zum Kaufen"
     unavailable: "<red>Die CoinsAPI ist aktuell nicht verfügbar."
+    permission-unavailable: "<red>Dieses Gadget ist nur über eine besondere Berechtigung erhältlich."
     pending: "<yellow>Dein Kauf wird bereits verarbeitet."
     already-owned: "<green>Du besitzt %gadget% <green>bereits."
     owned-open-menu: "<green>Du besitzt %gadget% <green>bereits. Aktiviere es im Gadget-Menü."
@@ -571,6 +581,10 @@ gadgets:
       description: "Wähle einen Begleiter, der dir folgt"
       lore-1: "<gray>Wähle einen Begleiter,"
       lore-2: "<gray>der dir durch die Lobby folgt."
+    category-deactivate:
+      name: "<gradient:#FFA8A8:#FF5E5E>Kategorie deaktivieren</gradient>"
+      lore-1: "<gray>Deaktiviert alle aktiven Gadgets"
+      lore-2: "<gray>dieser Kategorie."
     music-deactivate:
       name: "<gradient:#8AEAFF:#D88CFF>Musik stoppen</gradient>"
       lore-1: "<gray>Stoppt die aktuell laufende"
