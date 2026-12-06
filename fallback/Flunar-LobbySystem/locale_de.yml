@@ -453,6 +453,27 @@ gadgets:
     page-info: "<gray>Seite <yellow>%page%<dark_gray>/<yellow>%pages%"
     page-previous: "<yellow>Vorherige Seite"
     page-next: "<yellow>Nächste Seite"
+    summary:
+      name: "<gradient:#8AEAFF:#FFD166><bold>Deine Gadgets</bold></gradient>"
+      lore-1: "<gray>Besitz: <green>%owned%<dark_gray>/<yellow>%total%"
+      lore-2: "<gray>Aktiv: <aqua>%active%"
+    no-active:
+      name: "<gray>Nichts aktiv"
+      lore-1: "<gray>Klicke ein Gadget in einer Kategorie an,"
+      lore-2: "<gray>um es zu aktivieren."
+    more:
+      name: "<gray>+%amount% weitere aktiv"
+    filter:
+      name: "<yellow>Gesperrte anzeigen"
+      lore-1: "<gray>Zeigt zusätzlich Gadgets, die du"
+      lore-2: "<gray>noch nicht besitzt (mit Preis)."
+      state: "<dark_gray>» <gray>Anzeige: %state%"
+      state-on: "<green>Besessene + Gesperrte"
+      state-off: "<red>Nur besessene"
+      click: "<dark_gray>» <yellow>Klicken zum Umschalten"
+    close:
+      name: "<red>Schließen"
+      lore-1: "<gray>Schließt das Gadget-Menü."
   actionbar:
     activated: "<gradient:#8AEAFF:#D88CFF>%gadget%</gradient> <dark_gray>• <#B8FFC7>Aktiviert"
     deactivated: "<gradient:#8AEAFF:#D88CFF>%gadget%</gradient> <dark_gray>• <#FFB4A8>Deaktiviert"
@@ -508,6 +529,13 @@ gadgets:
     buy-hint: "<dark_gray>» <yellow>Klicken zum Kaufen"
     unavailable: "<red>Die CoinsAPI ist aktuell nicht verfügbar."
     permission-unavailable: "<red>Dieses Gadget ist nur über eine besondere Berechtigung erhältlich."
+    back-to-menu:
+      name: "<yellow>Zurück zu Gadgets"
+      lore-1: "<gray>Zurück zur Gadget-Übersicht."
+    to-collection:
+      name: "<gradient:#8AEAFF:#FFD166>Meine Gadgets</gradient>"
+      lore-1: "<gray>Öffnet deine Gadget-Sammlung"
+      lore-2: "<gray>mit allen Gadgets, die du besitzt."
     pending: "<yellow>Dein Kauf wird bereits verarbeitet."
     already-owned: "<green>Du besitzt %gadget% <green>bereits."
     owned-open-menu: "<green>Du besitzt %gadget% <green>bereits. Aktiviere es im Gadget-Menü."
@@ -581,6 +609,7 @@ gadgets:
       description: "Wähle einen Begleiter, der dir folgt"
       lore-1: "<gray>Wähle einen Begleiter,"
       lore-2: "<gray>der dir durch die Lobby folgt."
+    open-hint: "<dark_gray>» <yellow>Klicken zum Öffnen"
     category-deactivate:
       name: "<gradient:#FFA8A8:#FF5E5E>Kategorie deaktivieren</gradient>"
       lore-1: "<gray>Deaktiviert alle aktiven Gadgets"

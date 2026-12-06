@@ -456,6 +456,27 @@ gadgets:
     page-info: "<gray>Page <yellow>%page%<dark_gray>/<yellow>%pages%"
     page-previous: "<yellow>Previous page"
     page-next: "<yellow>Next page"
+    summary:
+      name: "<gradient:#8AEAFF:#FFD166><bold>Your gadgets</bold></gradient>"
+      lore-1: "<gray>Owned: <green>%owned%<dark_gray>/<yellow>%total%"
+      lore-2: "<gray>Active: <aqua>%active%"
+    no-active:
+      name: "<gray>Nothing active"
+      lore-1: "<gray>Click a gadget in a category"
+      lore-2: "<gray>to activate it."
+    more:
+      name: "<gray>+%amount% more active"
+    filter:
+      name: "<yellow>Show locked gadgets"
+      lore-1: "<gray>Also shows gadgets you do not"
+      lore-2: "<gray>own yet (with price)."
+      state: "<dark_gray>» <gray>Shown: %state%"
+      state-on: "<green>Owned + locked"
+      state-off: "<red>Owned only"
+      click: "<dark_gray>» <yellow>Click to toggle"
+    close:
+      name: "<red>Close"
+      lore-1: "<gray>Closes the gadget menu."
   actionbar:
     activated: "<gradient:#8AEAFF:#D88CFF>%gadget%</gradient> <dark_gray>• <#B8FFC7>Activated"
     deactivated: "<gradient:#8AEAFF:#D88CFF>%gadget%</gradient> <dark_gray>• <#FFB4A8>Deactivated"
@@ -511,6 +532,13 @@ gadgets:
     buy-hint: "<dark_gray>» <yellow>Click to buy"
     unavailable: "<red>CoinsAPI is currently unavailable."
     permission-unavailable: "<red>This gadget is only available with a special permission."
+    back-to-menu:
+      name: "<yellow>Back to gadgets"
+      lore-1: "<gray>Back to the gadget overview."
+    to-collection:
+      name: "<gradient:#8AEAFF:#FFD166>My gadgets</gradient>"
+      lore-1: "<gray>Opens your gadget collection"
+      lore-2: "<gray>with all gadgets you own."
     pending: "<yellow>Your purchase is already being processed."
     already-owned: "<green>You already own %gadget%<green>."
     owned-open-menu: "<green>You already own %gadget%<green>. Activate it in the Gadget Menu."
@@ -577,6 +605,7 @@ gadgets:
       description: "Pick a companion that follows you"
       lore-1: "<gray>Pick a companion that"
       lore-2: "<gray>follows you through the lobby."
+    open-hint: "<dark_gray>» <yellow>Click to open"
     category-deactivate:
       name: "<gradient:#FFA8A8:#FF5E5E>Deactivate category</gradient>"
       lore-1: "<gray>Deactivates all active gadgets"
