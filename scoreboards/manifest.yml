@@ -85,3 +85,34 @@ profiles:
         path: profiles/pillarchaos/pillars_ending_en.yml
         sha256: 248a1d4d0169515aae35e3a9037c41600450d7f63606d1ca44ba9c17bc673f16
 
+  ffa:
+    extends: fallback
+    scoreboards:
+      - id: ffa_waiting
+        path: profiles/ffa/ffa_waiting.yml
+        sha256: 7e96e558868b3efd26ffb57ecc7596c0681a85d2f5b8b6502d006223fbff188b
+      - id: ffa_waiting_de
+        path: profiles/ffa/ffa_waiting_de.yml
+        sha256: 7e96e558868b3efd26ffb57ecc7596c0681a85d2f5b8b6502d006223fbff188b
+      - id: ffa_waiting_en
+        path: profiles/ffa/ffa_waiting_en.yml
+        sha256: 5ca9c5f8767dcf39fab9b2e1e09058cec8c45dab56f7ce4d0081c601b8c619fc
+      - id: ffa_ingame
+        path: profiles/ffa/ffa_ingame.yml
+        sha256: cf3e78073e3cfa4d63844270dfb1b8dbf8d5cb3bd8463916cbf56d24db7a77d0
+      - id: ffa_ingame_de
+        path: profiles/ffa/ffa_ingame_de.yml
+        sha256: cf3e78073e3cfa4d63844270dfb1b8dbf8d5cb3bd8463916cbf56d24db7a77d0
+      - id: ffa_ingame_en
+        path: profiles/ffa/ffa_ingame_en.yml
+        sha256: 8d30e241a9057d7cbd256cae66c9fc4b2cc3ff43306e5a6086c00d5298ae2490
+      - id: ffa_ending
+        path: profiles/ffa/ffa_ending.yml
+        sha256: 93c307ce64ff933284a3f5903f70b1bbdae1878f7540d8f61a60ec552d247b66
+      - id: ffa_ending_de
+        path: profiles/ffa/ffa_ending_de.yml
+        sha256: 93c307ce64ff933284a3f5903f70b1bbdae1878f7540d8f61a60ec552d247b66
+      - id: ffa_ending_en
+        path: profiles/ffa/ffa_ending_en.yml
+        sha256: 314f6abc9c37e2ce1522e5e217dcf63bec617827c2b7eb5df32aa6a8a6bda31e
+

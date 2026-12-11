@@ -1,0 +1,24 @@
+title:
+  enabled: true
+  text: "✦ FFA ✦"
+  gradient:
+    enabled: true
+    start: "#FF6B35"
+    end: "#FFD93D"
+    bold: true
+  animation-ticks: 6
+
+update-interval: 20
+
+lines:
+  15: " "
+  14: "<dark_gray><bold>• <white><bold>Modus:"
+  13: "<dark_gray><bold>➥</bold> <aqua>%ffa_mode%"
+  12: "  "
+  11: "<dark_gray><bold>• <white><bold>Status:"
+  10: "<dark_gray><bold>➥</bold> <gold>Match beendet"
+  9: "   "
+  8: "<dark_gray><bold>• <white><bold>Coins:"
+  7: "<dark_gray><bold>➥</bold> <gold>%coinsapi_balance%"
+  6: "    "
+  0: "      "
