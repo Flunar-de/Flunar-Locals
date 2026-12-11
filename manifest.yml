@@ -303,6 +303,14 @@ profiles:
         language: en
         path: fallback/Flunar-PillarChaos/locale_en.yml
         sha256: 6949a6a860509f90a596865a7c99756b39c754632a774567cac18f503d22fdd1
+      - plugin: Flunar-FFA-API
+        language: de
+        path: fallback/Flunar-FFA-API/locale_de.yml
+        sha256: 3c2d2770800e47e124438a3d80cbb5e414b12e27d81359b2f3c2a198bdc2d71c
+      - plugin: Flunar-FFA-API
+        language: en
+        path: fallback/Flunar-FFA-API/locale_en.yml
+        sha256: 7ae1e1764ef9eb7f2645856ddb6da8fdb4921aff6ec13c9aef86e1d27c6691a2
   smp:
     extends: fallback
     files: []

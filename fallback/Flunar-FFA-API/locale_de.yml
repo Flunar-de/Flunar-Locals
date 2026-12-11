@@ -1,0 +1,5 @@
+match-state-waiting: "<gray>Warte auf weitere Spieler im Modus <white>%mode%</white>.</gray>"
+match-state-countdown: "<yellow>Der Modus <white>%mode%</white> startet gleich.</yellow>"
+match-state-running: "<green>Das Match im Modus <white>%mode%</white> hat begonnen!</green>"
+match-state-ending: "<gold>Das Match im Modus <white>%mode%</white> ist beendet.</gold>"
+match-state-reset: "<gray>Das Match wird zurückgesetzt.</gray>"
