@@ -311,6 +311,14 @@ profiles:
         language: en
         path: fallback/Flunar-FFA-API/locale_en.yml
         sha256: ee9dc106f39f84bb77ff67aad0901152624baab54e473de646474ea18a966874
+      - plugin: Stick-Fight
+        language: de
+        path: fallback/Stick-Fight/locale_de.yml
+        sha256: 51b2a8b9a24703a0b8f433c178567627c075492fa8224358ee56c92909647c9c
+      - plugin: Stick-Fight
+        language: en
+        path: fallback/Stick-Fight/locale_en.yml
+        sha256: 70ff642cd599887f17d440f5a89a79479f1aae328997b5176f4b805791552103
   smp:
     extends: fallback
     files: []
