@@ -258,6 +258,7 @@ menu:
   auto-open: '<gray>Click to use automatic selection.</gray>'
 
 battle:
+  toggle: '<gray>Click to switch to <yellow>%mode%</yellow>.</gray>'
   normal: '<gray>Earn coins, XP and wins. Used extras are spent.</gray>'
   training: '<gray>Practice with temporary extras, without stats or rewards.</gray>'
   active: '<green>✓ Selected</green>'

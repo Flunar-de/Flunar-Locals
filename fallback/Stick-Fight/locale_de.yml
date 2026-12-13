@@ -258,6 +258,7 @@ menu:
   auto-open: '<gray>Klicken, um die automatische Auswahl zu nutzen.</gray>'
 
 battle:
+  toggle: '<gray>Klicken, um zu <yellow>%mode%</yellow> zu wechseln.</gray>'
   normal: '<gray>Spiele um Coins, XP und Siege. Extras werden verbraucht.</gray>'
   training: '<gray>Übe mit temporären Extras ohne Wertung oder Belohnungen.</gray>'
   active: '<green>✓ Ausgewählt</green>'
