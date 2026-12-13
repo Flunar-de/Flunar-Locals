@@ -54,6 +54,7 @@ challenge:
   select-map-title: '<dark_gray>StickFight · Herausforderung</dark_gray>'
   sent: '<green>Herausforderung an <yellow>%player%</yellow> für <aqua>%arena%</aqua> gesendet.</green>'
   received-stick: '<yellow>%player%</yellow> <gray>fordert dich auf</gray> <aqua>%arena%</aqua> <gray>im Modus</gray> <gold>%mode%</gold> <gray>heraus. Schlage <yellow>%player%</yellow> mit deinem Stick zurück, um anzunehmen.</gray>'
+  received-breeze-rod: '<yellow>%player%</yellow> <gray>fordert dich auf</gray> <aqua>%arena%</aqua> <gray>im Modus</gray> <gold>%mode%</gold> <gray>heraus. Schlage <yellow>%player%</yellow> mit deiner Böenrute zurück, um anzunehmen.</gray>'
   disabled: '<red>Dieser Spieler nimmt keine Herausforderungen an.</red>'
   expired: '<red>Diese Herausforderung ist nicht mehr gültig.</red>'
   denied: '<yellow>Die Herausforderung wurde abgelehnt.</yellow>'

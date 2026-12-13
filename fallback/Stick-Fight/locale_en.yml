@@ -54,6 +54,7 @@ challenge:
   select-map-title: '<dark_gray>StickFight · Challenge</dark_gray>'
   sent: '<green>Challenge sent to <yellow>%player%</yellow> for <aqua>%arena%</aqua>.</green>'
   received-stick: '<yellow>%player%</yellow> <gray>challenged you on</gray> <aqua>%arena%</aqua> <gray>in</gray> <gold>%mode%</gold> <gray>mode. Hit <yellow>%player%</yellow> back with your stick to accept.</gray>'
+  received-breeze-rod: '<yellow>%player%</yellow> <gray>challenged you on</gray> <aqua>%arena%</aqua> <gray>in</gray> <gold>%mode%</gold> <gray>mode. Hit <yellow>%player%</yellow> back with your breeze rod to accept.</gray>'
   disabled: '<red>This player does not accept challenges.</red>'
   expired: '<red>This challenge has expired.</red>'
   denied: '<yellow>The challenge was denied.</yellow>'
