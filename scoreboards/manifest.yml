@@ -116,3 +116,43 @@ profiles:
         path: profiles/ffa/ffa_ending_en.yml
         sha256: 314f6abc9c37e2ce1522e5e217dcf63bec617827c2b7eb5df32aa6a8a6bda31e
 
+
+  stickfight:
+    extends: fallback
+    scoreboards:
+      - id: stickfight_waiting
+        path: profiles/stickfight/stickfight_waiting.yml
+        sha256: 8acb23f997c27f0414e5fd3b06748e17f472f80993fad0cce2460bcfac4e901e
+      - id: stickfight_waiting_de
+        path: profiles/stickfight/stickfight_waiting_de.yml
+        sha256: 8acb23f997c27f0414e5fd3b06748e17f472f80993fad0cce2460bcfac4e901e
+      - id: stickfight_waiting_en
+        path: profiles/stickfight/stickfight_waiting_en.yml
+        sha256: 427aa0e1c8f80a5344638d3cda2eb5d1cf50d50afe54649158e46a1d82fa961c
+      - id: stickfight_ingame
+        path: profiles/stickfight/stickfight_ingame.yml
+        sha256: 572e3eb8158f883aabdd7e41ce327d6baa45bb3bd5e218f558fb0edf4967813a
+      - id: stickfight_ingame_de
+        path: profiles/stickfight/stickfight_ingame_de.yml
+        sha256: 572e3eb8158f883aabdd7e41ce327d6baa45bb3bd5e218f558fb0edf4967813a
+      - id: stickfight_ingame_en
+        path: profiles/stickfight/stickfight_ingame_en.yml
+        sha256: ecbc18f1f1fcb0acdf7f409141e3a6be30d4a03304faee5d09910bd561696b0a
+      - id: stickfight_ending
+        path: profiles/stickfight/stickfight_ending.yml
+        sha256: 9374c18b6f31f609d170079beecfab7d99d53dc28b9c4bf5bb6d427c405e656e
+      - id: stickfight_ending_de
+        path: profiles/stickfight/stickfight_ending_de.yml
+        sha256: 9374c18b6f31f609d170079beecfab7d99d53dc28b9c4bf5bb6d427c405e656e
+      - id: stickfight_ending_en
+        path: profiles/stickfight/stickfight_ending_en.yml
+        sha256: d5c312fd99b0475e19eac7b73dccb68024a3dcf056729beb079ba40b79853f2e
+      - id: stickfight_spectator
+        path: profiles/stickfight/stickfight_spectator.yml
+        sha256: cf5b55efb91fcbe6bcc5270143e2a7819aa3446c2d61f8b3cee62d275a5a5642
+      - id: stickfight_spectator_de
+        path: profiles/stickfight/stickfight_spectator_de.yml
+        sha256: cf5b55efb91fcbe6bcc5270143e2a7819aa3446c2d61f8b3cee62d275a5a5642
+      - id: stickfight_spectator_en
+        path: profiles/stickfight/stickfight_spectator_en.yml
+        sha256: b6a84f9e897d228c561532682c7a02f59e266eea2f6d2bc0029b36b85ca9127f

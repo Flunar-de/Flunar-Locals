@@ -1,0 +1,28 @@
+title:
+  enabled: true
+  text: "✦ STICKFIGHT ✦"
+  gradient:
+    enabled: true
+    start: "#FFD93D"
+    end: "#FF6B35"
+    bold: true
+  animation-ticks: 6
+
+update-interval: 20
+
+lines:
+  15: " "
+  14: "<dark_gray><bold>•</bold></dark_gray> <white><bold>Status:</bold></white>"
+  13: "<dark_gray><bold>➥</bold></dark_gray> <red>Match beendet</red>"
+  12: "  "
+  11: "<dark_gray><bold>•</bold></dark_gray> <white><bold>Gewinner:</bold></white>"
+  10: "<dark_gray><bold>➥</bold></dark_gray> <gold>{winner}</gold>"
+  9: "   "
+  8: "<dark_gray><bold>•</bold></dark_gray> <white><bold>Map:</bold></white>"
+  7: "<dark_gray><bold>➥</bold></dark_gray> <aqua>%stickfight_board_arena%</aqua> <dark_gray>•</dark_gray> <yellow>%stickfight_board_format%</yellow>"
+  6: "<dark_gray><bold>•</bold></dark_gray> <white><bold>Endstand:</bold></white>"
+  5: "<dark_gray><bold>➥</bold></dark_gray> <yellow>%stickfight_board_score%</yellow>"
+  4: "<dark_gray><bold>➥</bold></dark_gray> <green>%stickfight_board_kills%</green> <gray>Kills</gray> <dark_gray>•</dark_gray> <red>%stickfight_board_deaths%</red> <gray>Tode</gray>"
+  3: "<dark_gray><bold>➥</bold></dark_gray> <aqua>%stickfight_board_match_kd%</aqua> <gray>K/D</gray> <dark_gray>•</dark_gray> <gold>%stickfight_board_streak%</gold> <gray>Killstreak</gray>"
+  2: "<dark_gray><bold>•</bold></dark_gray> <white><bold>Fortschritt:</bold></white>"
+  1: "<dark_gray><bold>➥</bold></dark_gray> %stickfight_board_rank%"
