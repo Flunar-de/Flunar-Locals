@@ -51,6 +51,7 @@ queue:
   matched: '<gray>Ein Gegner wurde gefunden. </gray><yellow>Viel Erfolg!</yellow>'
   locked: '<red>Normale Runden sind für dich noch %minutes% Minute(n) gesperrt.</red>'
 challenge:
+  locked: '<red>Du kannst noch %minutes% Minute(n) lang keine Herausforderungen senden oder annehmen.</red>'
   select-map-title: '<dark_gray>StickFight · Herausforderung</dark_gray>'
   sent: '<green>Herausforderung an <yellow>%player%</yellow> für <aqua>%arena%</aqua> gesendet.</green>'
   received-stick: '<yellow>%player%</yellow> <gray>fordert dich auf</gray> <aqua>%arena%</aqua> <gray>im Modus</gray> <gold>%mode%</gold> <gray>heraus. Schlage <yellow>%player%</yellow> mit deinem Stick zurück, um anzunehmen.</gray>'
@@ -134,6 +135,11 @@ match:
   reward: '<gray>Belohnung: </gray><yellow>%coins% Coins </yellow><dark_gray>· </dark_gray><aqua>%xp% XP</aqua>'
   training-leave: '<gray>Das Training wurde beendet.</gray>'
 match-v3:
+  reward-limited: '<gray>Belohnung:</gray> <gold>%coins% Coins</gold> <dark_gray>•</dark_gray> <aqua>%xp% XP</aqua> <dark_gray>•</dark_gray> <yellow>Tageslimit erreicht</yellow>'
+  gg-limited: '<green>Danke für dein GG!</green> <gold>+%coins% Coins</gold> <dark_gray>•</dark_gray> <yellow>Tageslimit erreicht</yellow>'
+  gg-limit-reached: '<green>Danke für dein GG!</green> <gray>Du hast dein Coin-Tageslimit erreicht.</gray>'
+  daily-reward: '<gray>Belohnung:</gray> <gold>%coins% Coins</gold> <dark_gray>•</dark_gray> <aqua>%xp% XP</aqua> <dark_gray>•</dark_gray> <yellow>Tagesbonus ×%multiplier%</yellow>'
+  gg-reward: '<gradient:#43E97B:#38F9D7>Danke für dein GG!</gradient> <gold>+%coins% Coins</gold>'
   start: '<gradient:#43E97B:#38F9D7>DUELL</gradient> <gray>Du spielst gegen</gray> <yellow>%opponent%</yellow> <dark_gray>•</dark_gray> <aqua>%arena%</aqua> <dark_gray>•</dark_gray> <gold>%mode%</gold>'
   countdown-title: '<gradient:#FFD93D:#FF6B35>%seconds%</gradient>'
   countdown-subtitle: '<gray>Das Duell beginnt gleich …</gray>'
@@ -211,12 +217,19 @@ hologram-showcase:
   empty: '<dark_gray>#%rank% Noch nicht belegt</dark_gray>'
   footer: '<gradient:#FDE047:#FB923C>⚔ Kämpfe dich an die Spitze!</gradient>'
 npc-showcase:
+  queue-title: '<gradient:#22D3EE:#A855F7>✦ WARTESCHLANGE ✦</gradient>'
   title: '<gradient:#22D3EE:#A855F7>✦ STICKFIGHT ✦</gradient>'
   subtitle: '<white>WÄHLE DEINE ARENA</white>'
   active-players: '<green>● %players%</green> <gray>Spieler kämpfen gerade</gray>'
   active-matches: '<aqua>⚔ %matches%</aqua> <gray>laufende Duelle</gray>'
   action: '<gradient:#FDE047:#FB923C>▶ NPC SCHLAGEN & MAP WÄHLEN</gradient>'
+shop-showcase:
+  title: '<gradient:#22D3EE:#A855F7>✦ STICKFIGHT SHOP ✦</gradient>'
+  subtitle: '<white>STELLE DEIN SET ZUSAMMEN</white>'
+  items: '<aqua>Skins</aqua> <dark_gray>•</dark_gray> <green>Blöcke</green> <dark_gray>•</dark_gray> <yellow>Werkzeuge</yellow> <dark_gray>•</dark_gray> <light_purple>Extras</light_purple>'
+  action: '<gradient:#FDE047:#FB923C>▶ NPC ANKLICKEN & SHOP ÖFFNEN</gradient>'
 personal-stats-showcase:
+  loading: '<gray>Deine Statistik wird geladen …</gray>'
   title: '<gradient:#22D3EE:#A855F7>✦ DEINE STICKFIGHT-STATS ✦</gradient>'
   subtitle: '<gray>Deine Bilanz im Überblick</gray>'
   divider: '<gradient:#22D3EE:#A855F7>━━━━━━━━━━━━━━━━</gradient>'
@@ -226,6 +239,10 @@ personal-stats-showcase:
   kd: '<gray>K/D:</gray> <gradient:#FDE047:#FB923C>%kd%</gradient>'
   footer: '<gradient:#86EFAC:#16A34A>⚔ Bereit für die nächste Runde?</gradient>'
 setup:
+  usage-v3: '<yellow>/sf setup shopnpc</yellow> <gray>• Shop-NPC setzen</gray><newline><yellow>/sf setup npc</yellow> <gray>• Warteschlangen-NPC setzen</gray><newline><yellow>/sf setup hologram [set|remove]</yellow> <gray>• Statistik-Wand</gray><newline><yellow>/sf setup [create|display|delete|spawn|pos|bed|enable|disable|lobby|list|reload]</yellow>'
+  npc-loading: '<yellow>Die NPCs werden noch geladen. Versuche es in ein paar Sekunden erneut.</yellow>'
+  hologram-set: '<green>Die Statistik-Wand steht jetzt an deiner Position.</green>'
+  hologram-removed: '<green>Die Statistik-Wand wurde entfernt.</green>'
   saved: '<green>Einrichtung gespeichert.</green>'
   reloaded: '<green>StickFight-Konfiguration und Arenen neu geladen.</green>'
   locale-sync-failed: '<yellow>Die zentralen StickFight-Texte konnten nicht synchronisiert werden.</yellow>'
@@ -259,6 +276,14 @@ menu:
   auto-open: '<gray>Klicken, um die automatische Auswahl zu nutzen.</gray>'
 
 battle:
+  format: 'Normal · Best of %rounds%'
+  rounds: '<yellow>Runden</yellow> <dark_gray>•</dark_gray> <white>Best of %rounds%</white>'
+  rounds-goal: '<gray>Gewinne zuerst <gold>%wins% Runden</gold>.</gray>'
+  rounds-rule: '<gray>Zerstöre das Bett. Der nächste Sturz des Gegners zählt.</gray>'
+  rounds-toggle: '<gray>Klicken, um zu <yellow>Best of %rounds%</yellow> zu wechseln.</gray>'
+  bed: '<gradient:#FFD93D:#FF6B35>BETT ZERSTÖRT</gradient> <yellow>%player%</yellow> <gray>gewinnt die Runde, wenn der Gegner ins Void fällt.</gray> <gold>%score%</gold>'
+  tnt-bed: '<gradient:#FFD93D:#FF6B35>BETT ZERSTÖRT</gradient> <yellow>%player%</yellow> <gray>hat das Bett mit TNT zerstört. Der nächste Sturz des Gegners zählt.</gray> <gold>%score%</gold>'
+  round-won: '<gradient:#43E97B:#38F9D7>RUNDENSIEG</gradient> <yellow>%player%</yellow> <gray>gewinnt die Runde.</gray> <gold>%score%</gold>'
   toggle: '<gray>Klicken, um zu <yellow>%mode%</yellow> zu wechseln.</gray>'
   normal: '<gray>Spiele um Coins, XP und Siege. Extras werden verbraucht.</gray>'
   training: '<gray>Übe mit temporären Extras ohne Wertung oder Belohnungen.</gray>'
