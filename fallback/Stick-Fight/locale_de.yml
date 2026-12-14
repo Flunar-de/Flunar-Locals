@@ -238,7 +238,15 @@ personal-stats-showcase:
   combat: '<gray>Kills/Tode:</gray> <aqua>%kills%</aqua> <dark_gray>/</dark_gray> <red>%deaths%</red>'
   kd: '<gray>K/D:</gray> <gradient:#FDE047:#FB923C>%kd%</gradient>'
   footer: '<gradient:#86EFAC:#16A34A>⚔ Bereit für die nächste Runde?</gradient>'
+top-npc:
+  name: '<gradient:#FDE047:#FB923C>#%rank%</gradient> <white><bold>%player%</bold></white>'
+  results: '<green>%wins% Siege</green> <dark_gray>•</dark_gray> <red>%losses% Niederlagen</red>'
 setup:
+  usage-v4: '<yellow>/sf setup shopnpc</yellow> <gray>• Shop-NPC setzen</gray><newline><yellow>/sf setup npc</yellow> <gray>• Warteschlangen-NPC setzen</gray><newline><yellow>/sf setup hologram [set|remove]</yellow> <gray>• Statistik-Wand</gray><newline><yellow>/sf setup topnpc [1-5] [set|remove]</yellow> <gray>• Ranglisten-NPC</gray><newline><yellow>/sf setup [create|display|delete|spawn|pos|bed|enable|disable|lobby|list|reload]</yellow>'
+  topnpc-usage: '<yellow>/sf setup topnpc [1-5] [set|remove]</yellow>'
+  topnpc-set: '<green>Der NPC für Platz %rank% steht jetzt an deiner Position.</green>'
+  topnpc-removed: '<green>Der NPC für Platz %rank% wurde entfernt.</green>'
+  topnpc-disabled: '<yellow>Aktiviere zuerst FancyNpcs in der StickFight-Konfiguration.</yellow>'
   usage-v3: '<yellow>/sf setup shopnpc</yellow> <gray>• Shop-NPC setzen</gray><newline><yellow>/sf setup npc</yellow> <gray>• Warteschlangen-NPC setzen</gray><newline><yellow>/sf setup hologram [set|remove]</yellow> <gray>• Statistik-Wand</gray><newline><yellow>/sf setup [create|display|delete|spawn|pos|bed|enable|disable|lobby|list|reload]</yellow>'
   npc-loading: '<yellow>Die NPCs werden noch geladen. Versuche es in ein paar Sekunden erneut.</yellow>'
   hologram-set: '<green>Die Statistik-Wand steht jetzt an deiner Position.</green>'
