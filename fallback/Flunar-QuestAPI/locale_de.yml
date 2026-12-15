@@ -1,0 +1,96 @@
+category:
+  daily: "Tägliche Quests"
+  weekly: "Wöchentliche Quests"
+  monthly: "Monatliche Quests"
+  story: "Story-Quests"
+
+time:
+  days: "%days% T. %hours% Std."
+  hours: "%hours% Std. %minutes% Min."
+  minutes: "%minutes% Min."
+
+quest:
+  completed: "<#4ade80>Quest abgeschlossen: <reset>%quest%<reset> <dark_gray>(<gray>%category%</gray>)"
+  category-completed: "<gradient:#fbbf24:#f59e0b><bold>Stark!</bold></gradient> <#4ade80>Du hast alle <white>%category%</white> erledigt."
+  period-reset: "<#7dd3fc>Neue Quests sind verfügbar: <white>%categories%</white>. Öffne sie mit <click:run_command:'/quest'><hover:show_text:'<gray>Klicken zum Öffnen'><#fbbf24>/quest</#fbbf24></hover></click>."
+
+reward:
+  coins: "<#fbbf24>+%amount% Coins <gray>erhalten."
+  title: "<#c084fc>Neuer Titel freigeschaltet: <white>%title%</white>"
+  failed: "<#f87171>Eine Belohnung konnte nicht ausgezahlt werden. Bitte melde dich im Support."
+
+menu:
+  title: "<dark_gray>Quests <gray>» <white>%category%</white> <dark_gray>(%page%/%pages%)"
+  loading: "<#f87171>Deine Quests werden noch geladen. Bitte versuche es gleich erneut."
+  close: "<#f87171>Schließen"
+  previous: "<gray>« Vorherige Seite <dark_gray>(%page%/%pages%)"
+  next: "<gray>Nächste Seite » <dark_gray>(%page%/%pages%)"
+  tab:
+    selected: "<#4ade80>▶ Ausgewählt"
+    click: "<#fbbf24>Klicke zum Anzeigen"
+    locked-1: "<#f87171>Noch nicht verfügbar"
+    daily:
+      name: "<#fbbf24><bold>Tägliche Quests"
+      lore-1: "<gray>Neue Quests jeden Tag um Mitternacht."
+      lore-2: "<gray>Erledigt: <white>%done%</white><gray>/</gray><white>%total%</white>"
+    weekly:
+      name: "<#7dd3fc><bold>Wöchentliche Quests"
+      lore-1: "<gray>Neue Quests jeden Montag."
+      lore-2: "<gray>Erledigt: <white>%done%</white><gray>/</gray><white>%total%</white>"
+    monthly:
+      name: "<#c084fc><bold>Monatliche Quests"
+      lore-1: "<gray>Neue Quests am Monatsersten."
+      lore-2: "<gray>Erledigt: <white>%done%</white><gray>/</gray><white>%total%</white>"
+    story:
+      name: "<#4ade80><bold>Story-Quests"
+      lore-1: "<gray>Einmalige Quests rund um die Flunar-Story."
+      lore-2: "<gray>Erledigt: <white>%done%</white><gray>/</gray><white>%total%</white>"
+  story-locked:
+    name: "<#c084fc><bold>Kommt bald"
+    lore-1: "<gray>Die Story-Quests sind noch nicht verfügbar."
+    lore-2: "<gray>Sobald unsere Story fertig ist,"
+    lore-3: "<gray>findest du hier einmalige Quests."
+  empty:
+    name: "<gray>Keine Quests"
+    lore-1: "<gray>In dieser Kategorie gibt es gerade keine Quests."
+  quest:
+    game: "<gray>Spielmodus: <reset>%game%"
+    progress: "%bar% <white>%current%</white><gray>/</gray><white>%target%</white> <dark_gray>(%percent%%)"
+    rewards: "<gray>Belohnungen:"
+    no-rewards: "<dark_gray>• <gray>keine"
+    reward-coins: "<dark_gray>• <#fbbf24>%amount% Coins"
+    reward-title: "<dark_gray>• <#c084fc>Titel <white>%title%</white>"
+    open: "<#fbbf24>⌛ In Bearbeitung"
+    completed: "<#4ade80>✔ Abgeschlossen"
+    resets: "<gray>Endet in <white>%time%</white>"
+  stats:
+    name: "<#fbbf24><bold>Deine Statistik"
+    lore-1: "<gray>Quests erledigt: <white>%total%</white>"
+    lore-2: "<dark_gray>• <gray>Täglich: <white>%daily%</white>"
+    lore-3: "<dark_gray>• <gray>Wöchentlich: <white>%weekly%</white>"
+    lore-4: "<dark_gray>• <gray>Monatlich: <white>%monthly%</white>"
+    lore-5: "<dark_gray>• <gray>Story: <white>%story%</white>"
+    lore-6: "<gray>Kategorien komplett: <white>%sets%</white>"
+
+command:
+  no-permission: "<#f87171>Dazu hast du keine Berechtigung."
+  only-player: "<#f87171>Nur Spieler können diesen Befehl ausführen."
+  unknown: "<#f87171>Unbekannter Unterbefehl. <gray>Hilfe: <click:run_command:'/quest help'><hover:show_text:'<gray>Klicken zum Öffnen'><#7dd3fc>/quest help</#7dd3fc></hover></click>"
+  player-not-found: "<#f87171>Der Spieler <white>%player%</white> wurde nicht gefunden."
+  storage-error: "<#f87171>Die Quest-Daten sind gerade nicht erreichbar. Bitte versuche es gleich erneut."
+  help-1: "<#fbbf24><bold>Quests</bold> <dark_gray>– <gray>Befehle"
+  help-2: "<dark_gray>• <#7dd3fc>/quest</#7dd3fc> <gray>öffnet das Quest-Menü"
+  help-3: "<dark_gray>• <#7dd3fc>/quest daily|weekly|monthly|story</#7dd3fc> <gray>öffnet eine Kategorie"
+  help-4: "<dark_gray>• <#7dd3fc>/quest stats [Spieler]</#7dd3fc> <gray>zeigt die Quest-Statistik"
+  help-admin-1: "<dark_gray>• <#7dd3fc>/quest reload</#7dd3fc> <gray>lädt Konfiguration und Quests neu"
+  help-admin-2: "<dark_gray>• <#7dd3fc>/quest track {Spieler} {Trigger} [Menge]</#7dd3fc> <gray>meldet ein Ereignis zum Testen"
+  stats-1: "<#fbbf24><bold>Quest-Statistik</bold> <dark_gray>– <white>%player%"
+  stats-2: "<dark_gray>• <gray>Insgesamt erledigt: <white>%total%</white>"
+  stats-3: "<dark_gray>• <gray>Täglich: <white>%daily%</white> <dark_gray>| <gray>Wöchentlich: <white>%weekly%</white> <dark_gray>| <gray>Monatlich: <white>%monthly%</white> <dark_gray>| <gray>Story: <white>%story%</white>"
+  stats-4: "<dark_gray>• <gray>Kategorien komplett: <white>%sets%</white>"
+  reload-success: "<#4ade80>%quests% Quests aus %files% Dateien geladen."
+  reload-warnings: "<#fbbf24>%quests% Quests aus %files% Dateien geladen, %problems% Probleme. <gray>Details stehen in der Konsole."
+  reload-failed: "<#f87171>Die Quests konnten nicht neu geladen werden. Details stehen in der Konsole."
+  track-usage: "<#f87171>Benutze <dark_gray>»</dark_gray> <#7dd3fc>/quest track {Spieler} {Trigger} [Menge]"
+  invalid-amount: "<#f87171>Ungültige Menge <white>%amount%</white>. Erlaubt sind ganze Zahlen größer als 0."
+  track-success: "<#4ade80>Ereignis <white>%trigger%</white> x%amount% für <white>%player%</white> gemeldet <gray>(%quests% passende Quests)."

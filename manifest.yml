@@ -319,6 +319,14 @@ profiles:
         language: en
         path: fallback/Stick-Fight/locale_en.yml
         sha256: c770e8a061d2f7f57842f49b51443eee7d7782636d502f2b66b108bebb72de07
+      - plugin: Flunar-QuestAPI
+        language: de
+        path: fallback/Flunar-QuestAPI/locale_de.yml
+        sha256: 9b15d0e8181358a7fb0a60d0d2be1c3435d717f074485e73a71825032a3cf8e3
+      - plugin: Flunar-QuestAPI
+        language: en
+        path: fallback/Flunar-QuestAPI/locale_en.yml
+        sha256: ff959df4da4bdca6f961cf692b28c203e916368d0ce07035216e7c1363a25c0a
   smp:
     extends: fallback
     files: []
