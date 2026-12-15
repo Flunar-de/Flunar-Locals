@@ -164,6 +164,7 @@ match-v3:
   leave-self: '<gray>You left the match.</gray>'
   opponent-left: '<yellow>%player%</yellow> <gray>left the match.</gray>'
 mode:
+  classic: 'Classic'
   normal: 'Normal'
   training: 'Training'
 visibility:
@@ -286,6 +287,7 @@ menu:
   auto-open: '<gray>Click to use automatic selection.</gray>'
 
 battle:
+  format-classic: 'Classic · Best of %rounds%'
   format: 'Normal · Best of %rounds%'
   rounds: '<yellow>Rounds</yellow> <dark_gray>•</dark_gray> <white>Best of %rounds%</white>'
   rounds-goal: '<gray>Be the first to win <gold>%wins% rounds</gold>.</gray>'
@@ -415,6 +417,11 @@ shop:
       efficiency-3: '<gradient:#38bdf8:#6366f1>Pickaxe · Efficiency III</gradient>'
 
 hotbar:
+  lobby-leave: '<gradient:#FF6B6B:#FF1E1E>Leave Game</gradient>'
+  lobby-leave-lore: '<gray>Right-click to leave</gray>'
+  network-lobby: '<gradient:#FF6B6B:#FF1E1E>Return to lobby</gradient>'
+  network-lobby-lore: '<gray>Right-click to return to the main lobby</gray>'
+  challenge-skin-lore: '<aqua>%item% </aqua><dark_gray>• </dark_gray><gray>Hit a player</gray>'
   preferences: '<gradient:#FFD93D:#FF9A3D>Settings</gradient>'
   preferences-lore: '<gray>Right-click to open your settings</gray>'
   match-stick: '<gradient:#FF512F:#F09819>Knockback %level%</gradient>'
@@ -461,6 +468,17 @@ overlay:
   spawn-protected: '<red>⚠ </red><gray>You can''t place blocks at spawn.</gray>'
 
 chat:
+  network-lobby:
+    no-server: '<red>No free server available. Please wait a moment.</red>'
+    searching: '<gray>Looking for an available lobby …</gray>'
+    unavailable: '<red>✘ </red><gray>Could not connect to the lobby. Try </gray><click:run_command:"/lobby"><yellow><underlined>/lobby</underlined></yellow></click><gray>.</gray>'
+  unlock:
+    usage: '<gray>Use </gray><yellow>/sf unlock [player|UUID]</yellow><gray>. Leave out the target to unlock yourself.</gray>'
+    unknown: '<red>✘ </red><gray>Unknown StickFight profile. Check the name or use the UUID.</gray>'
+    busy: '<yellow>⏳ </yellow><gray>This profile is being updated. Try again in a moment.</gray>'
+    inactive: '<yellow>%player% </yellow><gray>has no active matchmaking lock.</gray>'
+    released: '<green>✔ </green><gray>Your matchmaking lock has been lifted.</gray>'
+    done: '<green>✔ </green><gray>You lifted the matchmaking lock for </gray><yellow>%player%</yellow><gray>.</gray>'
   observe:
     camera: '<aqua>➜ </aqua><gray>Watching through the eyes of %player%. Sneak or use /sf moderation camera to exit.</gray>'
     failed: '<red>➜ </red><gray>The round has changed. This action could not be completed.</gray>'
@@ -524,6 +542,7 @@ chat:
     bedrock-open-failed: '<red>Could not open the menu.</red>'
     not-in-lobby: '<red>You can only do that in the waiting lobby.</red>'
   queue:
+    ranked-locked: '<red>⏳ </red><gray>Normal and Classic matches are locked for another </gray><yellow>%minutes% min</yellow><gray>.</gray>'
     auto: 'Automatic selection'
     joined: '<green>✔ </green><gray>Waiting for an opponent. </gray><yellow>%arena% </yellow><dark_gray>• </dark_gray><yellow>%mode%</yellow>'
     left: '<red>✘ </red><gray>You left the queue.</gray>'
@@ -531,6 +550,7 @@ chat:
     matched: '<green>✔ </green><gray>Opponent found! </gray><yellow>Good luck!</yellow>'
     locked: '<red>⏳ </red><gray>Normal matches are locked for another </gray><yellow>%minutes% min</yellow><gray>.</gray>'
   challenge:
+    received-item: '<yellow>%player% </yellow><gray>challenged you on </gray><yellow>%arena% </yellow><dark_gray>(%mode%)</dark_gray><gray>. Hit back with </gray><aqua>%item% </aqua><gray>to accept.</gray>'
     disabled: '<yellow>%player% </yellow><gray>has disabled direct challenges.</gray>'
     auto-paused: '<yellow>%player% </yellow><gray>cannot automatically accept challenges right now.</gray>'
     automatic: '<green>✔ </green><gray>You automatically accepted the challenge from </gray><yellow>%player% </yellow><gray>on </gray><yellow>%arena% </yellow><dark_gray>(%mode%)</dark_gray><gray>.</gray>'
@@ -561,6 +581,7 @@ chat:
     tnt-bed: '<red>⚠ </red><yellow>%player% </yellow><gray>destroyed the enemy bed with </gray><red>TNT</red><gray>! The opponent''s next fall decides the round. </gray><dark_gray>(%score%)</dark_gray>'
     round-won: '<gradient:#FFD700:#FFA500>%player%</gradient> <gray>won the round! </gray><dark_gray>» </dark_gray><yellow>%score%</yellow>'
   match:
+    ranked-early-leave: '<red>⚠ </red><gray>You left the match early. </gray><red>−%points% XP </red><dark_gray>• </dark_gray><gray>Normal and Classic matches are locked for </gray><yellow>%minutes% min</yellow><gray>.</gray>'
     start: '<gradient:#43E97B:#38F9D7>The duel begins!</gradient> <gray>You face </gray><yellow>%opponent% </yellow><gray>on </gray><yellow>%arena% </yellow><dark_gray>(%mode%)</dark_gray>'
     kill: '<yellow>%killer% </yellow><gray>knocked </gray><red>%victim% </red><gray>off the island! </gray><dark_gray>» </dark_gray><gold>Streak: %streak%</gold>'
     fall: '<red>☠ </red><gray>You fell into the void.</gray>'
@@ -667,6 +688,8 @@ currency:
 
 gui:
   preferences:
+    visibility: '<gradient:#B16BFF:#6B8BFF>Player visibility</gradient>'
+    visibility-hint: '<gray>Who would you like to see in the waiting lobby?</gray>'
     title: '<dark_gray>Settings</dark_gray>'
     player: '<gold><bold>%player%</bold></gold>'
     saved: '<gray>Your settings are saved automatically.</gray>'
@@ -761,6 +784,9 @@ gui:
     save: '<green>✔ Save</green>'
     cancel: '<red>✘ Cancel</red>'
   map:
+    mode-classic: '<gradient:#5BD8FF:#A487FF>Classic</gradient>'
+    classic: '<gray>• Play for <gold>coins</gold>, XP and wins.</gray>'
+    classic-extras: '<gray>• Your stick skin and wool colour. No extras.</gray>'
     title: '<dark_gray>Choose Map</dark_gray>'
     challenge: '<dark_gray>Challenge · Choose Map</dark_gray>'
     arena: '<gold>%arena%</gold>'
@@ -973,6 +999,7 @@ gui:
         efficiency-3: '<light_purple>Pickaxe · Efficiency III</light_purple>'
 
 display:
+  queue-modes: '<bold><gradient:#C586FF:#5BD8FF>MATCH QUEUE</gradient></bold><newline><white>Normal</white> <#AE97FF>•</#AE97FF> <white>Training</white> <#AE97FF>•</#AE97FF> <white>Classic</white><newline><#D9E5F5>Players</#D9E5F5> <#70FFAD>%players%</#70FFAD> <gray>•</gray> <#D9E5F5>Duels</#D9E5F5> <#62E9FF>%matches%</#62E9FF><newline><gold>▶</gold> <gradient:#FFF29B:#FFBE42>Choose a map</gradient> <gold>◀</gold>'
   title: '<bold><gradient:#9E4CF6:#3477F5>STICKFIGHT</gradient></bold>'
   wins-top: '<gray>Top %size% Wins</gray>'
   progress-top: '<gray>Top %size% Players</gray>'
@@ -1030,6 +1057,7 @@ duel:
   bonus: 'Daily bonus ×%multiplier%'
   limit: 'Daily cap reached'
 observe:
+  filter-classic: '<yellow>Classic</yellow>'
   tool-switch: '<gradient:#B16BFF:#6B8BFF>Switch player</gradient>'
   tool-switch-lore: '<gray>Right-click to switch to the other player</gray>'
   tool-equipment: '<gradient:#B16BFF:#6B8BFF>Equipment</gradient>'

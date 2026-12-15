@@ -1,0 +1,25 @@
+title:
+  enabled: true
+  text: "✦ STICKFIGHT ✦"
+  gradient:
+    enabled: true
+    start: "#FFD93D"
+    end: "#FF6B35"
+    bold: true
+  animation-ticks: 6
+
+update-interval: 20
+
+lines:
+  12: " "
+  11: "<dark_gray><bold>•</bold></dark_gray> <white><bold>Score:</bold></white>"
+  10: "<dark_gray><bold>➥</bold></dark_gray> <yellow>%stickfight_board_score%</yellow>"
+  9: "%stickfight_board_point%"
+  8: "<dark_gray><bold>•</bold></dark_gray> <white><bold>Combat:</bold></white>"
+  7: "<dark_gray><bold>➥</bold></dark_gray> <green>%stickfight_board_kills%</green> <gray>Kills</gray>"
+  6: "<dark_gray><bold>➥</bold></dark_gray> <red>%stickfight_board_deaths%</red> <gray>Deaths</gray>"
+  5: "<dark_gray><bold>➥</bold></dark_gray> <aqua>%stickfight_board_match_kd%</aqua> <gray>K/D</gray>"
+  4: "<dark_gray><bold>➥</bold></dark_gray> <gold>%stickfight_board_streak%</gold> <gray>Killstreak</gray>"
+  3: "    "
+  2: "<dark_gray><bold>•</bold></dark_gray> <white><bold>Progress:</bold></white>"
+  1: "<dark_gray><bold>➥</bold></dark_gray> %stickfight_board_rank%"

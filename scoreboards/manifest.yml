@@ -156,3 +156,30 @@ profiles:
       - id: stickfight_spectator_en
         path: profiles/stickfight/stickfight_spectator_en.yml
         sha256: b6a84f9e897d228c561532682c7a02f59e266eea2f6d2bc0029b36b85ca9127f
+      - id: stickfight_ingame_compact
+        path: profiles/stickfight/stickfight_ingame_compact.yml
+        sha256: 5891fe074ebc575561c08b6119d5390c328d10d3039d880d9221937df9214cbe
+      - id: stickfight_ending_compact
+        path: profiles/stickfight/stickfight_ending_compact.yml
+        sha256: 7ae3f773349c46aa05c963dba946a6eae5120f1842952ce5a52fc6c2cc5c3cc9
+      - id: stickfight_spectator_compact
+        path: profiles/stickfight/stickfight_spectator_compact.yml
+        sha256: 9d83f3be8c40d019019e6b1b4305b66e94c19e8dd574b0ef0242e61123393a7e
+      - id: stickfight_ingame_compact_de
+        path: profiles/stickfight/stickfight_ingame_compact_de.yml
+        sha256: 5891fe074ebc575561c08b6119d5390c328d10d3039d880d9221937df9214cbe
+      - id: stickfight_ending_compact_de
+        path: profiles/stickfight/stickfight_ending_compact_de.yml
+        sha256: 7ae3f773349c46aa05c963dba946a6eae5120f1842952ce5a52fc6c2cc5c3cc9
+      - id: stickfight_spectator_compact_de
+        path: profiles/stickfight/stickfight_spectator_compact_de.yml
+        sha256: 9d83f3be8c40d019019e6b1b4305b66e94c19e8dd574b0ef0242e61123393a7e
+      - id: stickfight_ingame_compact_en
+        path: profiles/stickfight/stickfight_ingame_compact_en.yml
+        sha256: 2c4f51441b540f0edb6f08ead6a6e7c85a12b591a93a1e51cd4b2a2611870e2c
+      - id: stickfight_ending_compact_en
+        path: profiles/stickfight/stickfight_ending_compact_en.yml
+        sha256: 56edb7ebb91632966ee9be34a3cd4eecb58350b72d21720045c8ca39dc9162c9
+      - id: stickfight_spectator_compact_en
+        path: profiles/stickfight/stickfight_spectator_compact_en.yml
+        sha256: 9b31da6941fbc84594897d4a8e3dcbc713f20781cc978ae3f544732e26d34d48

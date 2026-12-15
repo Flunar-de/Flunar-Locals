@@ -314,11 +314,11 @@ profiles:
       - plugin: Stick-Fight
         language: de
         path: fallback/Stick-Fight/locale_de.yml
-        sha256: 13cc975975c6e02f2ad7c6cb901394682516a229a8c0c73f5168cfcc11ba6de5
+        sha256: 441446d0c0f32812a4f38e2af98adc2e7420a97004402e85d45d2b11559f0ee0
       - plugin: Stick-Fight
         language: en
         path: fallback/Stick-Fight/locale_en.yml
-        sha256: 4554f4bd726cef502a7fe481e46c48644e32b2d36228fb1040145c860dcd6ea6
+        sha256: c770e8a061d2f7f57842f49b51443eee7d7782636d502f2b66b108bebb72de07
   smp:
     extends: fallback
     files: []
