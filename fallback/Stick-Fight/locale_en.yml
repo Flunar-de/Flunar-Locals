@@ -581,7 +581,9 @@ chat:
     tnt-bed: '<red>⚠ </red><yellow>%player% </yellow><gray>destroyed the enemy bed with </gray><red>TNT</red><gray>! The opponent''s next fall decides the round. </gray><dark_gray>(%score%)</dark_gray>'
     round-won: '<gradient:#FFD700:#FFA500>%player%</gradient> <gray>won the round! </gray><dark_gray>» </dark_gray><yellow>%score%</yellow>'
   match:
+    next-round: '<gradient:#43E97B:#38F9D7>New round!</gradient> <yellow>%opponent%</yellow> <dark_gray>•</dark_gray> <aqua>%arena%</aqua> <dark_gray>•</dark_gray> <gold>%mode%</gold> <dark_gray>•</dark_gray> <yellow>%score%</yellow>'
     ranked-early-leave: '<red>⚠ </red><gray>You left the match early. </gray><red>−%points% XP </red><dark_gray>• </dark_gray><gray>Normal and Classic matches are locked for </gray><yellow>%minutes% min</yellow><gray>.</gray>'
+    ranked-xp-net: '<gray>Net XP change </gray><dark_gray>» </dark_gray><aqua>%points% XP</aqua>'
     start: '<gradient:#43E97B:#38F9D7>The duel begins!</gradient> <gray>You face </gray><yellow>%opponent% </yellow><gray>on </gray><yellow>%arena% </yellow><dark_gray>(%mode%)</dark_gray>'
     kill: '<yellow>%killer% </yellow><gray>knocked </gray><red>%victim% </red><gray>off the island! </gray><dark_gray>» </dark_gray><gold>Streak: %streak%</gold>'
     fall: '<red>☠ </red><gray>You fell into the void.</gray>'
@@ -868,6 +870,7 @@ gui:
       consumables: '<gray>Buy individual supplies for your duels.</gray>'
       equipment: '<gray>Choose your gear and supplies.</gray>'
     descriptions:
+      bed-break-sounds: '<gray>Your fanfare when you destroy the enemy bed.</gray>'
       kill-effects: '<gray>Plays when you earn a kill.</gray>'
       bed-effects: '<gray>Appears at the destroyed bed.</gray>'
       victory-effects: '<gray>Plays when you win a duel.</gray>'
@@ -876,7 +879,6 @@ gui:
       victory-sounds: '<gray>Plays when you win a duel.</gray>'
       sponge: '<gray>Removes nearby water and lava placed by players.</gray>'
       rescue-platform: '<gray>Creates a temporary 3×3 platform during a fall.</gray>'
-      quick-bridge: '<gray>Builds a bridge ahead using your own blocks.</gray>'
       stick-skins: '<gray>Same knockback, no health damage.</gray>'
       block-colors: '<gray>Unlock this colour for wool and concrete.</gray>'
       tools: '<gray>Permanent tool level for both modes.</gray>'
@@ -929,7 +931,6 @@ gui:
       glow-ink-sac: '<aqua>Glow Ink Sac</aqua>'
       sponge: '<yellow>Sponge</yellow>'
       rescue-platform: '<green>Rescue Platform</green>'
-      quick-bridge: '<gold>Quick Bridge</gold>'
       standard: '<white>Default</white>'
       hearts: '<red>Hearts</red>'
       souls: '<aqua>Souls</aqua>'

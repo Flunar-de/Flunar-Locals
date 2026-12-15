@@ -581,7 +581,9 @@ chat:
     tnt-bed: '<red>⚠ </red><yellow>%player% </yellow><gray>hat das gegnerische Bett mit </gray><red>TNT </red><gray>zerstört! Der nächste Sturz des Gegners entscheidet die Runde. </gray><dark_gray>(%score%)</dark_gray>'
     round-won: '<gradient:#FFD700:#FFA500>%player%</gradient> <gray>hat die Runde gewonnen! </gray><dark_gray>» </dark_gray><yellow>%score%</yellow>'
   match:
+    next-round: '<gradient:#43E97B:#38F9D7>Neue Runde!</gradient> <yellow>%opponent%</yellow> <dark_gray>•</dark_gray> <aqua>%arena%</aqua> <dark_gray>•</dark_gray> <gold>%mode%</gold> <dark_gray>•</dark_gray> <yellow>%score%</yellow>'
     ranked-early-leave: '<red>⚠ </red><gray>Du hast die Runde vorzeitig verlassen. </gray><red>−%points% XP </red><dark_gray>• </dark_gray><gray>Normal und Klassisch sind für </gray><yellow>%minutes% Min. </yellow><gray>gesperrt.</gray>'
+    ranked-xp-net: '<gray>XP nach Verrechnung </gray><dark_gray>» </dark_gray><aqua>%points% XP</aqua>'
     start: '<gradient:#43E97B:#38F9D7>Das Duell beginnt!</gradient> <gray>Du spielst gegen </gray><yellow>%opponent% </yellow><gray>auf </gray><yellow>%arena% </yellow><dark_gray>(%mode%)</dark_gray>'
     kill: '<yellow>%killer% </yellow><gray>hat </gray><red>%victim% </red><gray>von der Insel geschlagen! </gray><dark_gray>» </dark_gray><gold>Serie: %streak%</gold>'
     fall: '<red>☠ </red><gray>Du bist ins Void gefallen.</gray>'
@@ -868,6 +870,7 @@ gui:
       consumables: '<gray>Kaufe einzelne Extras für deine Duelle.</gray>'
       equipment: '<gray>Wähle deine Ausrüstung und Vorräte.</gray>'
     descriptions:
+      bed-break-sounds: '<gray>Deine Fanfare, wenn du das gegnerische Bett zerstörst.</gray>'
       kill-effects: '<gray>Erscheint bei einem gewerteten Kill.</gray>'
       bed-effects: '<gray>Erscheint am zerstörten Bett.</gray>'
       victory-effects: '<gray>Erscheint nach einem gewonnenen Duell.</gray>'
@@ -876,7 +879,6 @@ gui:
       victory-sounds: '<gray>Spielt nach deinem Sieg im Duell.</gray>'
       sponge: '<gray>Entfernt gesetztes Wasser und Lava in der Nähe.</gray>'
       rescue-platform: '<gray>Erzeugt beim Fallen kurz eine 3×3-Plattform.</gray>'
-      quick-bridge: '<gray>Baut vor dir eine Brücke aus deinen Blöcken.</gray>'
       stick-skins: '<gray>Gleicher Rückstoß, kein Herzschaden.</gray>'
       block-colors: '<gray>Schaltet die Farbe für Wolle und Beton frei.</gray>'
       tools: '<gray>Dauerhafte Werkzeugstufe für beide Modi.</gray>'
@@ -929,7 +931,6 @@ gui:
       glow-ink-sac: '<aqua>Leuchttintenbeutel</aqua>'
       sponge: '<yellow>Schwamm</yellow>'
       rescue-platform: '<green>Rettungsplattform</green>'
-      quick-bridge: '<gold>Schnellbrücke</gold>'
       standard: '<white>Standard</white>'
       hearts: '<red>Herzen</red>'
       souls: '<aqua>Seelen</aqua>'
