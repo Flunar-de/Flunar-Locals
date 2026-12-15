@@ -322,11 +322,11 @@ profiles:
       - plugin: Flunar-QuestAPI
         language: de
         path: fallback/Flunar-QuestAPI/locale_de.yml
-        sha256: 9b15d0e8181358a7fb0a60d0d2be1c3435d717f074485e73a71825032a3cf8e3
+        sha256: 7e4ba5093a809958579a8510586e16f281ac23ec43c3c3c67f21c719dcf4103d
       - plugin: Flunar-QuestAPI
         language: en
         path: fallback/Flunar-QuestAPI/locale_en.yml
-        sha256: ff959df4da4bdca6f961cf692b28c203e916368d0ce07035216e7c1363a25c0a
+        sha256: e24e7b8b47f47e1753cb5ae87e413567764417273f282563017b50e677f0e45c
   smp:
     extends: fallback
     files: []
