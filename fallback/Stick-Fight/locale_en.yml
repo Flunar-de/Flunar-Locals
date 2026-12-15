@@ -879,6 +879,7 @@ display:
   queue: '<bold><gradient:#9E4CF6:#3477F5>QUEUE</gradient></bold>'
   queue-active: '<gray>%players% Players</gray><dark_gray> • </dark_gray><gray>%matches% Duels</gray>'
   queue-action: '<gradient:#32B5F7:#215AE8>Click to play</gradient>'
+  queue-panel: '<bold><gradient:#C586FF:#5BD8FF>MATCH QUEUE</gradient></bold><newline><white>Normal</white> <#AE97FF>•</#AE97FF> <white>Training</white><newline><#D9E5F5>Players</#D9E5F5> <#70FFAD>%players%</#70FFAD> <gray>•</gray> <#D9E5F5>Duels</#D9E5F5> <#62E9FF>%matches%</#62E9FF><newline><gold>▶</gold> <gradient:#FFF29B:#FFBE42>Choose a map</gradient> <gold>◀</gold>'
   shop: '<bold><gradient:#9E4CF6:#3477F5>SHOP</gradient></bold>'
   items: '<gray>Skins</gray><dark_gray> • </dark_gray><gray>Blocks</gray><dark_gray> • </dark_gray><gray>Extras</gray>'
   shop-action: '<gradient:#32B5F7:#215AE8>Click to open</gradient>'

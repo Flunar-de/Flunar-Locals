@@ -879,6 +879,7 @@ display:
   queue: '<bold><gradient:#9E4CF6:#3477F5>WARTESCHLANGE</gradient></bold>'
   queue-active: '<gray>%players% Spieler</gray><dark_gray> • </dark_gray><gray>%matches% Duelle</gray>'
   queue-action: '<gradient:#32B5F7:#215AE8>Klicke zum Spielen</gradient>'
+  queue-panel: '<bold><gradient:#C586FF:#5BD8FF>WARTESCHLANGE</gradient></bold><newline><white>Normal</white> <#AE97FF>•</#AE97FF> <white>Training</white><newline><#D9E5F5>Spieler</#D9E5F5> <#70FFAD>%players%</#70FFAD> <gray>•</gray> <#D9E5F5>Duelle</#D9E5F5> <#62E9FF>%matches%</#62E9FF><newline><gold>▶</gold> <gradient:#FFF29B:#FFBE42>Karte wählen</gradient> <gold>◀</gold>'
   shop: '<bold><gradient:#9E4CF6:#3477F5>SHOP</gradient></bold>'
   items: '<gray>Skins</gray><dark_gray> • </dark_gray><gray>Blöcke</gray><dark_gray> • </dark_gray><gray>Extras</gray>'
   shop-action: '<gradient:#32B5F7:#215AE8>Klicke zum Öffnen</gradient>'
