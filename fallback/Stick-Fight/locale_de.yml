@@ -469,6 +469,10 @@ overlay:
 
 chat:
   training:
+    skin-invalid: '<red>✘ </red><gray>Gib einen gültigen Java-Spielernamen mit bis zu 16 Zeichen ein.</gray>'
+    skin-wait: '<yellow>⚠ </yellow><gray>Warte kurz, bevor du einen weiteren Skin suchst.</gray>'
+    skin-unavailable: '<red>✘ </red><gray>Der Skin konnte nicht geladen werden. Deine Auswahl bleibt erhalten.</gray>'
+    skin-selected: '<gradient:#43E97B:#38F9D7>Bot-Training</gradient> <dark_gray>»</dark_gray> <gray>Dein Bot trägt jetzt den Skin von </gray><yellow>%player%</yellow><gray>.</gray>'
     start: '<gradient:#43E97B:#38F9D7>Bot-Training</gradient> <dark_gray>»</dark_gray> <yellow>%bot%</yellow> <dark_gray>•</dark_gray> <aqua>%arena%</aqua> <dark_gray>•</dark_gray> <gold>%type%</gold> <dark_gray>•</dark_gray> <yellow>%difficulty%</yellow>'
     unavailable: '<red>Das Bot-Training ist gerade nicht verfügbar.</red>'
     limit: '<red>✘ </red><gray>Gerade ist kein Trainingsplatz frei. Versuche es gleich noch einmal.</gray>'
@@ -834,6 +838,8 @@ gui:
     lore: '<gray>Klicke um zuzuschauen</gray>'
     players: '<gradient:#43E97B:#38F9D7>Spieler der Runde</gradient>'
     teleport: '<gray>Klicke um zu teleportieren</gray>'
+    other-matches: '<gradient:#43E97B:#38F9D7>Andere Runden</gradient>'
+    no-others: '<gray>Gerade läuft keine andere Runde.</gray>'
     leave: '<red>Zuschauen beenden</red>'
   moderation:
     title: '<gradient:#FFD93D:#FF9A3D>Moderation</gradient>'
@@ -1204,6 +1210,10 @@ training:
     auto: '<yellow>Klicke zum Starten des Bot-Trainings</yellow>'
     speed: '<aqua>%cps% CPS </aqua><dark_gray>• </dark_gray><yellow>%millis% ms </yellow><gray>Reaktionszeit</gray>'
     skin-name: '<yellow>%skin%</yellow>'
+    custom-skin: '<gradient:#43E97B:#38F9D7>Spieler-Skin</gradient>'
+    custom-skin-hint: '<gray>Gib den Namen eines Java-Spielers ein.</gray>'
+    skin-input: '<yellow>Java-Spielername</yellow>'
+    skin-apply: '<green>Skin übernehmen</green>'
     temporary: '<gray>Deine Auswahl gilt bis zum Verlassen des Servers.</gray>'
     shared: '<gray>Material und Werkzeug gelten für euch beide.</gray>'
     mirror-on: '<gray>Der Bot übernimmt deine Ausrüstung.</gray>'
