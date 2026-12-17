@@ -338,7 +338,6 @@ titles:
     entry:
       name: "%display%"
       id: "<dark_gray>ID: <gray>%title%"
-      description: "<gray>%description%"
       selected: "<green>✔ Aktuell ausgewählt"
       click: "<dark_gray>» <yellow>Klicke zum Auswählen"
     reset:
