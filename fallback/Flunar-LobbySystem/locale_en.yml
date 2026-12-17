@@ -1265,7 +1265,7 @@ pvp:
     info-jump: "<gradient:#8AEAFF:#B8FFC7>Jump down to start PvP</gradient>"
     info-exit: "<gray>Leave with <gradient:#FFD166:#FF9F1C><bold>/exit</bold></gradient>"
     info-combat: "<gradient:#FFB4A8:#FF4B4B>Combat logout (%seconds% sec.) counts as a death</gradient>"
-    info-protection: "<gradient:#B8FFC7:#3DDC97>%protection% seconds of spawn protection on entry</gradient>"
+    info-protection: "<gradient:#B8FFC7:#3DDC97>%protection% sec. spawn protection, ends when you attack</gradient>"
   admin:
     usage: "<red>Usage: /ls pvp <pos1|pos2|setspawn|info|reload> [x y z]"
     invalid-number: "<red>Please enter valid coordinates."
