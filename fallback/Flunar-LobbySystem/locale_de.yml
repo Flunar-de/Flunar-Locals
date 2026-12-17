@@ -327,6 +327,23 @@ navigator:
     lore-1: "<dark_gray>» <gray>Teleportiere dich zum Marktplatz."
     lore-2: ""
     lore-3: "<dark_gray>» <yellow>Klicke zum Teleportieren"
+  cat-pvp-arena:
+    name: "<gradient:#FF6B6B:#FFD166><bold>PvP-Arena</bold></gradient> <dark_gray>• <gray>Kämpfe um die Kills"
+    lore-1: "<dark_gray>» <gray>Teleportiere dich zur PvP-Arena."
+    lore-2: "<dark_gray>» <gray>Betritt den Bereich und kämpfe um die meisten Kills."
+    lore-3: ""
+    lore-4: "<dark_gray>» <yellow>Klicke zum Teleportieren"
+  cat-the-backrooms:
+    name: "<gradient:#FFE9A8:#FFD166><bold>The Backrooms</bold></gradient> <dark_gray>• <gray>Verlaufe dich nicht"
+    lore-1: "<dark_gray>» <gray>Teleportiere dich zu den Backrooms."
+    lore-2: ""
+    lore-3: "<dark_gray>» <yellow>Klicke zum Teleportieren"
+  cat-taverne:
+    name: "<gradient:#FFD166:#FF9F1C><bold>Taverne</bold></gradient> <dark_gray>• <gray>Gemütlicher Treffpunkt"
+    lore-1: "<dark_gray>» <gray>Teleportiere dich zur Taverne."
+    lore-2: "<dark_gray>» <gray>Ein kleiner Aufenthaltsbereich zum Entspannen."
+    lore-3: ""
+    lore-4: "<dark_gray>» <yellow>Klicke zum Teleportieren"
   citybuild:
     name: "<gradient:#B8FFC7:#FFD166><bold>Citybuild</bold></gradient> <dark_gray>• <gray>Baue dein Reich"
     description: "Baue deine eigene Stadt, finde Ressourcen und erweitere dein Grundstück. Errichte mächtige Gebäude mit Freunden"

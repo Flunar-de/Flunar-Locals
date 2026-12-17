@@ -327,6 +327,23 @@ navigator:
     lore-1: "<dark_gray>» <gray>Teleport to the marketplace."
     lore-2: ""
     lore-3: "<dark_gray>» <yellow>Click to teleport"
+  cat-pvp-arena:
+    name: "<gradient:#FF6B6B:#FFD166><bold>PvP Arena</bold></gradient> <dark_gray>• <gray>Fight for kills"
+    lore-1: "<dark_gray>» <gray>Teleport to the PvP arena."
+    lore-2: "<dark_gray>» <gray>Enter the area and fight for the most kills."
+    lore-3: ""
+    lore-4: "<dark_gray>» <yellow>Click to teleport"
+  cat-the-backrooms:
+    name: "<gradient:#FFE9A8:#FFD166><bold>The Backrooms</bold></gradient> <dark_gray>• <gray>Don't get lost"
+    lore-1: "<dark_gray>» <gray>Teleport to the Backrooms."
+    lore-2: ""
+    lore-3: "<dark_gray>» <yellow>Click to teleport"
+  cat-taverne:
+    name: "<gradient:#FFD166:#FF9F1C><bold>Tavern</bold></gradient> <dark_gray>• <gray>Cozy meeting spot"
+    lore-1: "<dark_gray>» <gray>Teleport to the tavern."
+    lore-2: "<dark_gray>» <gray>A small lounge area to relax."
+    lore-3: ""
+    lore-4: "<dark_gray>» <yellow>Click to teleport"
 
   citybuild:
     name: "<gradient:#B8FFC7:#FFD166><bold>Citybuild</bold></gradient> <dark_gray>• <gray>Build Your Empire"
