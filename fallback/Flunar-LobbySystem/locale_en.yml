@@ -1657,3 +1657,10 @@ cookie-block-set: "<green>Cookie block set."
 gadgets-enderpearl-name: "<dark_purple>Ender pearl gadget"
 gadgets-enderpearl-lore-1: "<gray>Throw me!"
 gadgets-enderpearl-lore-2: "<gray>You fly along!"
+
+quest-reminder:
+  message: "<gray>Open quests: %quests% <click:run_command:'/quest'><hover:show_text:'<gray>Click to open'><yellow>[Open quests]</yellow></hover></click>"
+  daily: "<white>%amount%</white> <gray>daily</gray>"
+  weekly: "<white>%amount%</white> <gray>weekly</gray>"
+  monthly: "<white>%amount%</white> <gray>monthly</gray>"
+  and: "<gray> and </gray>"

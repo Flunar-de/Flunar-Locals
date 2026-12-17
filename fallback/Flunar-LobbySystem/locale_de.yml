@@ -1629,3 +1629,10 @@ cookie-block-set: "<green>Cookie-Block gesetzt."
 gadgets-enderpearl-name: "<dark_purple>Enderperle-Gadget"
 gadgets-enderpearl-lore-1: "<gray>Wirf mich!"
 gadgets-enderpearl-lore-2: "<gray>Du fliegst mit!"
+
+quest-reminder:
+  message: "<gray>Offene Quests: %quests% <click:run_command:'/quest'><hover:show_text:'<gray>Klicken zum Öffnen'><yellow>[Quests öffnen]</yellow></hover></click>"
+  daily: "<white>%amount%</white> <gray>täglich</gray>"
+  weekly: "<white>%amount%</white> <gray>wöchentlich</gray>"
+  monthly: "<white>%amount%</white> <gray>monatlich</gray>"
+  and: "<gray> und </gray>"
