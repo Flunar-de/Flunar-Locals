@@ -314,11 +314,11 @@ profiles:
       - plugin: Stick-Fight
         language: de
         path: fallback/Stick-Fight/locale_de.yml
-        sha256: 16bebe05d63a846fc19ddba8e5dc441a48b6435011dd070ee5f0d3b537add3ef
+        sha256: 70cb42eddf9b5e118a9acf5d3ae8ed736f877f4eddbc2ca86be2f3702a46b4ff
       - plugin: Stick-Fight
         language: en
         path: fallback/Stick-Fight/locale_en.yml
-        sha256: 41bb34fde662a9367d603e7a2756994950083775bc149c4032731b19334ab0e2
+        sha256: 7c674acf1db0c809300dc9708e2e89919b4856904a3d962a98b0b959215e4f40
       - plugin: Flunar-QuestAPI
         language: de
         path: fallback/Flunar-QuestAPI/locale_de.yml

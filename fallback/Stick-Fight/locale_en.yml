@@ -466,6 +466,10 @@ overlay:
 
 chat:
   botfight:
+    joined: '<gradient:#43E97B:#38F9D7>Bot duel</gradient> <dark_gray>»</dark_gray> <gray>You are watching a duel hosted by </gray><yellow>%player%</yellow> <gray>on </gray><aqua>%arena%</aqua><gray>.</gray> <dark_gray>•</dark_gray> <yellow>Compass</yellow> <gray>to switch bots</gray> <dark_gray>•</dark_gray> <yellow>/sf leave</yellow>'
+    join-unavailable: '<red>✘ </red><gray>You cannot join this bot duel right now. Use </gray><yellow>Tab</yellow> <gray>in the waiting lobby to select an active host.</gray>'
+    only-starter: '<red>✘ </red><gray>Only the host can restart or stop this bot duel. Use </gray><yellow>/sf leave</yellow> <gray>to stop watching.</gray>'
+    usage-join: '<gray>Watch with </gray><yellow>/sf debug botfight join </yellow><aqua>PlayerName</aqua>'
     start: '<gradient:#43E97B:#38F9D7>Bot duel</gradient> <dark_gray>»</dark_gray> <aqua>%arena%</aqua> <dark_gray>•</dark_gray> <gold>Expert</gold> <dark_gray>•</dark_gray> <yellow>Stick and blocks</yellow>'
     start-all: '<gradient:#43E97B:#38F9D7>Bot duel</gradient> <dark_gray>»</dark_gray> <aqua>%arena%</aqua> <dark_gray>•</dark_gray> <gold>Expert</gold> <dark_gray>•</dark_gray> <yellow>All extras</yellow>'
     controls: '<gray>Switch bots with the </gray><yellow>compass</yellow> <dark_gray>•</dark_gray> <yellow>/sf debug botfight restart</yellow> <dark_gray>•</dark_gray> <yellow>/sf leave</yellow>'

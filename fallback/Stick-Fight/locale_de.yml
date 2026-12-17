@@ -466,6 +466,10 @@ overlay:
 
 chat:
   botfight:
+    joined: '<gradient:#43E97B:#38F9D7>Botduell</gradient> <dark_gray>»</dark_gray> <gray>Du schaust dem Duell von </gray><yellow>%player%</yellow> <gray>auf </gray><aqua>%arena%</aqua> <gray>zu.</gray> <dark_gray>•</dark_gray> <yellow>Kompass</yellow> <gray>zum Wechseln</gray> <dark_gray>•</dark_gray> <yellow>/sf leave</yellow>'
+    join-unavailable: '<red>✘ </red><gray>Du kannst diesem Botduell gerade nicht beitreten. Wähle in der Wartelobby mit </gray><yellow>Tab</yellow> <gray>einen aktiven Starter aus.</gray>'
+    only-starter: '<red>✘ </red><gray>Nur der Starter kann das Botduell neu starten oder beenden. Mit </gray><yellow>/sf leave</yellow> <gray>hörst du auf zuzuschauen.</gray>'
+    usage-join: '<gray>Zuschauen mit </gray><yellow>/sf debug botfight join </yellow><aqua>Spielername</aqua>'
     start: '<gradient:#43E97B:#38F9D7>Botduell</gradient> <dark_gray>»</dark_gray> <aqua>%arena%</aqua> <dark_gray>•</dark_gray> <gold>Experte</gold> <dark_gray>•</dark_gray> <yellow>Stock und Blöcke</yellow>'
     start-all: '<gradient:#43E97B:#38F9D7>Botduell</gradient> <dark_gray>»</dark_gray> <aqua>%arena%</aqua> <dark_gray>•</dark_gray> <gold>Experte</gold> <dark_gray>•</dark_gray> <yellow>Alle Extras</yellow>'
     controls: '<gray>Bot wechseln mit dem </gray><yellow>Kompass</yellow> <dark_gray>•</dark_gray> <yellow>/sf debug botfight restart</yellow> <dark_gray>•</dark_gray> <yellow>/sf leave</yellow>'
