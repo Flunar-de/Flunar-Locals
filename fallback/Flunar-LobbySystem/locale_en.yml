@@ -1147,7 +1147,8 @@ lobbysystem-help-3: "<yellow>/ls setvoid <height> <gray>- Sets the void teleport
 lobbysystem-help-4: "<yellow>/ls reload <gray>- Reloads the config"
 lobbysystem-help-5: "<yellow>/ls removegadget <player|uuid> <gadget-id> <gray>- Removes a purchased gadget"
 lobbysystem-help-6: "<yellow>/ls help <gray>- Shows this help"
-lobbysystem-help-7: "<gold>-------- Help: /lobbysystem --------"
+lobbysystem-help-7: "<yellow>/ls pvp <pos1|pos2|setspawn|info|reload> <gray>- Sets up the PvP area"
+lobbysystem-help-8: "<gold>-------- Help: /lobbysystem --------"
 
 gadget-admin:
   remove-usage: "<red>Usage: /ls removegadget <player|uuid> <gadget-id>"
@@ -1217,6 +1218,25 @@ parkour:
   gadgets-blocked: "<#FFB4A8>Gadgets are disabled during the run"
   new-best: "<#FFD166>New best: %score% blocks"
   actionbar: "<gradient:#8AEAFF:#B8FFC7>%time%</gradient> <dark_gray>• <#FFD166>Score: <white>%score% <dark_gray>| <#B8FFC7>Best: <white>%best%"
+
+pvp:
+  entered: "<red>⚔ Entered the PvP arena <gray>- Fight for the most kills!"
+  left: "<yellow>Left the PvP arena"
+  kill: "<green>+1 Kill <gray>(%victim%) <dark_gray>• <yellow>%kills% Kills"
+  death: "<red>You were killed by <yellow>%killer%"
+  death-environment: "<red>You died"
+  protection: "<aqua>Spawn protection for %seconds% seconds"
+  in-safe-zone: "<red>PvP is disabled in the spawn area"
+  target-protected: "<red>This player is still protected"
+  admin:
+    usage: "<red>Usage: /ls pvp <pos1|pos2|setspawn|info|reload> [x y z]"
+    invalid-number: "<red>Please enter valid coordinates."
+    pos-set: "<green>PvP area position %index% set: <yellow>%x%, %y%, %z%"
+    region-ready: "<gray>The PvP area is now active."
+    spawn-set: "<green>PvP spawn set. Players who die appear here and are protected inside the spawn radius."
+    reloaded: "<green>pvp.yml reloaded."
+    not-set: "<red>not set"
+    info: "<gray>PvP enabled: <yellow>%enabled% <gray>| Area: <yellow>%region% <gray>| Spawn: <yellow>%spawn% <gray>| Safe radius: <yellow>%radius% <gray>| Players: <yellow>%players%"
 
 ui:
   back: "<yellow>Back"

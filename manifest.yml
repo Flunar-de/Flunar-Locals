@@ -34,11 +34,11 @@ profiles:
       - plugin: Flunar-LobbySystem
         language: de
         path: fallback/Flunar-LobbySystem/locale_de.yml
-        sha256: 2b2cc01bc34df97a708c24a72730e9aa6260050e74273d608865885db2f68707
+        sha256: 81ff034e04e6f9922595772852fd18d40a9ab5b4ff8c95f21541ce23cb5b2609
       - plugin: Flunar-LobbySystem
         language: en
         path: fallback/Flunar-LobbySystem/locale_en.yml
-        sha256: b736494affe4dd3e6dd6b62deb190ad7d4106406032750112306195f99d92383
+        sha256: 5a8c0f8b6a07550c06c36c5006d6cbae96cf68d5dd9a8f7576deca06fbfec9de
       - plugin: Flunar-ClanSystem
         language: de
         path: fallback/Flunar-ClanSystem/locale_de.yml

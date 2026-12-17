@@ -1119,7 +1119,8 @@ lobbysystem-help-3: "<yellow>/ls setvoid <höhe> <gray>- Setzt die Void-Teleport
 lobbysystem-help-4: "<yellow>/ls reload <gray>- Lädt die Config neu"
 lobbysystem-help-5: "<yellow>/ls removegadget <spieler|uuid> <gadget-id> <gray>- Entfernt ein gekauftes Gadget"
 lobbysystem-help-6: "<yellow>/ls help <gray>- Zeigt diese Hilfe an"
-lobbysystem-help-7: "<gold>-------- Help: /lobbysystem --------"
+lobbysystem-help-7: "<yellow>/ls pvp <pos1|pos2|setspawn|info|reload> <gray>- Richtet den PvP-Bereich ein"
+lobbysystem-help-8: "<gold>-------- Help: /lobbysystem --------"
 
 gadget-admin:
   remove-usage: "<red>Benutze: /ls removegadget <spieler|uuid> <gadget-id>"
@@ -1189,6 +1190,25 @@ parkour:
   gadgets-blocked: "<#FFB4A8>Gadgets sind während des Runs deaktiviert"
   new-best: "<#FFD166>Neuer Bestwert: %score% Blöcke"
   actionbar: "<gradient:#8AEAFF:#B8FFC7>%time%</gradient> <dark_gray>• <#FFD166>Score: <white>%score% <dark_gray>| <#B8FFC7>Best: <white>%best%"
+
+pvp:
+  entered: "<red>⚔ PvP-Arena betreten <gray>- Kämpfe um die meisten Kills!"
+  left: "<yellow>PvP-Arena verlassen"
+  kill: "<green>+1 Kill <gray>(%victim%) <dark_gray>• <yellow>%kills% Kills"
+  death: "<red>Du wurdest von <yellow>%killer% <red>getötet"
+  death-environment: "<red>Du bist gestorben"
+  protection: "<aqua>Spawn-Schutz für %seconds% Sekunden"
+  in-safe-zone: "<red>Im Spawn-Bereich ist PvP deaktiviert"
+  target-protected: "<red>Dieser Spieler ist noch geschützt"
+  admin:
+    usage: "<red>Benutze: /ls pvp <pos1|pos2|setspawn|info|reload> [x y z]"
+    invalid-number: "<red>Bitte gib gültige Koordinaten ein."
+    pos-set: "<green>PvP-Bereich Position %index% gesetzt: <yellow>%x%, %y%, %z%"
+    region-ready: "<gray>Der PvP-Bereich ist jetzt aktiv."
+    spawn-set: "<green>PvP-Spawn gesetzt. Gestorbene Spieler erscheinen hier und sind im Spawn-Radius geschützt."
+    reloaded: "<green>pvp.yml neu geladen."
+    not-set: "<red>nicht gesetzt"
+    info: "<gray>PvP aktiv: <yellow>%enabled% <gray>| Bereich: <yellow>%region% <gray>| Spawn: <yellow>%spawn% <gray>| Schutz-Radius: <yellow>%radius% <gray>| Spieler: <yellow>%players%"
 
 ui:
   back: "<yellow>Zurück"
