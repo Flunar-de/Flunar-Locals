@@ -1233,7 +1233,7 @@ pvp:
     invalid-number: "<red>Please enter valid coordinates."
     pos-set: "<green>PvP area position %index% set: <yellow>%x%, %y%, %z%"
     region-ready: "<gray>The PvP area is now active."
-    spawn-set: "<green>PvP spawn set. Players who die appear here and are protected inside the spawn radius."
+    spawn-set: "<green>PvP spawn set. Players who die appear here."
     reloaded: "<green>pvp.yml reloaded."
     not-set: "<red>not set"
     info: "<gray>PvP enabled: <yellow>%enabled% <gray>| Area: <yellow>%region% <gray>| Spawn: <yellow>%spawn% <gray>| Safe radius: <yellow>%radius% <gray>| Players: <yellow>%players%"

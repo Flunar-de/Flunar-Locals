@@ -1205,7 +1205,7 @@ pvp:
     invalid-number: "<red>Bitte gib gültige Koordinaten ein."
     pos-set: "<green>PvP-Bereich Position %index% gesetzt: <yellow>%x%, %y%, %z%"
     region-ready: "<gray>Der PvP-Bereich ist jetzt aktiv."
-    spawn-set: "<green>PvP-Spawn gesetzt. Gestorbene Spieler erscheinen hier und sind im Spawn-Radius geschützt."
+    spawn-set: "<green>PvP-Spawn gesetzt. Gestorbene Spieler erscheinen hier."
     reloaded: "<green>pvp.yml neu geladen."
     not-set: "<red>nicht gesetzt"
     info: "<gray>PvP aktiv: <yellow>%enabled% <gray>| Bereich: <yellow>%region% <gray>| Spawn: <yellow>%spawn% <gray>| Schutz-Radius: <yellow>%radius% <gray>| Spieler: <yellow>%players%"
