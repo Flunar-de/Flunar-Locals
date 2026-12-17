@@ -10,11 +10,11 @@ profiles:
       - plugin: Flunar-Core
         language: de
         path: fallback/Flunar-Core/locale_de.yml
-        sha256: 658dc8512775a9279d4a78aa1cbb35a7f2a07dba1f18c6352b7f0d02af9692cb
+        sha256: 825535c7ae03588b1b0372da7ad736d78fb7ce07b80129c036f785ac6d4a4dc1
       - plugin: Flunar-Core
         language: en
         path: fallback/Flunar-Core/locale_en.yml
-        sha256: 9214a76f1d8e9a995dc40cbcaee20f4ac2843935e767ea7b06504cbf1ef84e58
+        sha256: 35cc8b921b05fdb46df4c24ff691c21ef57135ff81a4b4d878211a17c26aed15
       - plugin: Flunar-Shop
         language: de
         path: fallback/Flunar-Shop/locale_de.yml
