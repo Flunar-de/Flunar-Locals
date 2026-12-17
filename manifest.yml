@@ -34,11 +34,11 @@ profiles:
       - plugin: Flunar-LobbySystem
         language: de
         path: fallback/Flunar-LobbySystem/locale_de.yml
-        sha256: e9d50353df52791144973487192da0aa9a3404e58ab8c14af7fcfe1998e6d3b7
+        sha256: 51311434e311c4015b0eafc803bc45c8985c18d33321f27005e236e929761967
       - plugin: Flunar-LobbySystem
         language: en
         path: fallback/Flunar-LobbySystem/locale_en.yml
-        sha256: 33160e9b5922f20d4fc90f17a72d192f4b4cef41198fab8d2c57308a2434e8e6
+        sha256: fd61ee70d791b1723769db7cb5400932d05b6f35c00c2382249f6574664090a4
       - plugin: Flunar-ClanSystem
         language: de
         path: fallback/Flunar-ClanSystem/locale_de.yml
@@ -322,11 +322,11 @@ profiles:
       - plugin: Flunar-QuestAPI
         language: de
         path: fallback/Flunar-QuestAPI/locale_de.yml
-        sha256: 1cf532cad684ac2c39b6f02e5b15f56fbc1496186fe698499e826cc0d1f48f85
+        sha256: 7f76ea624a0b69c7367039e30df667306db7b5e98acb3fc77baaee5fd179638e
       - plugin: Flunar-QuestAPI
         language: en
         path: fallback/Flunar-QuestAPI/locale_en.yml
-        sha256: ec52270f63aef2133df766bcec0eac54e83a9873b86d5f00b9dfbf1b5aae372b
+        sha256: b4b891d8157678b428591d3e8886a0ec48b7bc34ae49965b630dba94e24745ed
   smp:
     extends: fallback
     files: []

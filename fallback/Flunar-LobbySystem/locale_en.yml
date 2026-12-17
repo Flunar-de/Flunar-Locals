@@ -327,6 +327,23 @@ navigator:
     lore-1: "<dark_gray>» <gray>Teleport to the marketplace."
     lore-2: ""
     lore-3: "<dark_gray>» <yellow>Click to teleport"
+  cat-pvp-arena:
+    name: "<gradient:#FF6B6B:#FFD166><bold>PvP Arena</bold></gradient> <dark_gray>• <gray>Fight for kills"
+    lore-1: "<dark_gray>» <gray>Teleport to the PvP arena."
+    lore-2: "<dark_gray>» <gray>Enter the area and fight for the most kills."
+    lore-3: ""
+    lore-4: "<dark_gray>» <yellow>Click to teleport"
+  cat-the-backrooms:
+    name: "<gradient:#FFE9A8:#FFD166><bold>The Backrooms</bold></gradient> <dark_gray>• <gray>Don't get lost"
+    lore-1: "<dark_gray>» <gray>Teleport to the Backrooms."
+    lore-2: ""
+    lore-3: "<dark_gray>» <yellow>Click to teleport"
+  cat-taverne:
+    name: "<gradient:#FFD166:#FF9F1C><bold>Tavern</bold></gradient> <dark_gray>• <gray>Cozy meeting spot"
+    lore-1: "<dark_gray>» <gray>Teleport to the tavern."
+    lore-2: "<dark_gray>» <gray>A small lounge area to relax."
+    lore-3: ""
+    lore-4: "<dark_gray>» <yellow>Click to teleport"
 
   citybuild:
     name: "<gradient:#B8FFC7:#FFD166><bold>Citybuild</bold></gradient> <dark_gray>• <gray>Build Your Empire"
@@ -1147,7 +1164,8 @@ lobbysystem-help-3: "<yellow>/ls setvoid <height> <gray>- Sets the void teleport
 lobbysystem-help-4: "<yellow>/ls reload <gray>- Reloads the config"
 lobbysystem-help-5: "<yellow>/ls removegadget <player|uuid> <gadget-id> <gray>- Removes a purchased gadget"
 lobbysystem-help-6: "<yellow>/ls help <gray>- Shows this help"
-lobbysystem-help-7: "<gold>-------- Help: /lobbysystem --------"
+lobbysystem-help-7: "<yellow>/ls pvp <pos1|pos2|setspawn|info|reload> <gray>- Sets up the PvP area"
+lobbysystem-help-8: "<gold>-------- Help: /lobbysystem --------"
 
 gadget-admin:
   remove-usage: "<red>Usage: /ls removegadget <player|uuid> <gadget-id>"
@@ -1217,6 +1235,37 @@ parkour:
   gadgets-blocked: "<#FFB4A8>Gadgets are disabled during the run"
   new-best: "<#FFD166>New best: %score% blocks"
   actionbar: "<gradient:#8AEAFF:#B8FFC7>%time%</gradient> <dark_gray>• <#FFD166>Score: <white>%score% <dark_gray>| <#B8FFC7>Best: <white>%best%"
+
+pvp:
+  entered: "<red>⚔ Entered the PvP arena <gray>- Fight for the most kills!"
+  left: "<yellow>Left the PvP arena"
+  kill: "<green>+1 Kill <gray>(%victim%) <dark_gray>• <yellow>%kills% Kills"
+  death: "<red>You were killed by <yellow>%killer%"
+  death-environment: "<red>You died"
+  protection: "<aqua>Spawn protection for %seconds% seconds"
+  in-safe-zone: "<red>PvP is disabled in the spawn area"
+  target-protected: "<red>This player is still protected"
+  hologram:
+    title: "<gradient:#FF4B4B:#FFD166><bold>⚔ PvP Top List ⚔</bold></gradient>"
+    place-1: "<gradient:#FFD700:#FFA500><bold>#1</bold></gradient> <white>%name% <dark_gray>• <gradient:#FFD166:#FF9F1C>%kills% Kills</gradient> <gray>(K/D <white>%kd%<gray>)"
+    place-2: "<gradient:#E8E8E8:#9AA5B1><bold>#2</bold></gradient> <white>%name% <dark_gray>• <gradient:#FFD166:#FF9F1C>%kills% Kills</gradient> <gray>(K/D <white>%kd%<gray>)"
+    place-3: "<gradient:#CD7F32:#8C5A2B><bold>#3</bold></gradient> <white>%name% <dark_gray>• <gradient:#FFD166:#FF9F1C>%kills% Kills</gradient> <gray>(K/D <white>%kd%<gray>)"
+    place-4: "<gradient:#8AEAFF:#6C8CFF><bold>#4</bold></gradient> <white>%name% <dark_gray>• <gradient:#FFD166:#FF9F1C>%kills% Kills</gradient> <gray>(K/D <white>%kd%<gray>)"
+    place-5: "<gradient:#8AEAFF:#6C8CFF><bold>#5</bold></gradient> <white>%name% <dark_gray>• <gradient:#FFD166:#FF9F1C>%kills% Kills</gradient> <gray>(K/D <white>%kd%<gray>)"
+    place-empty: "<gradient:#6C7A89:#4A5560><bold>#%place%</bold></gradient> <dark_gray>-"
+    own-title: "<gradient:#8AEAFF:#B8FFC7><bold>✦ Your Stats ✦</bold></gradient>"
+    own-kills: "<gradient:#B8FFC7:#3DDC97>Kills:</gradient> <white>%kills%"
+    own-deaths: "<gradient:#FFB4A8:#FF4B4B>Deaths:</gradient> <white>%deaths%"
+    own-kd: "<gradient:#FFE9A8:#FFD166>K/D:</gradient> <white>%kd%"
+  admin:
+    usage: "<red>Usage: /ls pvp <pos1|pos2|setspawn|info|reload> [x y z]"
+    invalid-number: "<red>Please enter valid coordinates."
+    pos-set: "<green>PvP area position %index% set: <yellow>%x%, %y%, %z%"
+    region-ready: "<gray>The PvP area is now active."
+    spawn-set: "<green>PvP spawn set. Players who die appear here."
+    reloaded: "<green>pvp.yml reloaded."
+    not-set: "<red>not set"
+    info: "<gray>PvP enabled: <yellow>%enabled% <gray>| Area: <yellow>%region% <gray>| Spawn: <yellow>%spawn% <gray>| Safe radius: <yellow>%radius% <gray>| Players: <yellow>%players%"
 
 ui:
   back: "<yellow>Back"
@@ -1657,3 +1706,10 @@ cookie-block-set: "<green>Cookie block set."
 gadgets-enderpearl-name: "<dark_purple>Ender pearl gadget"
 gadgets-enderpearl-lore-1: "<gray>Throw me!"
 gadgets-enderpearl-lore-2: "<gray>You fly along!"
+
+quest-reminder:
+  message: "<gray>Open quests: %quests% <click:run_command:'/quest'><hover:show_text:'<gray>Click to open'><yellow>[Open quests]</yellow></hover></click>"
+  daily: "<white>%amount%</white> <gray>daily</gray>"
+  weekly: "<white>%amount%</white> <gray>weekly</gray>"
+  monthly: "<white>%amount%</white> <gray>monthly</gray>"
+  and: "<gray> and </gray>"

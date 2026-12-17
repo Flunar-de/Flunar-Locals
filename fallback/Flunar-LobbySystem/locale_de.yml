@@ -327,6 +327,23 @@ navigator:
     lore-1: "<dark_gray>» <gray>Teleportiere dich zum Marktplatz."
     lore-2: ""
     lore-3: "<dark_gray>» <yellow>Klicke zum Teleportieren"
+  cat-pvp-arena:
+    name: "<gradient:#FF6B6B:#FFD166><bold>PvP-Arena</bold></gradient> <dark_gray>• <gray>Kämpfe um die Kills"
+    lore-1: "<dark_gray>» <gray>Teleportiere dich zur PvP-Arena."
+    lore-2: "<dark_gray>» <gray>Betritt den Bereich und kämpfe um die meisten Kills."
+    lore-3: ""
+    lore-4: "<dark_gray>» <yellow>Klicke zum Teleportieren"
+  cat-the-backrooms:
+    name: "<gradient:#FFE9A8:#FFD166><bold>The Backrooms</bold></gradient> <dark_gray>• <gray>Verlaufe dich nicht"
+    lore-1: "<dark_gray>» <gray>Teleportiere dich zu den Backrooms."
+    lore-2: ""
+    lore-3: "<dark_gray>» <yellow>Klicke zum Teleportieren"
+  cat-taverne:
+    name: "<gradient:#FFD166:#FF9F1C><bold>Taverne</bold></gradient> <dark_gray>• <gray>Gemütlicher Treffpunkt"
+    lore-1: "<dark_gray>» <gray>Teleportiere dich zur Taverne."
+    lore-2: "<dark_gray>» <gray>Ein kleiner Aufenthaltsbereich zum Entspannen."
+    lore-3: ""
+    lore-4: "<dark_gray>» <yellow>Klicke zum Teleportieren"
   citybuild:
     name: "<gradient:#B8FFC7:#FFD166><bold>Citybuild</bold></gradient> <dark_gray>• <gray>Baue dein Reich"
     description: "Baue deine eigene Stadt, finde Ressourcen und erweitere dein Grundstück. Errichte mächtige Gebäude mit Freunden"
@@ -1119,7 +1136,8 @@ lobbysystem-help-3: "<yellow>/ls setvoid <höhe> <gray>- Setzt die Void-Teleport
 lobbysystem-help-4: "<yellow>/ls reload <gray>- Lädt die Config neu"
 lobbysystem-help-5: "<yellow>/ls removegadget <spieler|uuid> <gadget-id> <gray>- Entfernt ein gekauftes Gadget"
 lobbysystem-help-6: "<yellow>/ls help <gray>- Zeigt diese Hilfe an"
-lobbysystem-help-7: "<gold>-------- Help: /lobbysystem --------"
+lobbysystem-help-7: "<yellow>/ls pvp <pos1|pos2|setspawn|info|reload> <gray>- Richtet den PvP-Bereich ein"
+lobbysystem-help-8: "<gold>-------- Help: /lobbysystem --------"
 
 gadget-admin:
   remove-usage: "<red>Benutze: /ls removegadget <spieler|uuid> <gadget-id>"
@@ -1189,6 +1207,37 @@ parkour:
   gadgets-blocked: "<#FFB4A8>Gadgets sind während des Runs deaktiviert"
   new-best: "<#FFD166>Neuer Bestwert: %score% Blöcke"
   actionbar: "<gradient:#8AEAFF:#B8FFC7>%time%</gradient> <dark_gray>• <#FFD166>Score: <white>%score% <dark_gray>| <#B8FFC7>Best: <white>%best%"
+
+pvp:
+  entered: "<red>⚔ PvP-Arena betreten <gray>- Kämpfe um die meisten Kills!"
+  left: "<yellow>PvP-Arena verlassen"
+  kill: "<green>+1 Kill <gray>(%victim%) <dark_gray>• <yellow>%kills% Kills"
+  death: "<red>Du wurdest von <yellow>%killer% <red>getötet"
+  death-environment: "<red>Du bist gestorben"
+  protection: "<aqua>Spawn-Schutz für %seconds% Sekunden"
+  in-safe-zone: "<red>Im Spawn-Bereich ist PvP deaktiviert"
+  target-protected: "<red>Dieser Spieler ist noch geschützt"
+  hologram:
+    title: "<gradient:#FF4B4B:#FFD166><bold>⚔ PvP Top-Liste ⚔</bold></gradient>"
+    place-1: "<gradient:#FFD700:#FFA500><bold>#1</bold></gradient> <white>%name% <dark_gray>• <gradient:#FFD166:#FF9F1C>%kills% Kills</gradient> <gray>(K/D <white>%kd%<gray>)"
+    place-2: "<gradient:#E8E8E8:#9AA5B1><bold>#2</bold></gradient> <white>%name% <dark_gray>• <gradient:#FFD166:#FF9F1C>%kills% Kills</gradient> <gray>(K/D <white>%kd%<gray>)"
+    place-3: "<gradient:#CD7F32:#8C5A2B><bold>#3</bold></gradient> <white>%name% <dark_gray>• <gradient:#FFD166:#FF9F1C>%kills% Kills</gradient> <gray>(K/D <white>%kd%<gray>)"
+    place-4: "<gradient:#8AEAFF:#6C8CFF><bold>#4</bold></gradient> <white>%name% <dark_gray>• <gradient:#FFD166:#FF9F1C>%kills% Kills</gradient> <gray>(K/D <white>%kd%<gray>)"
+    place-5: "<gradient:#8AEAFF:#6C8CFF><bold>#5</bold></gradient> <white>%name% <dark_gray>• <gradient:#FFD166:#FF9F1C>%kills% Kills</gradient> <gray>(K/D <white>%kd%<gray>)"
+    place-empty: "<gradient:#6C7A89:#4A5560><bold>#%place%</bold></gradient> <dark_gray>-"
+    own-title: "<gradient:#8AEAFF:#B8FFC7><bold>✦ Deine Stats ✦</bold></gradient>"
+    own-kills: "<gradient:#B8FFC7:#3DDC97>Kills:</gradient> <white>%kills%"
+    own-deaths: "<gradient:#FFB4A8:#FF4B4B>Tode:</gradient> <white>%deaths%"
+    own-kd: "<gradient:#FFE9A8:#FFD166>K/D:</gradient> <white>%kd%"
+  admin:
+    usage: "<red>Benutze: /ls pvp <pos1|pos2|setspawn|info|reload> [x y z]"
+    invalid-number: "<red>Bitte gib gültige Koordinaten ein."
+    pos-set: "<green>PvP-Bereich Position %index% gesetzt: <yellow>%x%, %y%, %z%"
+    region-ready: "<gray>Der PvP-Bereich ist jetzt aktiv."
+    spawn-set: "<green>PvP-Spawn gesetzt. Gestorbene Spieler erscheinen hier."
+    reloaded: "<green>pvp.yml neu geladen."
+    not-set: "<red>nicht gesetzt"
+    info: "<gray>PvP aktiv: <yellow>%enabled% <gray>| Bereich: <yellow>%region% <gray>| Spawn: <yellow>%spawn% <gray>| Schutz-Radius: <yellow>%radius% <gray>| Spieler: <yellow>%players%"
 
 ui:
   back: "<yellow>Zurück"
@@ -1629,3 +1678,10 @@ cookie-block-set: "<green>Cookie-Block gesetzt."
 gadgets-enderpearl-name: "<dark_purple>Enderperle-Gadget"
 gadgets-enderpearl-lore-1: "<gray>Wirf mich!"
 gadgets-enderpearl-lore-2: "<gray>Du fliegst mit!"
+
+quest-reminder:
+  message: "<gray>Offene Quests: %quests% <click:run_command:'/quest'><hover:show_text:'<gray>Klicken zum Öffnen'><yellow>[Quests öffnen]</yellow></hover></click>"
+  daily: "<white>%amount%</white> <gray>täglich</gray>"
+  weekly: "<white>%amount%</white> <gray>wöchentlich</gray>"
+  monthly: "<white>%amount%</white> <gray>monatlich</gray>"
+  and: "<gray> und </gray>"

@@ -19,12 +19,6 @@ quest:
   no-alternative: "<#f87171>Es gibt gerade keine andere Quest zum Tauschen."
   already-completed: "<#f87171>Du hast <reset>%quest%<reset><#f87171> in diesem Zeitraum schon abgeschlossen."
   period-reset: "<#7dd3fc>Neue Quests sind verfügbar: <white>%categories%</white>. Öffne sie mit <click:run_command:'/quest'><hover:show_text:'<gray>Klicken zum Öffnen'><#fbbf24>/quest</#fbbf24></hover></click>."
-  join-reminder:
-    message: "<#7dd3fc>Du hast noch %quests% <#7dd3fc>Quests offen. <click:run_command:'/quest'><hover:show_text:'<gray>Klicken zum Öffnen'><#fbbf24>[Quests öffnen]</#fbbf24></hover></click>"
-    daily: "<white>%amount%</white> <#7dd3fc>tägliche"
-    weekly: "<white>%amount%</white> <#7dd3fc>wöchentliche"
-    monthly: "<white>%amount%</white> <#7dd3fc>monatliche"
-    and: "<#7dd3fc> und "
 
 reward:
   coins: "<#fbbf24>+%amount% Coins <gray>erhalten."
