@@ -465,6 +465,17 @@ overlay:
   spawn-protected: '<red>⚠ </red><gray>You can''t place blocks at spawn.</gray>'
 
 chat:
+  botfight:
+    start: '<gradient:#43E97B:#38F9D7>Bot duel</gradient> <dark_gray>»</dark_gray> <aqua>%arena%</aqua> <dark_gray>•</dark_gray> <gold>Expert</gold> <dark_gray>•</dark_gray> <yellow>Stick and blocks</yellow>'
+    start-all: '<gradient:#43E97B:#38F9D7>Bot duel</gradient> <dark_gray>»</dark_gray> <aqua>%arena%</aqua> <dark_gray>•</dark_gray> <gold>Expert</gold> <dark_gray>•</dark_gray> <yellow>All extras</yellow>'
+    controls: '<gray>Switch bots with the </gray><yellow>compass</yellow> <dark_gray>•</dark_gray> <yellow>/sf debug botfight restart</yellow> <dark_gray>•</dark_gray> <yellow>/sf leave</yellow>'
+    bed: '<gradient:#43E97B:#38F9D7>Bot duel</gradient> <dark_gray>»</dark_gray> <yellow>%bot%</yellow> <gray>destroyed the bed of </gray><yellow>%opponent%</yellow><gray>.</gray>'
+    winner: '<gradient:#43E97B:#38F9D7>Bot duel</gradient> <dark_gray>»</dark_gray> <yellow>%bot%</yellow> <gray>wins the duel!</gray>'
+    draw: '<gradient:#43E97B:#38F9D7>Bot duel</gradient> <dark_gray>»</dark_gray> <gray>Both bots fell. It’s a draw!</gray>'
+    timeout: '<gradient:#43E97B:#38F9D7>Bot duel</gradient> <dark_gray>»</dark_gray> <gray>The duel ends in a draw after 10 minutes.</gray>'
+    inactive: '<red>✘ </red><gray>You are not watching an active bot duel.</gray>'
+    usage: '<gray>Use </gray><yellow>/sf debug botfight [-all|restart|stop]</yellow>'
+    cooldown: '<red>✘ </red><gray>Wait a moment before starting another bot duel.</gray>'
   training:
     expert:
       paused: '<gradient:#43E97B:#38F9D7>Bot training</gradient> <dark_gray>»</dark_gray> <gray>Training paused. Continue with </gray><yellow>/sf resume</yellow><gray>.</gray>'
@@ -1547,3 +1558,18 @@ training:
       block-limit: '<gradient:#5BD8FF:#A487FF>Max. blocks per life</gradient>'
       risk: '<gradient:#5BD8FF:#A487FF>Risk tolerance (%)</gradient>'
       build-priority: '<gradient:#5BD8FF:#A487FF>Building priority</gradient>'
+
+botfight:
+  status: '<red><bold>#1</bold> %red%</red> <dark_gray>•</dark_gray> <aqua><bold>#2</bold> %blue%</aqua>'
+  activity:
+    chasing: 'Chasing'
+    pathfinding: 'Pathfinding'
+    bridging: 'Bridging'
+    climbing: 'Climbing'
+    combat: 'Combat'
+    defending: 'Defending'
+    recovery: 'Recovery'
+    fast-bridge: 'FastBridge'
+    god-bridge: 'GodBridge'
+    telly-bridge: 'TellyBridge'
+    one-stack: 'OneStack'

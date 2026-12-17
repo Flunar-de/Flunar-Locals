@@ -465,6 +465,17 @@ overlay:
   spawn-protected: '<red>⚠ </red><gray>Am Spawn kannst du keine Blöcke platzieren.</gray>'
 
 chat:
+  botfight:
+    start: '<gradient:#43E97B:#38F9D7>Botduell</gradient> <dark_gray>»</dark_gray> <aqua>%arena%</aqua> <dark_gray>•</dark_gray> <gold>Experte</gold> <dark_gray>•</dark_gray> <yellow>Stock und Blöcke</yellow>'
+    start-all: '<gradient:#43E97B:#38F9D7>Botduell</gradient> <dark_gray>»</dark_gray> <aqua>%arena%</aqua> <dark_gray>•</dark_gray> <gold>Experte</gold> <dark_gray>•</dark_gray> <yellow>Alle Extras</yellow>'
+    controls: '<gray>Bot wechseln mit dem </gray><yellow>Kompass</yellow> <dark_gray>•</dark_gray> <yellow>/sf debug botfight restart</yellow> <dark_gray>•</dark_gray> <yellow>/sf leave</yellow>'
+    bed: '<gradient:#43E97B:#38F9D7>Botduell</gradient> <dark_gray>»</dark_gray> <yellow>%bot%</yellow> <gray>hat das Bett von </gray><yellow>%opponent%</yellow> <gray>zerstört.</gray>'
+    winner: '<gradient:#43E97B:#38F9D7>Botduell</gradient> <dark_gray>»</dark_gray> <yellow>%bot%</yellow> <gray>gewinnt das Duell!</gray>'
+    draw: '<gradient:#43E97B:#38F9D7>Botduell</gradient> <dark_gray>»</dark_gray> <gray>Beide Bots sind abgestürzt. Unentschieden!</gray>'
+    timeout: '<gradient:#43E97B:#38F9D7>Botduell</gradient> <dark_gray>»</dark_gray> <gray>Nach 10 Minuten endet das Duell unentschieden.</gray>'
+    inactive: '<red>✘ </red><gray>Du schaust gerade keinem laufenden Botduell zu.</gray>'
+    usage: '<gray>Verwende </gray><yellow>/sf debug botfight [-all|restart|stop]</yellow>'
+    cooldown: '<red>✘ </red><gray>Warte kurz, bevor du das nächste Botduell startest.</gray>'
   training:
     expert:
       paused: '<gradient:#43E97B:#38F9D7>Bot-Training</gradient> <dark_gray>»</dark_gray> <gray>Training pausiert. Weiter mit </gray><yellow>/sf resume</yellow><gray>.</gray>'
@@ -1547,3 +1558,18 @@ training:
       block-limit: '<gradient:#5BD8FF:#A487FF>Max. Blöcke pro Leben</gradient>'
       risk: '<gradient:#5BD8FF:#A487FF>Risikobereitschaft (%)</gradient>'
       build-priority: '<gradient:#5BD8FF:#A487FF>Baupriorität</gradient>'
+
+botfight:
+  status: '<red><bold>#1</bold> %red%</red> <dark_gray>•</dark_gray> <aqua><bold>#2</bold> %blue%</aqua>'
+  activity:
+    chasing: 'Verfolgung'
+    pathfinding: 'Wegsuche'
+    bridging: 'Brückenbau'
+    climbing: 'Aufstieg'
+    combat: 'Nahkampf'
+    defending: 'Verteidigung'
+    recovery: 'Rettung'
+    fast-bridge: 'FastBridge'
+    god-bridge: 'GodBridge'
+    telly-bridge: 'TellyBridge'
+    one-stack: 'OneStack'
