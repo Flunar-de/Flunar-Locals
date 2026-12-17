@@ -1,0 +1,29 @@
+title:
+  enabled: true
+  text: "⚔ PVP ⚔"
+  gradient:
+    enabled: true
+    start: "#FF4B4B"
+    end: "#FFD166"
+    bold: true
+  animation-ticks: 6
+
+update-interval: 20
+
+lines:
+  15: " "
+  14: "<dark_gray><bold>• <white>Kills:"
+  13: "<dark_gray><bold>➥</bold> <green>%flunarlobby_pvp_kills%"
+  12: "  "
+  11: "<dark_gray><bold>• <white>Tode:"
+  10: "<dark_gray><bold>➥</bold> <red>%flunarlobby_pvp_deaths%"
+  9: "   "
+  8: "<dark_gray><bold>• <white>K/D:"
+  7: "<dark_gray><bold>➥</bold> <yellow>%flunarlobby_pvp_kd%"
+  6: "    "
+  5: "<dark_gray><bold>• <white>Coins:"
+  4: "<dark_gray><bold>➥</bold> <gold>%coinsapi_balance%"
+  3: "     "
+  2: "<dark_gray><bold>• <white>Im Kampf:"
+  1: "<dark_gray><bold>➥</bold> <aqua>%flunarlobby_pvp_players%"
+  0: "      "

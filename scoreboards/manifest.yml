@@ -12,6 +12,15 @@ profiles:
       - id: default_en
         path: fallback/default_en.yml
         sha256: c9f1fd3b99c6b94ff1468467afd3cec449bf8e60ebe36bf8ceeb405e5f431e54
+      - id: pvp
+        path: fallback/pvp.yml
+        sha256: f1678d6c156da2309fa6aa1ce8e69ab1066ee77a39c574f11bac445d0841a470
+      - id: pvp_de
+        path: fallback/pvp_de.yml
+        sha256: f1678d6c156da2309fa6aa1ce8e69ab1066ee77a39c574f11bac445d0841a470
+      - id: pvp_en
+        path: fallback/pvp_en.yml
+        sha256: aa7428311dc55c77e740bda0127cb818c3e2a815b33bf204963002264e6f2546
 
   smp:
     extends: fallback
