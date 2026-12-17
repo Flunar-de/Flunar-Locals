@@ -1447,6 +1447,7 @@ training:
       auto-switch-hint: '<gray>The bot switches to the right item on its own.</gray>'
     value:
       current: '<gray>Current </gray><dark_gray>» </dark_gray><aqua>%value%</aqua>'
+      server-default: 'Server default (%value% ms)'
       bounds: '<gray>Range · %min% – %max%</gray>'
       reset: '<yellow>Click to restore the default of %value% ▶</yellow>'
       min: '<red>Minimum · %value%</red>'
@@ -1534,6 +1535,7 @@ training:
       build-cps: '<gradient:#5BD8FF:#A487FF>Max. right-click CPS</gradient>'
       reach: '<gradient:#5BD8FF:#A487FF>Attack range (blocks)</gradient>'
       reaction: '<gradient:#5BD8FF:#A487FF>Reaction time (ticks)</gradient>'
+      simulated-ping: '<gradient:#5BD8FF:#A487FF>Simulated ping (ms)</gradient>'
       aggression: '<gradient:#5BD8FF:#A487FF>Aggression (%)</gradient>'
       defense: '<gradient:#5BD8FF:#A487FF>Defense (%)</gradient>'
       speed: '<gradient:#5BD8FF:#A487FF>Movement speed (%)</gradient>'
