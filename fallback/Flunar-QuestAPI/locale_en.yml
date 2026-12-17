@@ -19,6 +19,12 @@ quest:
   no-alternative: "<#f87171>There is no other quest to swap in right now."
   already-completed: "<#f87171>You have already completed <reset>%quest%<reset><#f87171> in this period."
   period-reset: "<#7dd3fc>New quests are available: <white>%categories%</white>. Open them with <click:run_command:'/quest'><hover:show_text:'<gray>Click to open'><#fbbf24>/quest</#fbbf24></hover></click>."
+  join-reminder:
+    message: "<#7dd3fc>You still have %quests% <#7dd3fc>quests open. <click:run_command:'/quest'><hover:show_text:'<gray>Click to open'><#fbbf24>[Open quests]</#fbbf24></hover></click>"
+    daily: "<white>%amount%</white> <#7dd3fc>daily"
+    weekly: "<white>%amount%</white> <#7dd3fc>weekly"
+    monthly: "<white>%amount%</white> <#7dd3fc>monthly"
+    and: "<#7dd3fc> and "
 
 reward:
   coins: "<#fbbf24>+%amount% Coins <gray>received."
@@ -71,8 +77,10 @@ menu:
     lore-4: "<gray>"
     lore-5: "<gray>Don't like a quest? <white>Click</white> it"
     lore-6: "<gray>to reroll it (once per day)."
-    lore-7: "<gray>"
-    lore-8: "<gray>Command: <white>/quest reroll {quest-id}"
+    lore-7: "<gray>The <white>hopper</white> top left filters open and completed quests."
+    lore-8: "<gray>Your <white>head</white> opens the leaderboard."
+    lore-9: "<gray>"
+    lore-10: "<gray>Commands: <white>/quest reroll {quest-id}</white><gray>, <white>/quest top"
   confirm:
     title: "<dark_gray>Reroll quest?"
     reroll:
@@ -86,10 +94,23 @@ menu:
   empty:
     name: "<gray>No quests"
     lore-1: "<gray>There are no quests in this category right now."
+  filter-empty:
+    name: "<gray>No matching quests"
+    lore-1: "<gray>Nothing to see here with this filter."
+    lore-2: "<gray>Click the <white>hopper</white><gray> to change the filter."
+  filter:
+    name: "<#7dd3fc><bold>Filter</bold> <dark_gray>» <white>%filter%"
+    all: "All quests"
+    open: "Open only"
+    completed: "Completed only"
+    selected: "<#4ade80>▶ %filter%"
+    option: "<gray>  %filter%"
+    click: "<#fbbf24>» Click to change"
   quest:
     name-open: "<#fbbf24>⌛ <reset>%quest%"
     name-completed: "<#4ade80>✔ <reset>%quest%"
     game: "<gray>Game mode: <reset>%game%"
+    difficulty: "<gray>Difficulty: %difficulty%"
     progress: "%bar% <white>%current%</white><gray>/</gray><white>%target%</white> <dark_gray>(%percent%%)"
     rewards: "<gray>Rewards:"
     no-rewards: "<dark_gray>• <gray>none"
@@ -109,6 +130,7 @@ menu:
     lore-4: "<dark_gray>• <gray>Monthly: <white>%monthly%</white>"
     lore-5: "<dark_gray>• <gray>Story: <white>%story%</white>"
     lore-6: "<gray>Categories completed: <white>%sets%</white>"
+    click-top: "<#fbbf24>» Click for the leaderboard"
 
 command:
   no-permission: "<#f87171>You do not have permission to do that."
@@ -120,9 +142,13 @@ command:
   help-2: "<dark_gray>• <#7dd3fc>/quest</#7dd3fc> <gray>opens the quest menu"
   help-3: "<dark_gray>• <#7dd3fc>/quest daily|weekly|monthly|story</#7dd3fc> <gray>opens a category"
   help-4: "<dark_gray>• <#7dd3fc>/quest reroll {quest-id}</#7dd3fc> <gray>swaps an open quest (limited per day)"
-  help-5: "<dark_gray>• <#7dd3fc>/quest stats [player]</#7dd3fc> <gray>shows quest statistics"
+  help-5: "<dark_gray>• <#7dd3fc>/quest top [total|daily|weekly|monthly|sets]</#7dd3fc> <gray>opens the leaderboard"
+  help-6: "<dark_gray>• <#7dd3fc>/quest stats [player]</#7dd3fc> <gray>shows quest statistics"
   help-admin-1: "<dark_gray>• <#7dd3fc>/quest reload</#7dd3fc> <gray>reloads configuration and quests"
   help-admin-2: "<dark_gray>• <#7dd3fc>/quest track {player} {trigger} [amount]</#7dd3fc> <gray>reports an event for testing"
+  help-admin-3: "<dark_gray>• <#7dd3fc>/quest admin reset {player} [category]</#7dd3fc> <gray>resets the current quests"
+  help-admin-4: "<dark_gray>• <#7dd3fc>/quest admin reroll {player} [amount]</#7dd3fc> <gray>gives back rerolls for today"
+  help-admin-5: "<dark_gray>• <#7dd3fc>/quest admin complete {player} {quest-id}</#7dd3fc> <gray>completes a quest"
   stats-1: "<#fbbf24><bold>Quest statistics</bold> <dark_gray>– <white>%player%"
   stats-2: "<dark_gray>• <gray>Total completed: <white>%total%</white>"
   stats-3: "<dark_gray>• <gray>Daily: <white>%daily%</white> <dark_gray>| <gray>Weekly: <white>%weekly%</white> <dark_gray>| <gray>Monthly: <white>%monthly%</white> <dark_gray>| <gray>Story: <white>%story%</white>"
@@ -135,3 +161,52 @@ command:
   track-usage: "<#f87171>Usage <dark_gray>»</dark_gray> <#7dd3fc>/quest track {player} {trigger} [amount]"
   invalid-amount: "<#f87171>Invalid amount <white>%amount%</white>. Use a whole number greater than 0."
   track-success: "<#4ade80>Reported event <white>%trigger%</white> x%amount% for <white>%player%</white> <gray>(%quests% matching quests)."
+  top-usage: "<#f87171>Usage <dark_gray>»</dark_gray> <#7dd3fc>/quest top [total|daily|weekly|monthly|sets]"
+  admin-usage-1: "<#f87171>Usage <dark_gray>»</dark_gray> <#7dd3fc>/quest admin reset {player} [category]"
+  admin-usage-2: "<#f87171>Usage <dark_gray>»</dark_gray> <#7dd3fc>/quest admin reroll {player} [amount]"
+  admin-usage-3: "<#f87171>Usage <dark_gray>»</dark_gray> <#7dd3fc>/quest admin complete {player} {quest-id}"
+  admin-all: "all categories"
+  admin-reset-done: "<#4ade80>Reset the quests of <white>%player%</white> <gray>(%scope%)</gray>. New quests were assigned."
+  admin-reroll-done: "<#4ade80><white>%player%</white> got <white>%amount%</white> reroll(s) back <gray>(left today: %left%)</gray>."
+  admin-complete-done: "<#4ade80>Completed <reset>%quest%<reset><#4ade80> for <white>%player%</white>. Rewards were paid out."
+  admin-not-loaded: "<#f87171>The player's quest data is not loaded on this server. They must be online here."
+  admin-unknown-quest: "<#f87171>This quest does not exist."
+  admin-not-assigned: "<#f87171>This quest is not assigned to the player right now."
+  admin-already-completed: "<#f87171>The player has already completed this quest."
+
+difficulty:
+  easy: "<#4ade80>Easy"
+  medium: "<#fbbf24>Medium"
+  hard: "<#f87171>Hard"
+
+top:
+  title: "<dark_gray>Leaderboard <gray>» <white>%type%</white> <dark_gray>(page %page%)"
+  type:
+    total: "Total"
+    daily: "Daily"
+    weekly: "Weekly"
+    monthly: "Monthly"
+    sets: "Categories completed"
+  type-name: "<gradient:#fbbf24:#4ade80><bold>Ranking</bold></gradient> <dark_gray>» <white>%type%"
+  type-selected: "<#4ade80>▶ %type%"
+  type-option: "<gray>  %type%"
+  type-click: "<#fbbf24>» Click to change"
+  rank-1: "<gradient:#facc15:#f97316><bold>#%rank%</bold></gradient> <white>%player%"
+  rank-2: "<gradient:#e5e7eb:#94a3b8><bold>#%rank%</bold></gradient> <white>%player%"
+  rank-3: "<gradient:#fb7185:#f97316><bold>#%rank%</bold></gradient> <white>%player%"
+  rank-other: "<#facc15>#%rank%</#facc15> <white>%player%"
+  entry:
+    lore-1: "<gray>%type%: <gradient:#fbbf24:#4ade80>%value% quests</gradient>"
+    lore-2: "<gray>Rank: <#ffd166>#%rank%"
+  own:
+    name: "<#7dd3fc><bold>Your rank"
+    ranked-1: "<gray>%type%: <#ffd166>rank #%rank%"
+    unranked-1: "<gray>%type%: <dark_gray>not ranked yet"
+    unranked-2: "<gray>Complete quests to show up."
+  empty:
+    name: "<gray>No entries yet"
+    lore-1: "<gray>Nobody has completed quests here yet."
+  previous: "<gray>« Previous page"
+  next: "<gray>Next page »"
+  back: "<#7dd3fc>« Back to quests"
+  unknown-player: "Unknown player"

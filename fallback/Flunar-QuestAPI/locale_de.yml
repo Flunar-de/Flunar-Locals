@@ -19,6 +19,12 @@ quest:
   no-alternative: "<#f87171>Es gibt gerade keine andere Quest zum Tauschen."
   already-completed: "<#f87171>Du hast <reset>%quest%<reset><#f87171> in diesem Zeitraum schon abgeschlossen."
   period-reset: "<#7dd3fc>Neue Quests sind verfügbar: <white>%categories%</white>. Öffne sie mit <click:run_command:'/quest'><hover:show_text:'<gray>Klicken zum Öffnen'><#fbbf24>/quest</#fbbf24></hover></click>."
+  join-reminder:
+    message: "<#7dd3fc>Du hast noch %quests% <#7dd3fc>Quests offen. <click:run_command:'/quest'><hover:show_text:'<gray>Klicken zum Öffnen'><#fbbf24>[Quests öffnen]</#fbbf24></hover></click>"
+    daily: "<white>%amount%</white> <#7dd3fc>tägliche"
+    weekly: "<white>%amount%</white> <#7dd3fc>wöchentliche"
+    monthly: "<white>%amount%</white> <#7dd3fc>monatliche"
+    and: "<#7dd3fc> und "
 
 reward:
   coins: "<#fbbf24>+%amount% Coins <gray>erhalten."
@@ -71,8 +77,10 @@ menu:
     lore-4: "<gray>"
     lore-5: "<gray>Gefällt dir eine Quest nicht, würfelst du sie"
     lore-6: "<gray>mit einem <white>Klick</white> neu (einmal pro Tag)."
-    lore-7: "<gray>"
-    lore-8: "<gray>Befehl: <white>/quest reroll {Quest-ID}"
+    lore-7: "<gray>Der <white>Trichter</white> oben links filtert offene und erledigte Quests."
+    lore-8: "<gray>Dein <white>Kopf</white> öffnet die Bestenliste."
+    lore-9: "<gray>"
+    lore-10: "<gray>Befehle: <white>/quest reroll {Quest-ID}</white><gray>, <white>/quest top"
   confirm:
     title: "<dark_gray>Quest neu würfeln?"
     reroll:
@@ -86,10 +94,23 @@ menu:
   empty:
     name: "<gray>Keine Quests"
     lore-1: "<gray>In dieser Kategorie gibt es gerade keine Quests."
+  filter-empty:
+    name: "<gray>Keine passenden Quests"
+    lore-1: "<gray>Mit diesem Filter gibt es hier nichts zu sehen."
+    lore-2: "<gray>Klicke auf den <white>Trichter</white><gray>, um den Filter zu wechseln."
+  filter:
+    name: "<#7dd3fc><bold>Filter</bold> <dark_gray>» <white>%filter%"
+    all: "Alle Quests"
+    open: "Nur offene"
+    completed: "Nur erledigte"
+    selected: "<#4ade80>▶ %filter%"
+    option: "<gray>  %filter%"
+    click: "<#fbbf24>» Klicke zum Wechseln"
   quest:
     name-open: "<#fbbf24>⌛ <reset>%quest%"
     name-completed: "<#4ade80>✔ <reset>%quest%"
     game: "<gray>Spielmodus: <reset>%game%"
+    difficulty: "<gray>Schwierigkeit: %difficulty%"
     progress: "%bar% <white>%current%</white><gray>/</gray><white>%target%</white> <dark_gray>(%percent%%)"
     rewards: "<gray>Belohnungen:"
     no-rewards: "<dark_gray>• <gray>keine"
@@ -109,6 +130,7 @@ menu:
     lore-4: "<dark_gray>• <gray>Monatlich: <white>%monthly%</white>"
     lore-5: "<dark_gray>• <gray>Story: <white>%story%</white>"
     lore-6: "<gray>Kategorien komplett: <white>%sets%</white>"
+    click-top: "<#fbbf24>» Klicke für die Bestenliste"
 
 command:
   no-permission: "<#f87171>Dazu hast du keine Berechtigung."
@@ -120,9 +142,13 @@ command:
   help-2: "<dark_gray>• <#7dd3fc>/quest</#7dd3fc> <gray>öffnet das Quest-Menü"
   help-3: "<dark_gray>• <#7dd3fc>/quest daily|weekly|monthly|story</#7dd3fc> <gray>öffnet eine Kategorie"
   help-4: "<dark_gray>• <#7dd3fc>/quest reroll {Quest-ID}</#7dd3fc> <gray>tauscht eine offene Quest (begrenzt pro Tag)"
-  help-5: "<dark_gray>• <#7dd3fc>/quest stats [Spieler]</#7dd3fc> <gray>zeigt die Quest-Statistik"
+  help-5: "<dark_gray>• <#7dd3fc>/quest top [total|daily|weekly|monthly|sets]</#7dd3fc> <gray>öffnet die Bestenliste"
+  help-6: "<dark_gray>• <#7dd3fc>/quest stats [Spieler]</#7dd3fc> <gray>zeigt die Quest-Statistik"
   help-admin-1: "<dark_gray>• <#7dd3fc>/quest reload</#7dd3fc> <gray>lädt Konfiguration und Quests neu"
   help-admin-2: "<dark_gray>• <#7dd3fc>/quest track {Spieler} {Trigger} [Menge]</#7dd3fc> <gray>meldet ein Ereignis zum Testen"
+  help-admin-3: "<dark_gray>• <#7dd3fc>/quest admin reset {Spieler} [Kategorie]</#7dd3fc> <gray>setzt die aktuellen Quests zurück"
+  help-admin-4: "<dark_gray>• <#7dd3fc>/quest admin reroll {Spieler} [Anzahl]</#7dd3fc> <gray>gibt Rerolls für heute zurück"
+  help-admin-5: "<dark_gray>• <#7dd3fc>/quest admin complete {Spieler} {Quest-ID}</#7dd3fc> <gray>schließt eine Quest ab"
   stats-1: "<#fbbf24><bold>Quest-Statistik</bold> <dark_gray>– <white>%player%"
   stats-2: "<dark_gray>• <gray>Insgesamt erledigt: <white>%total%</white>"
   stats-3: "<dark_gray>• <gray>Täglich: <white>%daily%</white> <dark_gray>| <gray>Wöchentlich: <white>%weekly%</white> <dark_gray>| <gray>Monatlich: <white>%monthly%</white> <dark_gray>| <gray>Story: <white>%story%</white>"
@@ -135,3 +161,52 @@ command:
   track-usage: "<#f87171>Benutze <dark_gray>»</dark_gray> <#7dd3fc>/quest track {Spieler} {Trigger} [Menge]"
   invalid-amount: "<#f87171>Ungültige Menge <white>%amount%</white>. Erlaubt sind ganze Zahlen größer als 0."
   track-success: "<#4ade80>Ereignis <white>%trigger%</white> x%amount% für <white>%player%</white> gemeldet <gray>(%quests% passende Quests)."
+  top-usage: "<#f87171>Benutze <dark_gray>»</dark_gray> <#7dd3fc>/quest top [total|daily|weekly|monthly|sets]"
+  admin-usage-1: "<#f87171>Benutze <dark_gray>»</dark_gray> <#7dd3fc>/quest admin reset {Spieler} [Kategorie]"
+  admin-usage-2: "<#f87171>Benutze <dark_gray>»</dark_gray> <#7dd3fc>/quest admin reroll {Spieler} [Anzahl]"
+  admin-usage-3: "<#f87171>Benutze <dark_gray>»</dark_gray> <#7dd3fc>/quest admin complete {Spieler} {Quest-ID}"
+  admin-all: "alle Kategorien"
+  admin-reset-done: "<#4ade80>Quests von <white>%player%</white> zurückgesetzt <gray>(%scope%)</gray>. Neue Quests wurden zugeteilt."
+  admin-reroll-done: "<#4ade80><white>%player%</white> hat <white>%amount%</white> Reroll(s) zurückbekommen <gray>(heute übrig: %left%)</gray>."
+  admin-complete-done: "<#4ade80>Quest <reset>%quest%<reset><#4ade80> für <white>%player%</white> abgeschlossen. Belohnungen wurden ausgezahlt."
+  admin-not-loaded: "<#f87171>Die Quest-Daten des Spielers sind auf diesem Server nicht geladen. Er muss hier online sein."
+  admin-unknown-quest: "<#f87171>Diese Quest gibt es nicht."
+  admin-not-assigned: "<#f87171>Diese Quest ist dem Spieler gerade nicht zugeteilt."
+  admin-already-completed: "<#f87171>Der Spieler hat diese Quest schon abgeschlossen."
+
+difficulty:
+  easy: "<#4ade80>Leicht"
+  medium: "<#fbbf24>Mittel"
+  hard: "<#f87171>Schwer"
+
+top:
+  title: "<dark_gray>Bestenliste <gray>» <white>%type%</white> <dark_gray>(Seite %page%)"
+  type:
+    total: "Gesamt"
+    daily: "Täglich"
+    weekly: "Wöchentlich"
+    monthly: "Monatlich"
+    sets: "Kategorien komplett"
+  type-name: "<gradient:#fbbf24:#4ade80><bold>Wertung</bold></gradient> <dark_gray>» <white>%type%"
+  type-selected: "<#4ade80>▶ %type%"
+  type-option: "<gray>  %type%"
+  type-click: "<#fbbf24>» Klicke zum Wechseln"
+  rank-1: "<gradient:#facc15:#f97316><bold>#%rank%</bold></gradient> <white>%player%"
+  rank-2: "<gradient:#e5e7eb:#94a3b8><bold>#%rank%</bold></gradient> <white>%player%"
+  rank-3: "<gradient:#fb7185:#f97316><bold>#%rank%</bold></gradient> <white>%player%"
+  rank-other: "<#facc15>#%rank%</#facc15> <white>%player%"
+  entry:
+    lore-1: "<gray>%type%: <gradient:#fbbf24:#4ade80>%value% Quests</gradient>"
+    lore-2: "<gray>Platzierung: <#ffd166>#%rank%"
+  own:
+    name: "<#7dd3fc><bold>Deine Platzierung"
+    ranked-1: "<gray>%type%: <#ffd166>Platz #%rank%"
+    unranked-1: "<gray>%type%: <dark_gray>noch keine Platzierung"
+    unranked-2: "<gray>Schließe Quests ab, um aufzutauchen."
+  empty:
+    name: "<gray>Noch keine Einträge"
+    lore-1: "<gray>Hier hat noch niemand Quests abgeschlossen."
+  previous: "<gray>« Vorherige Seite"
+  next: "<gray>Nächste Seite »"
+  back: "<#7dd3fc>« Zurück zu den Quests"
+  unknown-player: "Unbekannter Spieler"
