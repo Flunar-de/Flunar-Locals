@@ -307,14 +307,7 @@ titles:
     unlocked: "<green>Titel freigeschaltet: %display% <green>– wähle ihn mit <white>/titles set %title%</white><green>."
     from-team: "<green>Ein Teammitglied hat dir den Titel %display% <green>gegeben. Wähle ihn mit <white>/titles set %title%</white><green>."
   player:
-    list-header: "<gray>Deine Titel <dark_gray>(klicke auf einen Titel, um ihn zu setzen):"
     usage: "<yellow>Verwendung: <white>/titles set <titel></white> <yellow>oder <white>/titles reset</white>"
-    list-empty: "<gray>Du besitzt noch keine Titel. Titel bekommst du zum Beispiel durch Events oder besondere Erfolge auf dem Server."
-    list-entry: "%mark% <click:run_command:'/titles set %title%'><hover:show_text:'%hover%'>%display%</hover></click>"
-    mark-selected: "<green>✔</green>"
-    mark-unselected: "<dark_gray>○</dark_gray>"
-    hover: "<gray>Klicken, um diesen Titel zu setzen"
-    reset-button: "<click:run_command:'/titles reset'><red>[Titel ablegen]</red></click> <dark_gray>- entfernt den gewählten Titel"
     select:
       ok: "<green>Du trägst jetzt den Titel %display%<green>. Er wird ab sofort unter deinem Namen angezeigt."
       not-found: "<red>Den Titel <white>%title%</white> <red>gibt es nicht. Mit <white>/titles</white> <red>siehst du alle Titel, die du besitzt."
@@ -325,8 +318,40 @@ titles:
       ok: "<green>Dein Titel wurde abgelegt. Unter deinem Namen wird jetzt kein Titel mehr angezeigt."
       unavailable: "<red>Dein Titel kann gerade nicht abgelegt werden, weil die Datenbank nicht erreichbar ist oder deine Titeldaten noch geladen werden. Dein Titel bleibt sichtbar."
       error: "<red>Beim Ablegen deines Titels ist ein Datenbankfehler aufgetreten. Dein Titel bleibt sichtbar."
+  menu:
+    title: "<yellow><bold>Deine Titel"
+    title-other: "<yellow><bold>Titel von %player%"
+    load-failed: "<red>Die Titel von <white>%player%</white> <red>konnten nicht geladen werden. Versuche es später erneut."
+    reset-none: "<red>Du hast gerade keinen Titel ausgewählt."
+    page:
+      name: "<gray>Seite <white>%page%<gray>/<white>%pages%"
+    previous:
+      name: "<yellow>« Vorherige Seite"
+    next:
+      name: "<yellow>Nächste Seite »"
+    empty:
+      name: "<gray>Keine Titel"
+      lore-1: "<gray>Du besitzt noch keine Titel."
+    empty-other:
+      name: "<gray>Keine Titel"
+      lore-1: "<white>%player% <gray>besitzt noch keine Titel."
+    entry:
+      name: "%display%"
+      id: "<dark_gray>ID: <gray>%title%"
+      description: "<gray>%description%"
+      selected: "<green>✔ Aktuell ausgewählt"
+      click: "<dark_gray>» <yellow>Klicke zum Auswählen"
+    reset:
+      name: "<red>Titel ablegen"
+      lore-1: "<gray>Entfernt den aktuell gewählten Titel."
+    close:
+      name: "<red>Schließen"
+      lore-1: "<dark_gray>» <yellow>Klicke zum Schließen"
+    unavailable:
+      name: "<red>Titel sind gerade nicht verfügbar"
+      lore-1: "<gray>Versuche es später erneut."
   admin:
-    usage: "<yellow>Verwendung: <white>/core titles list</white> | <white>create <id> <text></white> | <white>update <id> <text></white> | <white>delete <id></white> | <white>give <spieler> <id></white> | <white>take <spieler> <id></white> | <white>auto <id> [von] <bis></white> | <white>auto <id> delete</white> | <white>auto list</white> | <white>require <id> <permission|none></white>"
+    usage: "<yellow>Verwendung: <white>/core titles list</white> | <white>view <spieler></white> | <white>create <id> <text></white> | <white>update <id> <text></white> | <white>delete <id></white> | <white>give <spieler> <id></white> | <white>take <spieler> <id></white> | <white>auto <id> [von] <bis></white> | <white>auto <id> delete</white> | <white>auto list</white> | <white>require <id> <permission|none></white>"
     no-permission: "<red>Du darfst Titel nicht verwalten."
     player-not-found: "<red>Spieler nicht gefunden. Er muss schon einmal auf dem Server gewesen sein."
     list-empty: "<gray>Es gibt noch keine Titel. Lege den ersten mit <white>/core titles create</white> <gray>an."
@@ -567,6 +592,8 @@ dialogs:
     body: "Wähle eine Aktion. Die Eingaben werden wie die Befehle unter /core titles geprüft."
     list: "Liste"
     list-tooltip: "Alle Titel im Chat anzeigen"
+    view: "Anzeigen"
+    view-tooltip: "Titel eines Spielers im Menü ansehen"
     create: "Erstellen"
     create-tooltip: "Neuen Titel anlegen"
     update: "Bearbeiten"
@@ -593,6 +620,9 @@ dialogs:
       from: "Start TT.MM.JJJJ (optional)"
       until: "Ende TT.MM.JJJJ"
     form:
+      view:
+        title: "Titel ansehen"
+        body: "Spielername. Das Menü zeigt die Titel des Spielers, ohne etwas ändern zu können."
       create:
         title: "Titel erstellen"
         body: "ID (2 bis 32 Zeichen: Kleinbuchstaben, Ziffern, _ und -) und Anzeige. Die Anzeige darf Farben im MiniMessage-Format enthalten."

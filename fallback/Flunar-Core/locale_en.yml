@@ -307,14 +307,7 @@ titles:
     unlocked: "<green>Title unlocked: %display% <green>– select it with <white>/titles set %title%</white><green>."
     from-team: "<green>A team member gave you the title %display%<green>. Select it with <white>/titles set %title%</white><green>."
   player:
-    list-header: "<gray>Your titles <dark_gray>(click a title to set it):"
     usage: "<yellow>Usage: <white>/titles set <title></white> <yellow>or <white>/titles reset</white>"
-    list-empty: "<gray>You do not own any titles yet. You can earn them through events or special achievements on the server."
-    list-entry: "%mark% <click:run_command:'/titles set %title%'><hover:show_text:'%hover%'>%display%</hover></click>"
-    mark-selected: "<green>✔</green>"
-    mark-unselected: "<dark_gray>○</dark_gray>"
-    hover: "<gray>Click to set this title"
-    reset-button: "<click:run_command:'/titles reset'><red>[Remove title]</red></click> <dark_gray>- removes the selected title"
     select:
       ok: "<green>You are now wearing the title %display%<green>. It is shown under your name from now on."
       not-found: "<red>The title <white>%title%</white> <red>does not exist. Use <white>/titles</white> <red>to see all titles you own."
@@ -325,8 +318,40 @@ titles:
       ok: "<green>Your title has been removed. No title is shown under your name anymore."
       unavailable: "<red>Your title cannot be removed right now, because the database is unreachable or your title data is still loading. Your title stays visible."
       error: "<red>A database error occurred while removing your title. Your title stays visible."
+  menu:
+    title: "<yellow><bold>Your Titles"
+    title-other: "<yellow><bold>Titles of %player%"
+    load-failed: "<red>The titles of <white>%player%</white> <red>could not be loaded. Please try again later."
+    reset-none: "<red>You do not have a title selected right now."
+    page:
+      name: "<gray>Page <white>%page%<gray>/<white>%pages%"
+    previous:
+      name: "<yellow>« Previous page"
+    next:
+      name: "<yellow>Next page »"
+    empty:
+      name: "<gray>No titles"
+      lore-1: "<gray>You do not own any titles yet."
+    empty-other:
+      name: "<gray>No titles"
+      lore-1: "<white>%player% <gray>does not own any titles yet."
+    entry:
+      name: "%display%"
+      id: "<dark_gray>ID: <gray>%title%"
+      description: "<gray>%description%"
+      selected: "<green>✔ Currently selected"
+      click: "<dark_gray>» <yellow>Click to select"
+    reset:
+      name: "<red>Remove title"
+      lore-1: "<gray>Removes your currently selected title."
+    close:
+      name: "<red>Close"
+      lore-1: "<dark_gray>» <yellow>Click to close"
+    unavailable:
+      name: "<red>Titles are not available right now"
+      lore-1: "<gray>Please try again later."
   admin:
-    usage: "<yellow>Usage: <white>/core titles list</white> | <white>create <id> <text></white> | <white>update <id> <text></white> | <white>delete <id></white> | <white>give <player> <id></white> | <white>take <player> <id></white> | <white>auto <id> [from] <until></white> | <white>auto <id> delete</white> | <white>auto list</white> | <white>require <id> <permission|none></white>"
+    usage: "<yellow>Usage: <white>/core titles list</white> | <white>view <player></white> | <white>create <id> <text></white> | <white>update <id> <text></white> | <white>delete <id></white> | <white>give <player> <id></white> | <white>take <player> <id></white> | <white>auto <id> [from] <until></white> | <white>auto <id> delete</white> | <white>auto list</white> | <white>require <id> <permission|none></white>"
     no-permission: "<red>You are not allowed to manage titles."
     player-not-found: "<red>Player not found. They must have joined the server before."
     list-empty: "<gray>No titles exist yet. Create the first one with <white>/core titles create</white><gray>."
@@ -567,6 +592,8 @@ dialogs:
     body: "Choose an action. Your input is checked the same way as the commands under /core titles."
     list: "List"
     list-tooltip: "Show all titles in chat"
+    view: "View"
+    view-tooltip: "View the titles of a player in a menu"
     create: "Create"
     create-tooltip: "Create a new title"
     update: "Edit"
@@ -593,6 +620,9 @@ dialogs:
       from: "Start DD.MM.YYYY (optional)"
       until: "End DD.MM.YYYY"
     form:
+      view:
+        title: "View titles"
+        body: "Player name. The menu shows the player's titles without allowing any changes."
       create:
         title: "Create title"
         body: "ID (2 to 32 characters: lowercase letters, digits, _ and -) and display. The display may use MiniMessage colors."
