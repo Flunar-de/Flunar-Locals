@@ -1246,6 +1246,7 @@ pvp:
   in-safe-zone: "<red>PvP is disabled in the spawn area"
   target-protected: "<red>This player is still protected"
   self-protected: "<aqua>You still have %seconds% seconds of spawn protection and cannot attack"
+  protection-ended: "<yellow>Your spawn protection has ended"
   combat-exit: "<red>You left the fight and count as dead"
   combat-kill: "<green>+1 Kill <gray>(%victim% left the fight) <dark_gray>• <yellow>%kills% Kills"
   hologram:

@@ -1218,6 +1218,7 @@ pvp:
   in-safe-zone: "<red>Im Spawn-Bereich ist PvP deaktiviert"
   target-protected: "<red>Dieser Spieler ist noch geschützt"
   self-protected: "<aqua>Du hast noch %seconds% Sekunden Spawn-Schutz und kannst nicht angreifen"
+  protection-ended: "<yellow>Dein Spawn-Schutz ist beendet"
   combat-exit: "<red>Du hast den Kampf verlassen und zählst als gestorben"
   combat-kill: "<green>+1 Kill <gray>(%victim% hat den Kampf verlassen) <dark_gray>• <yellow>%kills% Kills"
   hologram:
