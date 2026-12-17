@@ -1217,6 +1217,9 @@ pvp:
   protection: "<aqua>Spawn-Schutz für %seconds% Sekunden"
   in-safe-zone: "<red>Im Spawn-Bereich ist PvP deaktiviert"
   target-protected: "<red>Dieser Spieler ist noch geschützt"
+  self-protected: "<aqua>Du hast noch %seconds% Sekunden Spawn-Schutz und kannst nicht angreifen"
+  combat-exit: "<red>Du hast den Kampf verlassen und zählst als gestorben"
+  combat-kill: "<green>+1 Kill <gray>(%victim% hat den Kampf verlassen) <dark_gray>• <yellow>%kills% Kills"
   hologram:
     title: "<gradient:#FF4B4B:#FFD166><bold>⚔ PvP Top-Liste ⚔</bold></gradient>"
     place-1: "<gradient:#FFD700:#FFA500><bold>#1</bold></gradient> <white>%name% <dark_gray>• <gradient:#FFD166:#FF9F1C>%kills% Kills</gradient> <gray>(K/D <white>%kd%<gray>)"
@@ -1229,6 +1232,11 @@ pvp:
     own-kills: "<gradient:#B8FFC7:#3DDC97>Kills:</gradient> <white>%kills%"
     own-deaths: "<gradient:#FFB4A8:#FF4B4B>Tode:</gradient> <white>%deaths%"
     own-kd: "<gradient:#FFE9A8:#FFD166>K/D:</gradient> <white>%kd%"
+    info-title: "<gradient:#FF4B4B:#FFD166><bold>⚔ PvP-Arena ⚔</bold></gradient>"
+    info-jump: "<gradient:#8AEAFF:#B8FFC7>Springe hinunter, um PvP zu starten</gradient>"
+    info-exit: "<gray>Verlassen mit <gradient:#FFD166:#FF9F1C><bold>/exit</bold></gradient>"
+    info-combat: "<gradient:#FFB4A8:#FF4B4B>Kampf-Logout (%seconds% Sek.) zählt als Tod</gradient>"
+    info-protection: "<gradient:#B8FFC7:#3DDC97>%protection% Sekunden Spawn-Schutz beim Betreten</gradient>"
   admin:
     usage: "<red>Benutze: /ls pvp <pos1|pos2|setspawn|info|reload> [x y z]"
     invalid-number: "<red>Bitte gib gültige Koordinaten ein."
