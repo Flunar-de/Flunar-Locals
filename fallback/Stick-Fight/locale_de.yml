@@ -846,6 +846,9 @@ gui:
   shop:
     premium: '<gold>✦ Durch Fuchs freigeschaltet</gold>'
     exclusive: '<gold>✦ Exklusiv für Fuchs</gold>'
+    fuchs-purchase: '<gold>✦ Mit Fuchs kaufen</gold> <dark_gray>•</dark_gray> <yellow>%coins%</yellow>'
+    fuchs-required: '<gold>✦ Zum Kauf brauchst du Fuchs</gold> <dark_gray>•</dark_gray> <gray>%coins%</gray>'
+    fuchs-unlock: '<gold>✦ Erst mit Fuchs im Shop kaufen</gold>'
     active-sounds: '<gray>Eigene Sounds: <green>%count%</green>/<white>3</white></gray>'
     details: '<yellow>Klicke für Details und Vorschau ▶</yellow>'
     preview: '<yellow>Vorschau ansehen ▶</yellow>'
