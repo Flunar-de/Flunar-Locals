@@ -333,6 +333,11 @@ navigator:
     lore-2: "<dark_gray>» <gray>Betritt den Bereich und kämpfe um die meisten Kills."
     lore-3: ""
     lore-4: "<dark_gray>» <yellow>Klicke zum Teleportieren"
+  cat-piano:
+    name: "<gradient:#8AEAFF:#D88CFF><bold>Piano</bold></gradient> <dark_gray>• <gray>Spiel deine Melodie"
+    lore-1: "<dark_gray>» <gray>Teleportiere dich zum Piano."
+    lore-2: ""
+    lore-3: "<dark_gray>» <yellow>Klicke zum Teleportieren"
   cat-the-backrooms:
     name: "<gradient:#FFE9A8:#FFD166><bold>The Backrooms</bold></gradient> <dark_gray>• <gray>Verlaufe dich nicht"
     lore-1: "<dark_gray>» <gray>Teleportiere dich zu den Backrooms."
@@ -344,6 +349,16 @@ navigator:
     lore-2: "<dark_gray>» <gray>Ein kleiner Aufenthaltsbereich zum Entspannen."
     lore-3: ""
     lore-4: "<dark_gray>» <yellow>Klicke zum Teleportieren"
+  cat-kirche:
+    name: "<gradient:#FFE9A8:#FFD166><bold>Kirche</bold></gradient> <dark_gray>• <gray>Ein Ort der Ruhe"
+    lore-1: "<dark_gray>» <gray>Teleportiere dich zur Kirche."
+    lore-2: ""
+    lore-3: "<dark_gray>» <yellow>Klicke zum Teleportieren"
+  cat-cinema:
+    name: "<gradient:#FF6B6B:#FFD166><bold>Cinema</bold></gradient> <dark_gray>• <gray>Film ab!"
+    lore-1: "<dark_gray>» <gray>Teleportiere dich zum Cinema."
+    lore-2: ""
+    lore-3: "<dark_gray>» <yellow>Klicke zum Teleportieren"
   citybuild:
     name: "<gradient:#B8FFC7:#FFD166><bold>Citybuild</bold></gradient> <dark_gray>• <gray>Baue dein Reich"
     description: "Baue deine eigene Stadt, finde Ressourcen und erweitere dein Grundstück. Errichte mächtige Gebäude mit Freunden"

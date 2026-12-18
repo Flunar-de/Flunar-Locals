@@ -333,6 +333,11 @@ navigator:
     lore-2: "<dark_gray>» <gray>Enter the area and fight for the most kills."
     lore-3: ""
     lore-4: "<dark_gray>» <yellow>Click to teleport"
+  cat-piano:
+    name: "<gradient:#8AEAFF:#D88CFF><bold>Piano</bold></gradient> <dark_gray>• <gray>Play your melody"
+    lore-1: "<dark_gray>» <gray>Teleport to the piano."
+    lore-2: ""
+    lore-3: "<dark_gray>» <yellow>Click to teleport"
   cat-the-backrooms:
     name: "<gradient:#FFE9A8:#FFD166><bold>The Backrooms</bold></gradient> <dark_gray>• <gray>Don't get lost"
     lore-1: "<dark_gray>» <gray>Teleport to the Backrooms."
@@ -344,6 +349,16 @@ navigator:
     lore-2: "<dark_gray>» <gray>A small lounge area to relax."
     lore-3: ""
     lore-4: "<dark_gray>» <yellow>Click to teleport"
+  cat-kirche:
+    name: "<gradient:#FFE9A8:#FFD166><bold>Church</bold></gradient> <dark_gray>• <gray>A quiet place"
+    lore-1: "<dark_gray>» <gray>Teleport to the church."
+    lore-2: ""
+    lore-3: "<dark_gray>» <yellow>Click to teleport"
+  cat-cinema:
+    name: "<gradient:#FF6B6B:#FFD166><bold>Cinema</bold></gradient> <dark_gray>• <gray>Roll the film!"
+    lore-1: "<dark_gray>» <gray>Teleport to the cinema."
+    lore-2: ""
+    lore-3: "<dark_gray>» <yellow>Click to teleport"
 
   citybuild:
     name: "<gradient:#B8FFC7:#FFD166><bold>Citybuild</bold></gradient> <dark_gray>• <gray>Build Your Empire"
