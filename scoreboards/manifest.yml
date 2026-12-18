@@ -122,13 +122,13 @@ profiles:
         sha256: fbef31c6fcf182a6ad0f89d69552a31dd6e988094e651470974b77c06f3ac020
       - id: cores_ingame
         path: profiles/cores/cores_ingame.yml
-        sha256: d962e0e0d0dc04e308d4f2a774fe36585f89f312f9a89635298e85995d0e47c5
+        sha256: 37e101733285b4e64adfe2adf074aeb2f97e0c942cd5b9cf5b3f41920d77416f
       - id: cores_ingame_de
         path: profiles/cores/cores_ingame_de.yml
-        sha256: d962e0e0d0dc04e308d4f2a774fe36585f89f312f9a89635298e85995d0e47c5
+        sha256: 37e101733285b4e64adfe2adf074aeb2f97e0c942cd5b9cf5b3f41920d77416f
       - id: cores_ingame_en
         path: profiles/cores/cores_ingame_en.yml
-        sha256: 41b43cc4638f81b648f13a9a12c097c8ef8d9fd3dc5f5870115c39dfc42ac36e
+        sha256: 3401fe0de2de7732f5a1b53faa894f5cfad7b5b5f12985ad079dd9672c1537de
       - id: cores_ending
         path: profiles/cores/cores_ending.yml
         sha256: daa68f892289d055b2dff4ca4c5bc13bb5d03c431e3e785b9b2da57322e854c8
