@@ -355,8 +355,8 @@ navigator:
     lore-2: ""
     lore-3: "<dark_gray>» <yellow>Klicke zum Teleportieren"
   cat-cinema:
-    name: "<gradient:#FF6B6B:#FFD166><bold>Cinema</bold></gradient> <dark_gray>• <gray>Film ab!"
-    lore-1: "<dark_gray>» <gray>Teleportiere dich zum Cinema."
+    name: "<gradient:#FF6B6B:#FFD166><bold>Kino</bold></gradient> <dark_gray>• <gray>Film ab!"
+    lore-1: "<dark_gray>» <gray>Teleportiere dich zum Kino."
     lore-2: ""
     lore-3: "<dark_gray>» <yellow>Klicke zum Teleportieren"
   citybuild:
