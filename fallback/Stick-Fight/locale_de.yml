@@ -497,6 +497,15 @@ chat:
     no-server: '<red>Kein freier Server verfügbar. Bitte warte kurz.</red>'
     searching: '<gray>Suche eine freie Lobby …</gray>'
     unavailable: '<red>✘ </red><gray>Der Lobbywechsel ist fehlgeschlagen. Versuche es mit </gray><click:run_command:"/lobby"><yellow><underlined>/lobby</underlined></yellow></click><gray>.</gray>'
+  botname:
+    usage: '<gray>Nutze </gray><yellow>/sf botname add [Name]</yellow><gray> oder </gray><yellow>/sf botname remove [Name]</yellow><gray>.</gray>'
+    invalid: '<red>✘ </red><gray>Der Name muss 3 bis 16 Zeichen lang sein. Erlaubt sind A–Z, a–z, 0–9 und der Unterstrich.</gray>'
+    added: '<green>✔ </green><yellow>%name% </yellow><gray>steht jetzt für neue Trainingsbots zur Auswahl.</gray>'
+    removed: '<green>✔ </green><gray>Du hast </gray><yellow>%name% </yellow><gray>aus der Liste der Botnamen entfernt.</gray>'
+    exists: '<yellow>%name% </yellow><gray>steht bereits in der Liste der Botnamen.</gray>'
+    missing: '<yellow>%name% </yellow><gray>steht nicht in der Liste der Botnamen.</gray>'
+    full: '<yellow>⏳ </yellow><gray>Die Liste der Botnamen ist voll. Entferne zuerst einen Namen.</gray>'
+    busy: '<yellow>⏳ </yellow><gray>Die Botnamen werden gerade aktualisiert. Versuche es gleich erneut.</gray>'
   unlock:
     usage: '<gray>Nutze </gray><yellow>/sf unlock [Spieler|UUID]</yellow><gray>. Ohne Ziel hebst du deine eigene Sperre auf.</gray>'
     unknown: '<red>✘ </red><gray>Kein bekanntes StickFight-Profil. Prüfe den Namen oder nutze die UUID.</gray>'

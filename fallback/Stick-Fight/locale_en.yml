@@ -497,6 +497,15 @@ chat:
     no-server: '<red>No free server available. Please wait a moment.</red>'
     searching: '<gray>Looking for an available lobby …</gray>'
     unavailable: '<red>✘ </red><gray>Could not connect to the lobby. Try </gray><click:run_command:"/lobby"><yellow><underlined>/lobby</underlined></yellow></click><gray>.</gray>'
+  botname:
+    usage: '<gray>Use </gray><yellow>/sf botname add [name]</yellow><gray> or </gray><yellow>/sf botname remove [name]</yellow><gray>.</gray>'
+    invalid: '<red>✘ </red><gray>Names must be 3 to 16 characters long. Use only A–Z, a–z, 0–9 and underscores.</gray>'
+    added: '<green>✔ </green><yellow>%name% </yellow><gray>is now available for new training bots.</gray>'
+    removed: '<green>✔ </green><gray>You removed </gray><yellow>%name% </yellow><gray>from the list of bot names.</gray>'
+    exists: '<yellow>%name% </yellow><gray>is already on the list of bot names.</gray>'
+    missing: '<yellow>%name% </yellow><gray>is not on the list of bot names.</gray>'
+    full: '<yellow>⏳ </yellow><gray>The list of bot names is full. Remove a name first.</gray>'
+    busy: '<yellow>⏳ </yellow><gray>Bot names are being updated. Try again in a moment.</gray>'
   unlock:
     usage: '<gray>Use </gray><yellow>/sf unlock [player|UUID]</yellow><gray>. Leave out the target to unlock yourself.</gray>'
     unknown: '<red>✘ </red><gray>Unknown StickFight profile. Check the name or use the UUID.</gray>'
