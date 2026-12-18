@@ -306,11 +306,11 @@ profiles:
       - plugin: Flunar-Cores
         language: de
         path: fallback/Flunar-Cores/locale_de.yml
-        sha256: 56bb76fa210546dbd2ed660d30708a374cf95b27e64842a53368d892395344a7
+        sha256: a57a8278d9cf5699561073464c26f0bab3bfe1db59160f9fdcabece912ec1f4d
       - plugin: Flunar-Cores
         language: en
         path: fallback/Flunar-Cores/locale_en.yml
-        sha256: fb4c095a6c1608fd3647d14ed37da10d74a769e2b0980699254cd531131aa231
+        sha256: 178330d124f102dd761df5bbda2a95015382e6aa28f00f2ec40b03b1e0f6ec10
       - plugin: Flunar-FFA-API
         language: de
         path: fallback/Flunar-FFA-API/locale_de.yml
