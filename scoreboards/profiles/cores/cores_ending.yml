@@ -1,0 +1,22 @@
+title:
+  enabled: true
+  text: "✦ CORES ✦"
+  gradient:
+    enabled: true
+    start: "#FF5F6D"
+    end: "#FFC371"
+    bold: true
+  animation-ticks: 6
+
+update-interval: 20
+
+lines:
+  12: " "
+  11: "<dark_gray><bold>• <white><bold>Gewinner:"
+  10: "<dark_gray><bold>➥</bold> <gold>%cores_winner%"
+  9: "  "
+  8: "<dark_gray><bold>• <white><bold>Deine Kills:"
+  7: "<dark_gray><bold>➥</bold> <green>%cores_kills%"
+  6: "   "
+  5: "<dark_gray><bold>• <white><bold>Rückführung:"
+  4: "<dark_gray><bold>➥</bold> <aqua>%cores_end_countdown%s"

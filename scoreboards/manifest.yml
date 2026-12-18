@@ -107,6 +107,38 @@ profiles:
         path: profiles/pillarchaos/pillars_ending_en.yml
         sha256: 248a1d4d0169515aae35e3a9037c41600450d7f63606d1ca44ba9c17bc673f16
 
+
+  cores:
+    extends: fallback
+    scoreboards:
+      - id: cores_waiting
+        path: profiles/cores/cores_waiting.yml
+        sha256: 95a5b348e5f3f6403213c906ad57455406b2979c38696a36c05b424491160151
+      - id: cores_waiting_de
+        path: profiles/cores/cores_waiting_de.yml
+        sha256: 95a5b348e5f3f6403213c906ad57455406b2979c38696a36c05b424491160151
+      - id: cores_waiting_en
+        path: profiles/cores/cores_waiting_en.yml
+        sha256: fbef31c6fcf182a6ad0f89d69552a31dd6e988094e651470974b77c06f3ac020
+      - id: cores_ingame
+        path: profiles/cores/cores_ingame.yml
+        sha256: d962e0e0d0dc04e308d4f2a774fe36585f89f312f9a89635298e85995d0e47c5
+      - id: cores_ingame_de
+        path: profiles/cores/cores_ingame_de.yml
+        sha256: d962e0e0d0dc04e308d4f2a774fe36585f89f312f9a89635298e85995d0e47c5
+      - id: cores_ingame_en
+        path: profiles/cores/cores_ingame_en.yml
+        sha256: 41b43cc4638f81b648f13a9a12c097c8ef8d9fd3dc5f5870115c39dfc42ac36e
+      - id: cores_ending
+        path: profiles/cores/cores_ending.yml
+        sha256: daa68f892289d055b2dff4ca4c5bc13bb5d03c431e3e785b9b2da57322e854c8
+      - id: cores_ending_de
+        path: profiles/cores/cores_ending_de.yml
+        sha256: daa68f892289d055b2dff4ca4c5bc13bb5d03c431e3e785b9b2da57322e854c8
+      - id: cores_ending_en
+        path: profiles/cores/cores_ending_en.yml
+        sha256: b33ecbf8d5fb07d26b56246d405f83755e061ee2b1c1e3d0baabe601029ce646
+
   ffa:
     extends: fallback
     scoreboards:

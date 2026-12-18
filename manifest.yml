@@ -303,6 +303,14 @@ profiles:
         language: en
         path: fallback/Flunar-PillarChaos/locale_en.yml
         sha256: 6949a6a860509f90a596865a7c99756b39c754632a774567cac18f503d22fdd1
+      - plugin: Flunar-Cores
+        language: de
+        path: fallback/Flunar-Cores/locale_de.yml
+        sha256: 93a7b9037c46d1d2918c940b13136e2c1bafc8c5e6435e7fc3a8b9485df1a1e5
+      - plugin: Flunar-Cores
+        language: en
+        path: fallback/Flunar-Cores/locale_en.yml
+        sha256: c82e0d3294794d69e804c0907d6b787d2dd501866703e7a2f14f4a32c6235a1b
       - plugin: Flunar-FFA-API
         language: de
         path: fallback/Flunar-FFA-API/locale_de.yml

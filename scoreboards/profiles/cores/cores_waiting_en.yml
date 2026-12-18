@@ -1,0 +1,22 @@
+title:
+  enabled: true
+  text: "✦ CORES ✦"
+  gradient:
+    enabled: true
+    start: "#FF5F6D"
+    end: "#FFC371"
+    bold: true
+  animation-ticks: 6
+
+update-interval: 20
+
+lines:
+  12: " "
+  11: "<dark_gray><bold>• <white><bold>Map:"
+  10: "<dark_gray><bold>➥</bold> <yellow>%cores_map%"
+  9: "  "
+  8: "<dark_gray><bold>• <white><bold>Players:"
+  7: "<dark_gray><bold>➥</bold> <green>%cores_player_count_formatted%"
+  6: "   "
+  5: "<dark_gray><bold>• <white><bold>Start:"
+  4: "<dark_gray><bold>➥</bold> <aqua>%cores_lobby_countdown%"
