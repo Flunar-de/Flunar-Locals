@@ -425,11 +425,11 @@ navigator:
     lore-2: "<dark_gray>» <gray>Zeige dein PvP-Können."
     lore-3: "<dark_gray>» <gray>Werde der beste Kämpfer."
     lore-4: "%online%"
-  mlg-rush:
-    name: "<gradient:#FFD166:#B8FFC7><bold>MLG-Rush</bold></gradient> <dark_gray>• <gray>Schnelle Brücken"
-    lore-1: "<dark_gray>» <gray>Baue schnell zum gegnerischen Bett."
-    lore-2: "<dark_gray>» <gray>Zerstöre es vor deinem Gegner."
-    lore-3: "<dark_gray>» <gray>Reaktionsschnelligkeit ist alles."
+  stickfight:
+    name: "<gradient:#FFD166:#B8FFC7><bold>StickFight</bold></gradient> <dark_gray>• <gray>Taktisches 1vs1"
+    lore-1: "<dark_gray>» <gray>Eine schmale Linie verbindet die Inseln."
+    lore-2: "<dark_gray>» <gray>Zerstöre das Bett deines Gegners."
+    lore-3: "<dark_gray>» <gray>Schlag ihn dann mit dem Stick ins Void!"
     lore-4: "%online%"
   player-count: "<gray>Spieler: <aqua>%current%<gray>/<aqua>%max%"
   offline: "<gray>Spieler: <red>Offline"
