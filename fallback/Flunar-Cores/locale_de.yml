@@ -133,3 +133,5 @@ enchant.missing: "<red>Dir fehlen <white>%missing% Punkte <red>(Kosten: <white>%
 enchant.hologram.title: "<light_purple><bold>✦ Verzaubern ✦"
 enchant.hologram.cost: "<gray>Nächste Stufe: <gold>%cost% Punkte"
 enchant.hologram.max: "<green>Maximale Stufe"
+team.name.red: "Rot"
+team.name.blue: "Blau"

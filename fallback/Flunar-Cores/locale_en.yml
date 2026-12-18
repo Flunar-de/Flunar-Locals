@@ -133,3 +133,5 @@ enchant.missing: "<red>You are missing <white>%missing% points <red>(cost: <whit
 enchant.hologram.title: "<light_purple><bold>✦ Enchanting ✦"
 enchant.hologram.cost: "<gray>Next level: <gold>%cost% points"
 enchant.hologram.max: "<green>Maximum level"
+team.name.red: "Red"
+team.name.blue: "Blue"
