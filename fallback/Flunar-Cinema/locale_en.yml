@@ -123,6 +123,9 @@ cinema:
     player-unavailable: "<yellow>%player% cannot join right now. You both need to be at the cinema and the player's Laby Client must be ready.</yellow>"
 
   hotbar:
+    insert-video: "<aqua>Insert video</aqua>"
+    enqueue-video: "<aqua>Queue video</aqua>"
+    remote: "<aqua>Remote control</aqua>"
     play-pause: "<green>Play/Pause <gray>· Host</gray></green>"
     next: "<yellow>Next Video</yellow>"
     show: "<aqua>Enter Video Link</aqua>"
@@ -134,6 +137,36 @@ cinema:
     louder: "<green>Volume Up</green>"
     leave: "<red>Leave Watch Party</red>"
     volume: "<aqua>Your cinema volume: <white>%volume% dB</white></aqua>"
+
+  sidebar:
+    title: "<aqua>Flunar Cinema"
+    remote: "<gray>Remote control"
+    video: "<gray>Current video"
+    progress: "<gray>Progress"
+    paused: "<yellow>Paused"
+    live: "<red>Live"
+    idle: "<dark_gray>No video"
+    unknown: "–"
+    time: "%minutes%:%seconds%"
+
+  remote:
+    toggle: "<gray>F: Play or pause"
+    forward: "<gray>Right-click with an empty main hand <aqua>+10 s"
+    backward: "<gray>Left-click with an empty main hand <aqua>−10 s"
+    preview: "<aqua>%offset% s"
+
+  video-dialog:
+    label: "Video link"
+    play: "Play"
+    enqueue: "Queue"
+    expired: "This video dialog has expired. Open it again."
+
+  queue-controls:
+    play: "<green>[▶ Play]"
+    remove: "<red>[✖ Remove]"
+    previous: "<aqua>[◀ Previous]"
+    next: "<aqua>[Next ▶]"
+    expired: "This queue action is no longer available."
 
   media:
     invalid-url: "<red>This media URL is invalid or not allowed.</red>"

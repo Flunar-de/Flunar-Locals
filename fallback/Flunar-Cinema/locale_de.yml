@@ -123,6 +123,9 @@ cinema:
     player-unavailable: "<yellow>%player% kann gerade nicht beitreten. Zum Annehmen müsst ihr beide im Kino sein und der Laby Client des Spielers muss bereit sein.</yellow>"
 
   hotbar:
+    insert-video: "<aqua>Video einfügen</aqua>"
+    enqueue-video: "<aqua>Video in die Warteschlange</aqua>"
+    remote: "<aqua>Fernbedienung</aqua>"
     play-pause: "<green>Play/Pause <gray>· Host</gray></green>"
     next: "<yellow>Nächstes Video</yellow>"
     show: "<aqua>Video-Link eingeben</aqua>"
@@ -134,6 +137,36 @@ cinema:
     louder: "<green>Lauter</green>"
     leave: "<red>Watchparty verlassen</red>"
     volume: "<aqua>Deine Kino-Lautstärke: <white>%volume% dB</white></aqua>"
+
+  sidebar:
+    title: "<aqua>Flunar-Kino"
+    remote: "<gray>Fernbedienung"
+    video: "<gray>Aktuelles Video"
+    progress: "<gray>Fortschritt"
+    paused: "<yellow>Pausiert"
+    live: "<red>Live"
+    idle: "<dark_gray>Kein Video"
+    unknown: "–"
+    time: "%minutes%:%seconds%"
+
+  remote:
+    toggle: "<gray>F: Abspielen oder pausieren"
+    forward: "<gray>Rechtsklick mit leerer Haupthand <aqua>+10 s"
+    backward: "<gray>Linksklick mit leerer Haupthand <aqua>−10 s"
+    preview: "<aqua>%offset% s"
+
+  video-dialog:
+    label: "Video-Link"
+    play: "Abspielen"
+    enqueue: "Einreihen"
+    expired: "Dieser Video-Dialog ist abgelaufen. Öffne ihn erneut."
+
+  queue-controls:
+    play: "<green>[▶ Abspielen]"
+    remove: "<red>[✖ Entfernen]"
+    previous: "<aqua>[◀ Zurück]"
+    next: "<aqua>[Weiter ▶]"
+    expired: "Dieser Warteschlangen-Klick ist nicht mehr gültig."
 
   media:
     invalid-url: "<red>Diese Medien-URL ist nicht erlaubt oder ungültig.</red>"
