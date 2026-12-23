@@ -118,8 +118,8 @@ quick-menu:
 lobby-settings:
   title: "<gradient:#8AEAFF:#B8FFC7><bold>Lobby-Einstellungen</bold></gradient>"
   state:
-    on: "<green>An"
-    off: "<red>Aus"
+    "on": "<green>An"
+    "off": "<red>Aus"
   parkour:
     name: "<gradient:#B8FFC7:#3DDC97>Parkour-Autostart</gradient>"
     lore-1: "<gray>Startet den Parkour automatisch,"
@@ -203,8 +203,8 @@ pets:
     body: "<gradient:#FFD166:#B8FFC7><bold>%pet%</bold></gradient><newline><newline><gray>Besitzer <dark_gray>•</dark_gray> <white>%owner%</white><newline><gray>Umbenennungs-Tokens <dark_gray>•</dark_gray> <yellow>%tokens%</yellow><newline><gray>%rideable-label% <dark_gray>•</dark_gray> %rideable%"
     rideable:
       label: "Reitbar"
-      yes: "<green>Ja"
-      no: "<red>Nein"
+      "yes": "<green>Ja"
+      "no": "<red>Nein"
     actions:
       rename: "<yellow>Umbenennen"
       sit: "<gold>Hinsetzen"
