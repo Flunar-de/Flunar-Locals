@@ -1341,6 +1341,7 @@ lobby-shop:
 # Rank shop (/rankshop)
 rankshop:
   confirm-title: "<gradient:#FFB347:#FFD23F><bold>Choose duration</bold></gradient>"
+  confirm-purchase-title: "<gradient:#FFB347:#FFD23F><bold>Confirm purchase</bold></gradient>"
   disabled: "<red>The rank shop is currently disabled."
   unavailable: "<red>The rank shop is currently unavailable."
   pending: "<yellow>Your purchase is already being processed."
@@ -1376,7 +1377,17 @@ rankshop:
     higher-rank: "<red>✘ You have a higher rank"
     higher-rank-hint: "<dark_gray>» <gray>Not purchasable"
     click: "<dark_gray>» <yellow>Click to select"
+  offer:
+    name: "<bold>%rank%</bold> <dark_gray>• <white>%days% days"
+    lore-1: ""
+    lore-2: "<dark_gray>» <gray>Duration: <yellow>%days% days"
+    lore-3: "<dark_gray>» <gray>Price: <gold>%price% coins"
+    lore-4: "<dark_gray>» <gray>Per day: <white>%per-day% coins"
+    best: "<dark_gray>» <green>★ Best price per day"
+    missing: "<red>✘ You need <white>%missing% <red>more coins"
+    click: "<green>➜ Click to select"
   preview:
+    confirm-header: "<dark_gray>» <gray>Your selected offer:"
     header: "<dark_gray>» <gray>Pick a duration:"
     balance: "<dark_gray>» <gray>Your balance: <gold>%balance% coins"
   duration:
