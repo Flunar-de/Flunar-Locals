@@ -82,11 +82,11 @@ profiles:
       - plugin: Flunar-Cinema
         language: de
         path: fallback/Flunar-Cinema/locale_de.yml
-        sha256: ffcd2c9e08441a19e19fd18981795663444f4a1e847df8580623ca3c9de62b60
+        sha256: 4c3a9cae2f5434c09c2cbd7928adc004fc9895eb5db00c5fde245146ae582403
       - plugin: Flunar-Cinema
         language: en
         path: fallback/Flunar-Cinema/locale_en.yml
-        sha256: 7044fc68c10d42b6a88a4a206e93313da55dc1d1050203d983ca4c301ba3a3c8
+        sha256: 333c147612b608132a795c914d314794783170093131d7cfd370cdcb0bbdc42a
       - plugin: Flunar-AGB
         language: cs
         path: fallback/Flunar-AGB/locale_cs.yml
@@ -322,11 +322,11 @@ profiles:
       - plugin: Stick-Fight
         language: de
         path: fallback/Stick-Fight/locale_de.yml
-        sha256: e478fd748fd5e0f3022892ee75719ee827ae1a60337658218426af798b272e34
+        sha256: a111005b27fc227bbc762974a2ec5a23f769048900068bdd89af81c62013797f
       - plugin: Stick-Fight
         language: en
         path: fallback/Stick-Fight/locale_en.yml
-        sha256: b1d47bfc29b91027e97851f8bd6fc6f7958ff9258e0dfd5b0c88c005f409f6f8
+        sha256: ed6f2abee5dc36edc2ead68a034768ea7f35dc6c11d9c0ee147f37c66f27280f
       - plugin: Flunar-QuestAPI
         language: de
         path: fallback/Flunar-QuestAPI/locale_de.yml

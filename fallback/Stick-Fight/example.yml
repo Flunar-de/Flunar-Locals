@@ -99,6 +99,13 @@ overlay:
 
 # Player messages
 chat:
+  statistics:
+    general: '<newline><gold><bold>✦ Statistics · %player% ✦</bold></gold><newline><dark_gray> ┃ </dark_gray><gray>Wins </gray><dark_gray>» </dark_gray><green>%wins%</green><newline><dark_gray> ┃ </dark_gray><gray>Losses </gray><dark_gray>» </dark_gray><red>%losses%</red><newline><dark_gray> ┃ </dark_gray><gray>Kills </gray><dark_gray>» </dark_gray><green>%kills%</green><newline><dark_gray> ┃ </dark_gray><gray>Deaths </gray><dark_gray>» </dark_gray><red>%deaths%</red><newline><dark_gray> ┃ </dark_gray><gray>K/D </gray><dark_gray>» </dark_gray><aqua>%kd%</aqua><newline><dark_gray> ┃ </dark_gray><gray>Best streak </gray><dark_gray>» </dark_gray><yellow>%streak%</yellow><newline><dark_gray> ┃ </dark_gray><gray>Prestige </gray><dark_gray>» </dark_gray><light_purple>%prestige%</light_purple><newline><dark_gray> ┃ </dark_gray><gray>Level </gray><dark_gray>» </dark_gray><aqua>%level%</aqua><newline><dark_gray> ┃ </dark_gray><gray>XP </gray><dark_gray>» </dark_gray><gold>%xp%</gold><newline>'
+    unknown: '<gradient:#43E97B:#38F9D7>Statistics</gradient> <dark_gray>»</dark_gray> <gray>No unique player profile found.</gray>'
+    usage: '<gradient:#43E97B:#38F9D7>Statistics</gradient> <dark_gray>»</dark_gray> <gray>Use /stats, /stats [name] or /stats bot.</gray>'
+    failed: '<gradient:#43E97B:#38F9D7>Statistics</gradient> <dark_gray>»</dark_gray> <gray>Statistics are temporarily unavailable.</gray>'
+    training: '<newline><gold><bold>✦ Your bot statistics ✦</bold></gold><newline><dark_gray> ┃ </dark_gray><gray>Sessions </gray><dark_gray>» </dark_gray><aqua>%sessions%</aqua><newline><dark_gray> ┃ </dark_gray><gray>Wins </gray><dark_gray>» </dark_gray><green>%wins%</green><newline><dark_gray> ┃ </dark_gray><gray>Losses </gray><dark_gray>» </dark_gray><red>%losses%</red><newline><dark_gray> ┃ </dark_gray><gray>Kills </gray><dark_gray>» </dark_gray><green>%kills%</green><newline><dark_gray> ┃ </dark_gray><gray>Deaths </gray><dark_gray>» </dark_gray><red>%deaths%</red><newline><dark_gray> ┃ </dark_gray><gray>Beds destroyed </gray><dark_gray>» </dark_gray><yellow>%beds%</yellow><newline><dark_gray> ┃ </dark_gray><gray>Accuracy </gray><dark_gray>» </dark_gray><aqua>%accuracy%%</aqua><newline><dark_gray> ┃ </dark_gray><gray>Saves </gray><dark_gray>» </dark_gray><green>%rescues%</green><newline><dark_gray> ┃ </dark_gray><gray>Best streak </gray><dark_gray>» </dark_gray><yellow>%streak%</yellow><newline>'
+    reset: '<gradient:#43E97B:#38F9D7>Statistics</gradient> <dark_gray>»</dark_gray> <green>Your selected training statistics have been reset.</green>'
   training:
     expert:
       paused: '<gradient:#43E97B:#38F9D7>Bot training</gradient> <dark_gray>»</dark_gray> <gray>Training paused. Continue with </gray><yellow>/sf resume</yellow><gray>.</gray>'
@@ -911,3 +918,53 @@ training:
       block-limit: '<gradient:#5BD8FF:#A487FF>Max. blocks per life</gradient>'
       risk: '<gradient:#5BD8FF:#A487FF>Risk tolerance (%)</gradient>'
       build-priority: '<gradient:#5BD8FF:#A487FF>Building priority</gradient>'
+
+bot-stats:
+  command: 'Shows player statistics and your training progress.'
+  exit: 'Leave the round or stop spectating.'
+  title: '<gradient:#B16BFF:#6B8BFF>Bot statistics</gradient>'
+  hint: '<gray>View your progress and personal bests.</gray>'
+  wall: '<gray>Your bot statistics</gray>'
+  records-hint: '<gray>Your best results in a single session</gray>'
+  progress-hint: '<gray>Compare your last 20 sessions.</gray>'
+  order: '<gray>Previous 10 → Latest 10 sessions</gray>'
+  need-more: '<gray>Sessions in the last 30 days <yellow>%value%/20</yellow></gray>'
+  empty: '<gray>No sessions for this selection yet.</gray>'
+  reset-hint: '<gray>Only the selected training statistics</gray>'
+  sessions: '<gray>Sessions </gray><dark_gray>» </dark_gray><green>%value%</green>'
+  bridges: '<gray>Bridge attempts </gray><dark_gray>» </dark_gray><green>%value%</green>'
+  total: '<gradient:#43E97B:#38F9D7>My results</gradient>'
+  all-levels: '<gradient:#43E97B:#38F9D7>All difficulties</gradient>'
+  all-types: '<gradient:#43E97B:#38F9D7>All exercises</gradient>'
+  cancel: '<gradient:#43E97B:#38F9D7>Cancel</gradient>'
+  progress: '<gradient:#FFD93D:#FF9A3D>Progress</gradient>'
+  records: '<gradient:#FFD93D:#FF9A3D>Personal bests</gradient>'
+  record: '<gradient:#FFD93D:#FF9A3D>✦ New record</gradient>'
+  reset: '<gradient:#FF512F:#DD2476>Reset selection</gradient>'
+  confirm: '<gradient:#FF512F:#DD2476>Confirm reset</gradient>'
+  warning: '<red>This deletes the selected statistics, records and history.</red>'
+  irreversible: '<red>This cannot be undone.</red>'
+  failed: '<red>Could not save your training statistics.</red>'
+  value: ' <dark_gray>»</dark_gray> <gold>%value%</gold>'
+  change: ' <dark_gray>»</dark_gray> <gray>%before%</gray> <dark_gray>→</dark_gray> <aqua>%after%</aqua>'
+  titles:
+    overview: '<dark_gray>Training · Bot statistics</dark_gray>'
+    difficulty: '<dark_gray>Training · Difficulty</dark_gray>'
+    exercise: '<dark_gray>Training · Exercise</dark_gray>'
+    progress: '<dark_gray>Training · Progress</dark_gray>'
+    records: '<dark_gray>Training · Records</dark_gray>'
+    confirm: '<dark_gray>Training · Confirm</dark_gray>'
+  labels:
+    kills: '<gray>Most kills</gray>'
+    streak: '<gray>Longest streak</gray>'
+    beds: '<gray>Most beds</gray>'
+    rescues: '<gray>Most saves</gray>'
+    accuracy: '<gray>Accuracy with 10+ swings</gray>'
+    attack: '<gray>Fastest attack</gray>'
+    defense: '<gray>Longest defense</gray>'
+  compare:
+    accuracy: '<gray>Accuracy</gray>'
+    kd: '<gray>K/D</gray>'
+    rescues: '<gray>Saves per session</gray>'
+    attack: '<gray>Fastest attack</gray>'
+    wins: '<gray>Free training win rate</gray>'
