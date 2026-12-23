@@ -502,15 +502,10 @@ display:
   shop: '<bold><gradient:#9E4CF6:#3477F5>SHOP</gradient></bold>'
   shop-action: '<gradient:#32B5F7:#215AE8>Click to open</gradient>'
   rank-1: '<bold><gradient:#FFD100:#FF9200>#%rank%</gradient></bold>'
-  npc-1: '<bold><gradient:#FFD100:#FF9200>#%rank% %player%</gradient></bold>'
   rank-2: '<bold><gradient:#F7F9FC:#8999AF>#%rank%</gradient></bold>'
-  npc-2: '<bold><gradient:#F7F9FC:#8999AF>#%rank% %player%</gradient></bold>'
   rank-3: '<bold><gradient:#C6742D:#803D14>#%rank%</gradient></bold>'
-  npc-3: '<bold><gradient:#C6742D:#803D14>#%rank% %player%</gradient></bold>'
   rank-4: '<bold><gradient:#9E4CF6:#7034EA>#%rank%</gradient></bold>'
-  npc-4: '<bold><gradient:#9E4CF6:#7034EA>#%rank% %player%</gradient></bold>'
   rank-5: '<bold><gradient:#3477F5:#215AE8>#%rank%</gradient></bold>'
-  npc-5: '<bold><gradient:#3477F5:#215AE8>#%rank% %player%</gradient></bold>'
 
 # Round results and match countdowns
 duel:
