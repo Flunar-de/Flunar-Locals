@@ -108,10 +108,7 @@ chat:
     reset: '<gradient:#43E97B:#38F9D7>Statistics</gradient> <dark_gray>»</dark_gray> <green>Your selected training statistics have been reset.</green>'
   training:
     expert:
-      paused: '<gradient:#43E97B:#38F9D7>Bot training</gradient> <dark_gray>»</dark_gray> <gray>Training paused. Continue with </gray><yellow>/sf resume</yellow><gray>.</gray>'
-      resumed: '<gradient:#43E97B:#38F9D7>Bot training</gradient> <dark_gray>»</dark_gray> <gray>Training resumed.</gray>'
       finished: '<gradient:#43E97B:#38F9D7>Bot training</gradient> <dark_gray>»</dark_gray> <gray>Your training session has ended.</gray>'
-      controls: '<gradient:#43E97B:#38F9D7>Bot training</gradient> <dark_gray>»</dark_gray> <yellow>/sf pause</yellow> <gray>Pause</gray> <dark_gray>•</dark_gray> <yellow>/sf resume</yellow> <gray>Resume</gray> <dark_gray>•</dark_gray> <yellow>/sf leave</yellow> <gray>Leave</gray>'
       profile:
         saved: '<gradient:#43E97B:#38F9D7>Bot training</gradient> <dark_gray>»</dark_gray> <gray>Saved profile </gray><yellow>%name%</yellow><gray>.</gray>'
         loaded: '<gradient:#43E97B:#38F9D7>Bot training</gradient> <dark_gray>»</dark_gray> <gray>Loaded profile </gray><yellow>%name%</yellow><gray>.</gray>'
@@ -119,7 +116,6 @@ chat:
         deleted: '<gradient:#43E97B:#38F9D7>Bot training</gradient> <dark_gray>»</dark_gray> <gray>Deleted profile </gray><yellow>%name%</yellow><gray>.</gray>'
         invalid: '<red>✘ </red><gray>Choose a name with 1–20 characters. Use letters, numbers, spaces, hyphens or underscores.</gray>'
         duplicate: '<red>✘ </red><gray>You already have a profile with that name.</gray>'
-      pause-unavailable: '<red>✘ </red><gray>You cannot pause or resume training right now.</gray>'
       no-gap: '<red>✘ </red><gray>This map has no suitable gap for bridge practice. Choose another map.</gray>'
       building-off: '<red>✘ </red><gray>Bridge practice requires free training and building to be enabled.</gray>'
       switch-off: '<red>✘ </red><gray>Enable automatic item switching under Tactics for bridge practice.</gray>'
