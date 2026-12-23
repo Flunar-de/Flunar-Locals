@@ -335,6 +335,14 @@ profiles:
         language: en
         path: fallback/Flunar-QuestAPI/locale_en.yml
         sha256: b4b891d8157678b428591d3e8886a0ec48b7bc34ae49965b630dba94e24745ed
+      - plugin: NPC-Stats
+        language: de
+        path: fallback/NPC-Stats/locale_de.yml
+        sha256: be0d560e9bbe2a5efcc62205fddf148d584798217d55fb44103009fa4fe059ed
+      - plugin: NPC-Stats
+        language: en
+        path: fallback/NPC-Stats/locale_en.yml
+        sha256: adb11c3ad338378e9188227a0a20117fdaf68a0f084d3374bce1a6b846637503
   smp:
     extends: fallback
     files: []
